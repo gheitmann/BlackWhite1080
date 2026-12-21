@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>101</id>
+	<defaultcontrol>10</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+		<import>common.dialog.xml</import>
+		<control>
+			<description>Timeline</description>
+			<type>image</type>
+			<id>100</id>
+			<posX>620</posX>
+			<posY>540</posY>
+			<width>680</width>
+			<height>40</height>
+			<texture>progress_background_dialog.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Progress Bar</description>
+			<type>progress</type>
+			<id>20</id>
+			<posX>609</posX>
+			<posY>540</posY>
+			<width>702</width>
+			<height>40</height>
+			<texturebg>-</texturebg>
+			<midtexture>progress_mid_black.png</midtexture>
+			<label></label>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Cancel Button</description>
+			<type>button</type>
+			<id>10</id>
+			<posX>620</posX>
+			<posY>700</posY>
+			<width>240</width>
+			<height>60</height>
+			<textureFocus>dialog_focus.png</textureFocus>
+			<textureNoFocus>dialog_nofocus.png</textureNoFocus>
+			<label>222</label>
+			<textXOff>40</textXOff>
+			<textYOff>10</textYOff>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	</controls>
+</window>

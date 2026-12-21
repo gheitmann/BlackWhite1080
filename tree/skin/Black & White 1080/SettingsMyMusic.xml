@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>14</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#category:5</define>
+	<define>#subcategory:2</define>
+	<define>#itemshow:</define>
+	<controls>
+		<import>common.window.xml</import>
+		<import>common.panel300.xml</import>
+		
+		<!-- *********************** Menu *********************** -->
+		
+		<control>
+			<description>Home</description>
+			<type>button</type>
+			<id>901</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<hyperlink>35</hyperlink>
+			<label>2143</label>
+			<onright>2</onright>
+			<onup>21</onup>
+			<ondown>902</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_home.png</texture>
+		</control>
+		<control>
+			<description>Settings</description>
+			<type>button</type>
+			<id>902</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<hyperlink>4</hyperlink>
+			<label>5</label>
+			<onright>2</onright>
+			<onup>901</onup>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_settings.png</texture>
+		</control>
+		
+		<!-- *********************** Options *********************** -->
+		
+		<control>
+			<description>Shuffle Playlist on load</description>
+			<type>checkmark</type>
+			<id>2</id>
+			<posX>400</posX>
+			<posY>260</posY>
+			<label>228</label>
+			<onup>21</onup>
+			<ondown>6</ondown>
+		</control>
+		<control>
+			<description>Enable ID3	other tagformats</description>
+			<type>checkmark</type>
+			<id>6</id>
+			<posX>400</posX>
+			<posY>300</posY>
+			<label>258</label>
+			<onup>2</onup>
+			<ondown>8</ondown>
+		</control>
+		<control>
+			<description>Reorganize My Music Database label</description>
+			<type>label</type>
+			<id>7</id>
+			<posX>400</posX>
+			<posY>340</posY>
+			<label>334</label>
+		</control>
+		<control>
+			<description>Reorganize My Music Database button</description>
+			<type>button</type>
+			<id>8</id>
+			<label>335</label>
+			<posX>1000</posX>
+			<posY>340</posY>
+			<textureFocus>menu_focus_noicon.png</textureFocus>
+			<onup>6</onup>
+			<ondown>13</ondown>
+		</control>
+		<control>
+			<description>delete album label</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>400</posX>
+			<posY>380</posY>
+			<label>485</label>
+		</control>
+		<control>
+			<description>delete album button</description>
+			<type>button</type>
+			<id>13</id>
+			<label>424</label>
+			<posX>1000</posX>
+			<posY>380</posY>
+			<textureFocus>menu_focus_noicon.png</textureFocus>
+			<onup>8</onup>
+			<ondown>10</ondown>
+		</control>
+		<control>
+			<description>Delete Album Info</description>
+			<type>label</type>
+			<id>9</id>
+			<posX>400</posX>
+			<posY>420</posY>
+			<label>422</label>
+		</control>
+		<control>
+			<description>Delete Album Info</description>
+			<type>button</type>
+			<id>10</id>
+			<label>424</label>
+			<posX>1000</posX>
+			<posY>420</posY>
+			<textureFocus>menu_focus_noicon.png</textureFocus>
+			<onup>13</onup>
+			<ondown>99</ondown>
+		</control>
+	</controls>
+</window>

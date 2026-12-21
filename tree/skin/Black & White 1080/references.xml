@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<controls>
+	<skin>
+		<width>1920</width>
+		<height>1080</height>
+		<version>1.4.0.0</version>
+	</skin>
+	<control>
+		<description>image</description>
+		<type>image</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<texture></texture>
+		<colorkey>0</colorkey>
+		<colordiffuse>ffffffff</colordiffuse>
+		<filtered>yes</filtered>
+		<centered>yes</centered>
+		<keepaspectratio>no</keepaspectratio>
+		<visible>yes</visible>
+	</control>
+	<control>
+		<description>label</description>
+		<type>label</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<label></label>
+		<font>font14</font>
+		<textcolor>ff000000</textcolor>
+		<disabledcolor>ffcccccc</disabledcolor>
+	</control>
+	<control>
+		<description>button</description>
+		<type>button</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>320</width>
+		<height>40</height>
+		<textXOff>50</textXOff>
+		<textYOff>0</textYOff>
+		<textureFocus>menu_focus.png</textureFocus>
+		<textureNoFocus>blank.png</textureNoFocus>
+		<font>font13</font>
+		<textcolor>ff000000</textcolor>
+		<colordiffuse>ffffffff</colordiffuse>
+		<disabledcolor>ffcccccc</disabledcolor>
+		<textcolorNoFocus>ff000000</textcolorNoFocus>
+		<dimColor>ffffffff</dimColor>
+	</control>
+	<control>
+		<description>default updownbutton</description>
+		<type>updownbutton</type>
+		<id>1</id>
+		<posX>569</posX>
+		<posY>266</posY>
+		<width>285</width>
+		<height>42</height>
+		<textXOff>18</textXOff>
+		<textYOff>6</textYOff>
+		<textureFocus>list_menu_focus.png</textureFocus>
+		<textureNoFocus></textureNoFocus>
+		<font>font14</font>
+		<textcolor>ffffffff</textcolor>
+		<colordiffuse>ffffffff</colordiffuse>
+		<disabledcolor>ff999999</disabledcolor>
+	</control>
+	<control>
+		<description>playlist item button</description>
+		<type>playlistbutton</type>
+		<id>5</id>
+		<posX>189</posX>
+		<posY>133</posY>
+		<width>566</width>
+		<height>50</height>
+		<textXOff>18</textXOff>
+		<textYOff>6</textYOff>
+		<upBtnWidth>33</upBtnWidth>
+		<downBtnWidth>33</downBtnWidth>
+		<deleteBtnWidth>37</deleteBtnWidth>
+		<upBtnHeight>42</upBtnHeight>
+		<downBtnHeight>42</downBtnHeight>
+		<deleteBtnHeight>42</deleteBtnHeight>
+		<upBtnXOffset>654</upBtnXOffset>
+		<downBtnXOffset>703</downBtnXOffset>
+		<deleteBtnXOffset>753</deleteBtnXOffset>
+		<upBtnYOffset>0</upBtnYOffset>
+		<downBtnYOffset>0</downBtnYOffset>
+		<deleteBtnYOffset>0</deleteBtnYOffset>
+		<textureFocus>list_focus.png</textureFocus>
+		<textureNoFocus></textureNoFocus>
+		<textureMoveUp>icon_arrow_black_up_nofocus.png</textureMoveUp>
+		<textureMoveUpFocused>icon_arrow_black_up_focus.png</textureMoveUpFocused>
+		<textureMoveDown>icon_arrow_black_down_nofocus.png</textureMoveDown>
+		<textureMoveDownFocused>icon_arrow_black_down_focus.png</textureMoveDownFocused>
+		<textureDelete>icon_delete_nofocus.png</textureDelete>
+		<textureDeleteFocused>icon_delete_focus.png</textureDeleteFocused>
+		<font>font14</font>
+		<textcolor>ffffffff</textcolor>
+		<colordiffuse>ffffffff</colordiffuse>
+		<disabledcolor>ff999999</disabledcolor>
+	</control>
+<control>
+		<description>sortbutton</description>
+		<type>sortbutton</type>
+		<id>3</id>
+		<width>320</width>
+		<height>40</height>
+		<textXOff>50</textXOff>
+		<textYOff>0</textYOff>
+		<textureFocus>menu_focus.png</textureFocus>
+		<textureNoFocus>blank.png</textureNoFocus>
+		<textureAscending>sortbutton_ascending_nofocus.png</textureAscending>
+		<textureAscendingFocused>sortbutton_ascending_focus.png</textureAscendingFocused>
+		<textureDescending>sortbutton_descending_nofocus.png</textureDescending>
+		<textureDescendingFocused>sortbutton_descending_focus.png</textureDescendingFocused>
+		<offsetSortButtonX>0</offsetSortButtonX>
+		<offsetSortButtonY>0</offsetSortButtonY>
+		<offsetSortButtonWidth>40</offsetSortButtonWidth>
+		<offsetSortButtonHeight>40</offsetSortButtonHeight> 
+		<font>font13</font>
+		<textcolor>ff000000</textcolor>
+		<colordiffuse>ffffffff</colordiffuse>
+		<disabledcolor>ff999999</disabledcolor>
+		<textcolorNoFocus>ff000000</textcolorNoFocus>
+		<dimColor>ffffffff</dimColor>
+		<label>103</label>
+	</control>
+	<control>
+		<description>listcontrol</description>
+		<type>listcontrol</type>
+		<id>10</id>
+		<posX>400</posX>
+		<posY>260</posY>
+		<width>1480</width>
+		<height>650</height>
+		<spinWidth>40</spinWidth>
+		<spinHeight>40</spinHeight>
+		<spinPosX>420</spinPosX>
+		<spinPosY>880</spinPosY>
+		<spinAlign>left</spinAlign>
+		<spinColor>ffffffff</spinColor>
+		<textureUp>icon_arrow_white_up_nofocus.png</textureUp>
+		<textureDown>icon_arrow_white_down_nofocus.png</textureDown>
+		<textureUpFocus>icon_arrow_white_up_focus.png</textureUpFocus>
+		<textureDownFocus>icon_arrow_white_down_focus.png</textureDownFocus>
+		<textureFocus>list_focus.png</textureFocus>
+		<textureNoFocus></textureNoFocus>
+		<textureHeight>40</textureHeight>
+		<image></image>
+		<font>font14</font>
+		<font2>font14</font2>
+		<shadedColor>20ffffff</shadedColor>
+		<selectedColor>ff000000</selectedColor>
+		<playedColor>ff336699</playedColor>
+		<textcolor>ff000000</textcolor>
+		<textcolor2>ff000000</textcolor2>
+		<textcolor3>ff000000</textcolor3>
+		<colordiffuse>ffffffff</colordiffuse>
+		<remoteColor>ff000000</remoteColor>
+		<downloadColor>ff666666</downloadColor>
+		<dimColor>ffffffff</dimColor>
+		<textXOff>20</textXOff>
+		<textYOff>-3</textYOff>
+		<textXOff2>1440</textXOff2>
+		<textYOff2>-3</textYOff2>
+		<textXOff3>600</textXOff3>
+		<textYOff3>-3</textYOff3>
+		<IconXOff>20</IconXOff>
+		<IconYOff>4</IconYOff>
+		<itemWidth>30</itemWidth>
+		<itemHeight>30</itemHeight>
+		<spaceBetweenItems>0</spaceBetweenItems>
+		<keepaspectratio>yes</keepaspectratio>
+		<centered>yes</centered>
+		<folderPrefix></folderPrefix>
+		<folderSuffix></folderSuffix>
+		<suffix>|</suffix>
+	</control>
+	<control>
+		<description>default checklistcontrol</description>
+		<type>checklistcontrol</type>
+		<id>10</id>
+		<posX>400</posX>
+		<posY>260</posY>
+		<width>1480</width>
+		<height>610</height>
+		<spinWidth>40</spinWidth>
+		<spinHeight>40</spinHeight>
+		<spinPosX>420</spinPosX>
+		<spinPosY>880</spinPosY>
+		<spinAlign>left</spinAlign>
+		<spinColor>ffffffff</spinColor>
+		<textureUp>icon_arrow_black_up_nofocus.png</textureUp>
+		<textureDown>icon_arrow_black_down_nofocus.png</textureDown>
+		<textureUpFocus>icon_arrow_black_up_focus.png</textureUpFocus>
+		<textureDownFocus>icon_arrow_black_down_focus.png</textureDownFocus>
+		<textureFocus>list_focus.png</textureFocus>
+		<textureNoFocus></textureNoFocus>
+		<textureHeight>40</textureHeight>
+		<image></image>
+		<font>font14</font>
+		<shadedColor>20ffffff</shadedColor>
+		<selectedColor>ff000000</selectedColor>
+		<playedColor>ff0066cc</playedColor>
+		<textcolor>ff000000</textcolor>
+		<textcolor2>ff000000</textcolor2>
+		<textcolor3>ff000000</textcolor3>
+		<colordiffuse>ffffffff</colordiffuse>
+		<remoteColor>ff0066cc</remoteColor>
+		<downloadColor>ff666666</downloadColor>
+		<textureCheckmark>checkbox_on.png</textureCheckmark>
+		<textureCheckmarkNoFocus>checkbox_off.png</textureCheckmarkNoFocus>
+		<MarkWidth>40</MarkWidth>
+		<MarkHeight>40</MarkHeight>
+		<MarkOffsetX>30</MarkOffsetX>
+		<MarkOffsetY>20</MarkOffsetY>
+		<textXOff>20</textXOff>
+		<textYOff>-2</textYOff>
+		<textXOff2>1300</textXOff2>
+		<textYOff2>-2</textYOff2>
+		<IconXOff>20</IconXOff>
+		<IconYOff>0</IconYOff>
+		<suffix>|</suffix>
+	</control>
+	<control>
+		<description>updownlistcontrol</description>
+		<type>updownlistcontrol</type>
+		<id>10</id>
+		<posX>400</posX>
+		<posY>260</posY>
+		<width>1480</width>
+		<height>610</height>
+		<spinWidth>40</spinWidth>
+		<spinHeight>40</spinHeight>
+		<spinPosX>420</spinPosX>
+		<spinPosY>880</spinPosY>
+		<spinAlign>left</spinAlign>
+		<spinColor>ffffffff</spinColor>
+		<textureUp>icon_arrow_black_up_nofocus.png</textureUp>
+		<textureDown>icon_arrow_black_down_nofocus.png</textureDown>
+		<textureUpFocus>icon_arrow_black_up_focus.png</textureUpFocus>
+		<textureDownFocus>icon_arrow_black_down_focus.png</textureDownFocus>
+		<textureFocus>list_focus.png</textureFocus>
+		<textureNoFocus></textureNoFocus>
+		<textureHeight>40</textureHeight>
+		<image></image>
+		<font>font14</font>
+		<shadedColor>20ffffff</shadedColor>
+		<selectedColor>ff000000</selectedColor>
+		<playedColor>ff0066cc</playedColor>
+		<textcolor>ff000000</textcolor>
+		<textcolor2>ff000000</textcolor2>
+		<textcolor3>ff000000</textcolor3>
+		<colordiffuse>ffffffff</colordiffuse>
+		<remoteColor>ff0066cc</remoteColor>
+		<downloadColor>ff666666</downloadColor>
+		<dimColor>ffffffff</dimColor>
+		<textXOff>20</textXOff>
+		<textYOff>-2</textYOff>
+		<textXOff2>1300</textXOff2>
+		<textYOff2>-2</textYOff2>
+		<IconXOff>20</IconXOff>
+		<IconYOff>4</IconYOff>
+		<itemWidth>30</itemWidth>
+		<itemHeight>30</itemHeight>
+		<suffix>|</suffix>
+		<keepaspectratio>yes</keepaspectratio>
+		<centered>yes</centered>
+	</control>
+	<control>
+		<description>playlistcontrol</description>
+		<type>playlistcontrol</type>
+		<id>10</id>
+		<posX>400</posX>
+		<posY>260</posY>
+		<width>1480</width>
+		<height>610</height>
+		<spinWidth>40</spinWidth>
+		<spinHeight>40</spinHeight>
+		<spinPosX>420</spinPosX>
+		<spinPosY>880</spinPosY>
+		<spinAlign>left</spinAlign>
+		<spinColor>ffffffff</spinColor>
+		<textureUp>icon_arrow_white_up_nofocus.png</textureUp>
+		<textureDown>icon_arrow_white_down_nofocus.png</textureDown>
+		<textureUpFocus>icon_arrow_white_up_focus.png</textureUpFocus>
+		<textureDownFocus>icon_arrow_white_down_focus.png</textureDownFocus>
+		<textureFocus>list_focus.png</textureFocus>
+		<textureNoFocus></textureNoFocus>
+		<textureHeight>40</textureHeight>
+		<image></image>
+		<font>font14</font>
+		<shadedColor>20ffffff</shadedColor>
+		<selectedColor>ff000000</selectedColor>
+		<playedColor>ff0066cc</playedColor>
+		<textcolor>ff000000</textcolor>
+		<textcolor2>ff000000</textcolor2>
+		<textcolor3>ff000000</textcolor3>
+		<colordiffuse>ffffffff</colordiffuse>
+		<remoteColor>ff0066cc</remoteColor>
+		<downloadColor>ff666666</downloadColor>
+		<dimColor>ffffffff</dimColor>
+		<textXOff>20</textXOff>
+		<textYOff>-2</textYOff>
+		<textXOff2>1300</textXOff2>
+		<textYOff2>-2</textYOff2>
+		<IconXOff>20</IconXOff>
+		<IconYOff>4</IconYOff>
+		<itemWidth>30</itemWidth>
+		<itemHeight>30</itemHeight>
+		<suffix>|</suffix>
+		<upBtnWidth>40</upBtnWidth>
+		<downBtnWidth>40</downBtnWidth>
+		<deleteBtnWidth>40</deleteBtnWidth>
+		<upBtnHeight>40</upBtnHeight>
+		<downBtnHeight>40</downBtnHeight>
+		<deleteBtnHeight>40</deleteBtnHeight>
+		<upBtnXOffset>1320</upBtnXOffset>
+		<downBtnXOffset>1360</downBtnXOffset>
+		<deleteBtnXOffset>1400</deleteBtnXOffset>
+		<upBtnYOffset>0</upBtnYOffset>
+		<downBtnYOffset>0</downBtnYOffset>
+		<deleteBtnYOffset>0</deleteBtnYOffset>
+		<textureFocus>list_focus.png</textureFocus>
+		<textureNoFocus></textureNoFocus>
+		<textureMoveUp>icon_arrow_black_up_nofocus.png</textureMoveUp>
+		<textureMoveUpFocused>icon_arrow_black_up_focus.png</textureMoveUpFocused>
+		<textureMoveDown>icon_arrow_black_down_nofocus.png</textureMoveDown>
+		<textureMoveDownFocused>icon_arrow_black_down_focus.png</textureMoveDownFocused>
+		<textureDelete>icon_delete_nofocus.png</textureDelete>
+		<textureDeleteFocused>icon_delete_focus.png</textureDeleteFocused>
+		<keepaspectratio>yes</keepaspectratio>
+	</control>
+	<control>
+		<description>thumbnailpanel</description>
+		<type>thumbnailpanel</type>
+		<id>11</id>
+		<posX>400</posX>
+		<posY>260</posY>
+		<width>1480</width>
+		<height>610</height>
+		<spinWidth>40</spinWidth>
+		<spinHeight>40</spinHeight>
+		<spinPosX>420</spinPosX>
+		<spinPosY>880</spinPosY>
+		<spinAlign>left</spinAlign>
+		<spinColor>ffffffff</spinColor>
+		<textureUp>icon_arrow_white_up_nofocus.png</textureUp>
+		<textureDown>icon_arrow_white_down_nofocus.png</textureDown>
+		<textureUpFocus>icon_arrow_white_up_focus.png</textureUpFocus>
+		<textureDownFocus>icon_arrow_white_down_focus.png</textureDownFocus>
+		<imageFolder>blank.png</imageFolder>
+		<imageFolderFocus>panel_focus.png</imageFolderFocus>
+		<font>font11</font>
+		<shadedColor>20ffffff</shadedColor>
+		<selectedColor>ff000000</selectedColor>
+		<playedColor>ff0066cc</playedColor>
+		<textcolor>ff000000</textcolor>
+		<textcolor2>ff000000</textcolor2>
+		<textcolor3>ff000000</textcolor3>
+		<colordiffuse>ffffffff</colordiffuse>
+		<remoteColor>ff0066cc</remoteColor>
+		<downloadColor>ff666666</downloadColor>
+		<dimColor>ffffffff</dimColor>
+		<itemWidth>145</itemWidth>
+		<itemHeight>145</itemHeight>
+		<textureWidth>110</textureWidth>
+		<textureHeight>110</textureHeight>
+		<thumbWidth>100</thumbWidth>
+		<thumbHeight>100</thumbHeight>
+		<thumbPosX>5</thumbPosX>
+		<thumbPosY>5</thumbPosY>
+		<textXOff>0</textXOff>
+		<textYOff>0</textYOff>
+		<itemWidthBig>290</itemWidthBig>
+		<itemHeightBig>290</itemHeightBig>
+		<textureWidthBig>260</textureWidthBig>
+		<textureHeightBig>260</textureHeightBig>
+		<thumbWidthBig>240</thumbWidthBig>
+		<thumbHeightBig>240</thumbHeightBig>
+		<thumbPosXBig>10</thumbPosXBig>
+		<thumbPosYBig>10</thumbPosYBig>
+		<keepaspectratio>yes</keepaspectratio>
+		<thumbZoom>no</thumbZoom>
+		<enableFocusZoom>no</enableFocusZoom>
+		<unfocusedAlpha>255</unfocusedAlpha>
+		<!--<onleft>2</onleft>
+		<onright>2</onright>
+		<onup>2</onup>
+		<ondown>2</ondown>-->
+	</control>
+	<control>
+		<description>filmstrip</description>
+		<type>filmstrip</type>
+		<id>11</id>
+		<posX>400</posX>
+		<posY>260</posY>
+		<width>1480</width>
+		<height>610</height>
+		<spinWidth>40</spinWidth>
+		<spinHeight>40</spinHeight>
+		<spinPosX>420</spinPosX>
+		<spinPosY>880</spinPosY>
+		<spinAlign>left</spinAlign>
+		<spinColor>ffffffff</spinColor>
+		<textureUp>icon_arrow_white_right_nofocus.png</textureUp>
+		<textureDown>icon_arrow_white_left_nofocus.png</textureDown>
+		<textureUpFocus>icon_arrow_white_right_focus.png</textureUpFocus>
+		<textureDownFocus>icon_arrow_white_left_focus.png</textureDownFocus>
+		<itemWidth>480</itemWidth>
+		<itemHeight>580</itemHeight>
+		<textureWidth>460</textureWidth>
+		<textureHeight>460</textureHeight>
+		<thumbWidth>460</thumbWidth>
+		<thumbHeight>460</thumbHeight>
+		<thumbPosX>0</thumbPosX>
+		<thumbPosY>0</thumbPosY>
+		<imageFolder>-</imageFolder>
+		<imageFolderFocus>-</imageFolderFocus>
+		<font>font14</font>
+		<shadedColor>20ffffff</shadedColor>
+		<selectedColor>ff000000</selectedColor>
+		<playedColor>ff0066cc</playedColor>
+		<textcolor>ff000000</textcolor>
+		<textcolor2>ff000000</textcolor2>
+		<textcolor3>ff000000</textcolor3>
+		<colordiffuse>ffffffff</colordiffuse>
+		<remoteColor>ff0066cc</remoteColor>
+		<downloadColor>ff666666</downloadColor>
+		<dimColor>ffffffff</dimColor>
+		<suffix>|</suffix>
+		<itemWidthBig>460</itemWidthBig>
+		<itemHeightBig>460</itemHeightBig>
+		<textureWidthBig>480</textureWidthBig>
+		<textureHeightBig>580</textureHeightBig>
+		<thumbWidthBig>460</thumbWidthBig>
+		<thumbHeightBig>460</thumbHeightBig>
+		<thumbPosXBig>0</thumbPosXBig>
+		<thumbPosYBig>0</thumbPosYBig>
+		<enableFocusZoom>no</enableFocusZoom>
+		<background>-</background>
+		<backgroundx>0</backgroundx>
+		<backgroundy>0</backgroundy>
+		<backgroundwidth>100</backgroundwidth>
+		<backgroundheight>100</backgroundheight>
+		<backgrounddiffuse>60ffffff</backgrounddiffuse>
+		<InfoImage>-</InfoImage>
+		<InfoImagex>100</InfoImagex>
+		<InfoImagey>1400</InfoImagey>
+		<InfoImagewidth>420</InfoImagewidth>
+		<InfoImageheight>580</InfoImageheight>
+		<InfoImagediffuse>00ffffff</InfoImagediffuse>
+		<textXOff>0</textXOff>
+		<textYOff>40</textYOff>
+		<centered>yes</centered>
+		<keepaspectratio>yes</keepaspectratio>
+		<enableFocusZoom>yes</enableFocusZoom>
+	</control>
+	<control>
+		<description>fadelabel</description>
+		<type>fadelabel</type>
+		<id>5</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>1920</width>
+		<align>left</align>
+		<font>font14</font>
+		<textcolor>ff000000</textcolor>
+	</control>
+	<control>
+		<description>textbox</description>
+		<type>textbox</type>
+		<id>4</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>546</width>
+		<height>400</height>
+		<spinWidth>40</spinWidth>
+		<spinHeight>40</spinHeight>
+		<spinPosX>580</spinPosX>
+		<spinPosY>880</spinPosY>
+		<spinColor>ffffffff</spinColor>
+		<textureUp>icon_arrow_white_up_nofocus.png</textureUp>
+		<textureDown>icon_arrow_white_down_nofocus.png</textureDown>
+		<textureUpFocus>icon_arrow_white_up_focus.png</textureUpFocus>
+		<textureDownFocus>icon_arrow_white_down_focus.png</textureDownFocus>
+		<image></image>
+		<font>font14</font>
+		<textcolor>ff000000</textcolor>
+		<colordiffuse>ffffffff</colordiffuse>
+	</control>
+	<control>
+		<description>progress</description>
+		<type>progress</type>
+		<id>20</id>
+		<posX>260</posX>
+		<posY>20</posY>
+		<width>1400</width>
+		<height>40</height>
+		<texturebg>progress_background_topbar.png</texturebg>
+		<lefttexture>progress_blank.png</lefttexture>
+		<midtexture>progress_mid_white.png</midtexture>
+		<righttexture>progress_blank.png</righttexture>
+		<visible>no</visible>
+	</control>
+	<control>
+		<description>hscrollbar</description>
+		<type>hscrollbar</type>
+		<id>20</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<height>40</height>
+		<texturebg>scrollbar_horizontal_background.png</texturebg>
+		<lefttexture>scrollbar_horizontal_left.png</lefttexture>
+		<righttexture>scrollbar_horizontal_right.png</righttexture>
+	</control>
+	<control>
+		<description>vscrollbar</description>
+		<type>vscrollbar</type>
+		<id>20</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>40</width>
+		<scrollbarbg>scrollbar_vertical_background.png</scrollbarbg>
+		<scrollbartop>scrollbar_vertical_left.png</scrollbartop>
+		<scrollbarbottom>scrollbar_vertical_right.png</scrollbarbottom>
+	</control>
+	<control>
+		<description>spincontrol</description>
+		<type>spincontrol</type>
+		<id>2</id>
+		<posX>1060</posX>
+		<posY>883</posY>
+		<width>40</width>
+		<height>40</height>
+		<textureUp>icon_arrow_black_up_nofocus.png</textureUp>
+		<textureDown>icon_arrow_black_down_nofocus.png</textureDown>
+		<textureUpFocus>icon_arrow_black_up_focus.png</textureUpFocus>
+		<textureDownFocus>icon_arrow_black_down_focus.png</textureDownFocus>
+		<align>left</align>
+		<font>font14</font>
+		<reverse>yes</reverse>
+		<textcolor>ff000000</textcolor>
+		<disabledcolor>ff999999</disabledcolor>
+		<spintype>text</spintype>
+	</control>
+	<control>
+		<description>checkmark</description>
+		<type>checkmark</type>
+		<id>4</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<label>167</label>
+		<font>font14</font>
+		<textcolor>ff000000</textcolor>
+		<disabledcolor>aa000000</disabledcolor>
+		<textcolorNoFocus>ff000000</textcolorNoFocus>
+		<dimColor>ffffffff</dimColor>
+		<textureCheckmark>checkbox_on.png</textureCheckmark>
+		<textureCheckmarkNoFocus>checkbox_off.png</textureCheckmarkNoFocus>
+		<MarkWidth>40</MarkWidth>
+		<MarkHeight>40</MarkHeight>
+		<align>left</align>
+		<shadow>no</shadow>
+		<animation effect="zoom" start="100,100" end="105,105" time="100">focus</animation>
+		<animation effect="zoom" start="105,105" end="100,100" time="300">unfocus</animation>
+	</control>
+	<control>
+		<description>selectbutton</description>
+		<type>selectbutton</type>
+		<id>6</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>320</width>
+		<height>40</height>
+		<label>457</label>
+		<textXOff>35</textXOff>
+		<textYOff>0</textYOff>
+		<textXOff2>50</textXOff2>
+		<textYOff2>0</textYOff2>
+		<textureFocus>menu_focus_noicon.png</textureFocus>
+		<textureNoFocus></textureNoFocus>
+		<texturebg>menu_focus_noicon</texturebg>
+		<textureLeft>icon_arrow_black_left_nofocus.png</textureLeft>
+		<textureLeftFocus>icon_arrow_black_left_focus.png</textureLeftFocus>
+		<textureRight>icon_arrow_black_right_nofocus.png</textureRight>
+		<textureRightFocus>icon_arrow_black_right_focus.png</textureRightFocus>
+		<font>font13</font>
+		<textcolor>ff000000</textcolor>
+		<colordiffuse>ffffffff</colordiffuse>
+		<disabledcolor>ff000000</disabledcolor>
+		<textcolorNoFocus>ff000000</textcolorNoFocus>
+		<dimColor>ffffffff</dimColor>
+	</control>
+	<control>
+		<description>textboxscrollup</description>
+		<type>textboxscrollup</type>
+		<id>1</id>
+		<posX>0</posX>
+		<posY>0</posY>
+		<width>600</width>
+		<height>460</height>
+		<label></label>
+		<font>font14</font>
+		<textcolor>ff000000</textcolor>
+		<seperator>----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</seperator>
+	</control>
+	<control>
+		<description>group</description>
+		<type>group</type>
+		<dimColor>ffffffff</dimColor>
+	</control>
+</controls>

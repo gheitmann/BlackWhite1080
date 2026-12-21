@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<control>
+			<description>Background</description>
+			<type>image</type>
+			<id>104</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>80</height>
+			<texture>topbar_background.png</texture>
+		</control>
+		<control>
+			<description>Timeline</description>
+			<type>image</type>
+			<id>105</id>
+			<posX>260</posX>
+			<posY>20</posY>
+			<width>1400</width>
+			<height>40</height>
+			<texture>progress_background_topbar.png</texture>
+		</control>
+		<control>
+			<description>Progress Bar</description>
+			<type>progress</type>
+			<id>1</id>
+			<posX>249</posX>
+			<width>1422</width>
+			<label>#percentage</label>
+			<texturebg>-</texturebg>
+			<midtexture>progress_mid_white.png</midtexture>
+		</control>
+		<control>
+			<description>Start Time Info</description>
+			<type>label</type>
+			<id>101</id>
+			<posX>240</posX>
+			<posY>20</posY>
+			<label>#currentplaytime</label>
+			<align>right</align>
+			<textcolor>ffffffff</textcolor>
+		</control>
+		<control>
+			<description>End Time Info</description>
+			<type>label</type>
+			<id>102</id>
+			<posX>1680</posX>
+			<posY>20</posY>
+			<label>#duration</label>
+			<textcolor>ffffffff</textcolor>
+		</control>
+	</controls>
+</window>

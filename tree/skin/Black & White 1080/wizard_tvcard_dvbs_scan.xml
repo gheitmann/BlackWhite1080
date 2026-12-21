@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>624</id>
+	<defaultcontrol>5</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#category:1200</define>
+	<define>#itemshow:</define>
+	<controls>
+		<import>common.window.xml</import>
+		<import>common.panel0.xml</import>
+		<control>
+			<type>label</type>
+			<description></description>
+			<id>1</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<label>MediaPortal is now scanning for new radio stations and tv channels</label>
+		</control>
+		<control>
+			<type>listcontrol</type>
+			<description>channelList</description>
+			<id>24</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<width>720</width>
+			<height>200</height>
+		</control>
+		<control>
+			<description>Progress Bar BG</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>540</posY>
+			<width>680</width>
+			<height>40</height>
+			<texture>progress_background_dialog.png</texture>
+			<visible>Control.IsVisible(20)</visible>
+		</control>
+		<control>
+			<description>progress control</description>
+			<type>progress</type>
+			<id>20</id>
+			<posX>29</posX>
+			<posY>540</posY>
+			<width>702</width>
+			<height>40</height>
+			<texturebg>-</texturebg>
+			<midtexture>progress_mid_black.png</midtexture>
+			<visible>yes</visible>
+		</control>
+		<control>
+			<type>label</type>
+			<description>total channels found</description>
+			<id>26</id>
+			<posX>40</posX>
+			<posY>640</posY>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Press Next to continue the setup</description>
+			<id>27</id>
+			<posX>40</posX>
+			<posY>760</posY>
+			<label>200006</label>
+		</control>
+		<control>
+			<type>button</type>
+			<description>Back</description>
+			<id>25</id>
+			<posX>40</posX>
+			<posY>800</posY>
+			<label>200007</label>
+		</control>
+		<control>
+			<type>button</type>
+			<description>Next</description>
+			<id>26</id>
+			<posX>400</posX>
+			<posY>800</posY>
+			<label>200009</label>
+		</control>
+	</controls>
+</window>

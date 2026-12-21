@@ -1,0 +1,246 @@
+<window>
+	<id>4757</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#category:Online Videos</define>
+	<define>#subcategory:#header.label</define>
+	<define>#itemshow:#itemcount #itemtype</define>
+	<controls>
+		<import>common.window.video.xml</import>
+		<import>common.panel1200.xml</import>
+
+		<!-- *********************** Facade *********************** -->
+
+		<control>
+			<description>listcontrol</description>
+			<type>listcontrol</type>
+			<id>50</id>
+			<width>1000</width>
+			<textureFocus>list_medium_focus.png</textureFocus>
+			<font2>font13</font2>
+			<font3>font13</font3>
+			<textXOff2>990</textXOff2>
+			<textYOff2>-1</textYOff2>
+			<textXOff3>650</textXOff3>
+			<textYOff3>2</textYOff3>
+			<PinIconXOff>12</PinIconXOff>
+			<PinIconYOff>8</PinIconYOff>
+			<IconXOff>50</IconXOff>
+			<textXOff>60</textXOff>
+			<onleft>505</onleft>
+		</control>
+
+		<!-- *********************** Site Logos *********************** -->
+		
+		<control>
+			<description>Logos</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1520</posX>
+			<posY>170</posY>
+			<width>380</width>
+			<height>40</height>
+			<centered>no</centered>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#header.image</texture>
+		</control>
+
+		<!-- *********************** Menu *********************** -->
+
+		<control>
+			<description>Back</description>
+			<type>button</type>
+			<id>902</id>
+			<label>712</label>
+			<posX>40</posX>
+			<posY>260</posY>
+			<action>10</action>
+			<onup>21</onup>
+			<ondown>505</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_previous.png</texture>
+			<visible>Control.IsVisible(902)</visible>
+		</control>
+		<control>
+			<description>full update button</description>
+			<type>button</type>
+			<id>505</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<label>#OnlineVideos.Translation.FullUpdate.Label</label>
+			<onup>902</onup>
+			<ondown>503</ondown>
+		</control> 
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_settings.png</texture>
+			<visible>Control.IsVisible(503)</visible>
+		</control>
+		<control>
+			<description>Divider</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>340</posY>
+			<width>320</width>
+			<height>20</height>
+			<texture>menu_divider.png</texture>
+		</control>
+		<control>
+			<description>filter button</description>
+			<type>selectbutton</type>
+			<id>503</id>
+			<posX>40</posX>
+			<posY>360</posY>
+			<label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.State.Label</label>
+			<onup>505</onup>
+			<ondown>506</ondown>
+		</control>
+		<control>
+			<description>filter button for Creator</description>
+			<type>selectbutton</type>          
+			<id>506</id>
+			<posX>40</posX>
+			<posY>400</posY>
+			<label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.Creator.Label</label>
+			<onup>503</onup>
+			<ondown>507</ondown>
+		</control>
+		<control>
+			<description>filter button for Language</description>
+			<type>selectbutton</type>          
+			<id>507</id>
+			<posX>40</posX>
+			<posY>440</posY>
+			<label>#OnlineVideos.Translation.Filter.Label: #OnlineVideos.Translation.Language.Label</label>
+			<onup>506</onup>
+			<ondown>504</ondown>
+		</control>      
+		<control>
+			<description>Order By</description>
+			<type>selectbutton</type>
+			<id>504</id>
+			<posX>40</posX>
+			<posY>480</posY>
+			<label>#OnlineVideos.Translation.SortOptions.Label</label>
+			<onup>507</onup>
+			<ondown>502</ondown>
+		</control>
+		<control>
+			<description>refresh button</description>
+			<type>button</type>
+			<id>502</id>
+			<posX>40</posX>
+			<posY>520</posY>
+			<label>#OnlineVideos.Translation.Refresh.Label</label>
+			<onup>504</onup>
+			<ondown>99</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>520</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_settings.png</texture>
+			<visible>Control.IsVisible(502)</visible>
+		</control>
+
+		<!-- *********************** List Details *********************** -->
+
+		<control>
+			<description>Thumb BG</description>
+			<type>image</type>
+			<id>918</id>
+			<posX>1460</posX>
+			<posY>260</posY>
+			<width>420</width>
+			<height>320</height>
+			<texture>common_thumb_bg.png</texture>
+			<visible>facadeview.list+Control.HasThumb(90001)</visible>
+		</control>
+		<control>
+			<description>Thumb BG</description>
+			<type>image</type>
+			<id>919</id>
+			<posX>1460</posX>
+			<posY>260</posY>
+			<width>420</width>
+			<height>320</height>
+			<texture>common_nothumb_bg.png</texture>
+			<visible>!Control.IsVisible(918)+facadeview.list+[Control.IsVisible(916)|Control.IsVisible(917)]</visible>
+		</control>
+		<control>
+			<description>Thumb</description>
+			<type>image</type>
+			<id>90001</id>
+			<posX>1470</posX>
+			<posY>270</posY>
+			<width>400</width>
+			<height>300</height>
+			<texture>#selectedthumb</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>facadeview.list</visible>
+		</control>
+		<control>
+			<description>Owner Key</description>
+			<type>label</type>
+			<id>916</id>
+			<posX>1460</posX>
+			<posY>600</posY>
+			<width>420</width>
+			<label>#OnlineVideos.Translation.Creator.Label</label>
+			<textcolor>ff336699</textcolor>
+			<font>font11</font>
+			<visible>facadeview.list+!String.Contains(#OnlineVideos.owner,OnlineVideos.owner)+!String.Equals(#OnlineVideos.owner,None)+!String.Equals(#OnlineVideos.owner,)+!String.Equals(#OnlineVideos.owner, )+!String.Equals(#OnlineVideos.owner,  )+Control.HasText(920)</visible>
+		</control>
+		<control>
+			<description>Owner Value</description>
+			<type>fadelabel</type>
+			<id>920</id>
+			<posX>1460</posX>
+			<posY>630</posY>
+			<width>420</width>
+			<label>#OnlineVideos.owner</label>
+			<font>font13</font>
+			<visible>!Control.IsVisible(51)+facadeview.list+!String.Contains(#OnlineVideos.owner,OnlineVideos.owner)+!String.Equals(#OnlineVideos.owner,None)+!String.Equals(#OnlineVideos.owner,)+!String.Equals(#OnlineVideos.owner, )+!String.Equals(#OnlineVideos.owner,  )</visible>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Description Key</description>
+			<id>917</id>
+			<posX>1460</posX>
+			<posY>670</posY>
+			<width>420</width>
+			<label>Description</label>
+			<textcolor>ff336699</textcolor>
+			<font>font11</font>
+			<visible>!Control.IsVisible(51)+facadeview.list+!String.Contains(#OnlineVideos.desc,OnlineVideos.desc)+!String.Equals(#OnlineVideos.desc,None)+!String.Equals(#OnlineVideos.desc,)+!String.Equals(#OnlineVideos.desc, )+!String.Equals(#OnlineVideos.desc,  )</visible>
+		</control>
+		<control>
+			<description>Description Value</description>
+			<type>textboxscrollup</type>
+			<id>921</id>
+			<posX>1460</posX>
+			<posY>700</posY>
+			<width>420</width>
+			<height>160</height>
+			<label>#OnlineVideos.desc</label>
+			<font>font13</font>
+			<visible>!Control.IsVisible(51)+facadeview.list+!String.Contains(#OnlineVideos.desc,OnlineVideos.desc)+!String.Equals(#OnlineVideos.desc,None)+!String.Equals(#OnlineVideos.desc,)+!String.Equals(#OnlineVideos.desc, )+!String.Equals(#OnlineVideos.desc,  )</visible>
+		</control>
+	</controls>
+</window>

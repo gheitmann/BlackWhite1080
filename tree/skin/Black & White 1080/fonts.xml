@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<fonts>
+	<font>
+		<name>font8</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>8</height>
+		<bold>yes</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+	<font>
+		<name>font9</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>9</height>
+		<bold>yes</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+	<font>
+		<name>font11</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>11</height>
+		<bold>yes</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+	<font>
+		<name>font13</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>13</height>
+		<bold>yes</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+	<font>
+		<name>font14</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>14</height>
+		<bold>yes</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+	<font>
+		<name>font16</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>16</height>
+		<bold>yes</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+	<font>
+		<name>font18</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>18</height>
+		<bold>yes</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+	<font>
+		<name>font14nb</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>14</height>
+		<bold>no</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+	<font>
+		<name>font13nb</name>
+		<filename>Franklin Gothic Medium</filename>
+		<height>12</height>
+		<bold>no</bold>
+		<start>0</start>
+		<end>1536</end>
+	</font>
+</fonts>

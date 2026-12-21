@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>16000</id>
+	<defaultcontrol>0</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#category:InfoService</define>
+	<define>#subcategory:</define>
+	<define>#itemshow:</define>
+	<define>#InfoService.SkinSettings.Feeds.Layout.ShowFeedItemPublishTime:no</define>
+	<!-- possible skin settings
+	<define>#InfoService.SkinSettings.Feeds.Enabled:yes</define>
+	<define>#InfoService.SkinSettings.Feeds.General.RefreshFeedEvery:15</define>
+	<define>#InfoService.SkinSettings.Feeds.Layout.ShowFeedItemPublishTime:no</define>
+	<define>#InfoService.SkinSettings.Feeds.Layout.ItemPublishTimeAllFeeds:PublishTime/FeedName/Both</define>
+	<define>#InfoService.SkinSettings.Feeds.Layout.MaxItemsPerFeedForAllFeeds:6</define>
+	<define>#InfoService.SkinSettings.Feeds.Layout.MaxItemsForFeedTicker:10</define>
+	<define>#InfoService.SkinSettings.Feeds.TickerLayout.TickerMask:%itemtitle%</define>
+	<define>#InfoService.SkinSettings.Feeds.TickerLayout.Separator:::</define>
+	<define>#InfoService.SkinSettings.Weather.Enabled:yes</define>
+	<define>#InfoService.SkinSettings.Weather.General.RefreshWeatherEvery:45</define>
+	<define>#InfoService.SkinSettings.Twitter.Enabled:no</define>
+	<define>#InfoService.SkinSettings.Twitter.General.RefreshTwitterEvery:25</define>
+	<define>#InfoService.SkinSettings.Twitter.Layout.MaxItemsForTwitterTicker:5</define>
+	<define>#InfoService.SkinSettings.Twitter.TickerLayout.TickerMask:%message%</define>
+	<define>#InfoService.SkinSettings.Twitter.TickerLayout.Separator:::</define>
+	-->
+	<controls>
+		<import>common.window.xml</import>
+		<import>common.panel0.xml</import>
+		<import>common.rss.xml</import>
+	</controls>
+</window>

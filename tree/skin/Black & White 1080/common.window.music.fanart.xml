@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<control>
+			<description>Backdrop</description>
+			<type>multiimage</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<imagepath>backdrops_music</imagepath>
+			<timeperimage>120000</timeperimage>
+			<fadetime>1000</fadetime>
+			<loop>yes</loop>
+			<randomize>true</randomize>
+		</control>
+		<control>
+			<description>Fanart - Playing - Artist</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>fanart_music_artist\#Play.Current.Artist.jpg</texture>
+		</control>
+		<control>
+			<description>Fanart - Playing - Album</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>fanart_music_album\#Play.Current.Album.jpg</texture>
+		</control>
+		<control>
+			<description>Fanart - Selected - Artist</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>fanart_music_artist\#selecteditem.jpg</texture>
+		</control>
+		<control>
+			<description>Fanart - Selected - Album</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>fanart_music_album\#selecteditem.jpg</texture>
+		</control>
+	</controls>
+</window>

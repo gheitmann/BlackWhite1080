@@ -1,0 +1,951 @@
+<window>
+	<id>90478</id>
+	<defaultcontrol>901</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#category:Lyrics</define>
+	<define>#subcategory:</define>
+	<define>#itemshow:</define>
+	<define>#MyLyrics.BlacklistedControlIDs:901,902,903,904</define>
+	<define>#MyLyrics.UseEditControlsOnLRCPick:yes</define>
+	<controls>
+		<import>common.window.music.fanart.xml</import>
+		<import>common.panel1200.xml</import>
+		
+		<!-- *********************** Menu *********************** -->
+		<control>
+			<description>Home</description>
+			<type>button</type>
+			<id>901</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<hyperlink>35</hyperlink>
+			<label>2143</label>
+			<onleft>901</onleft>
+			<onright>20</onright>
+			<onup>17</onup>
+			<ondown>902</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_home.png</texture>
+		</control>
+		<control>
+			<description>Music</description>
+			<type>button</type>
+			<id>902</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<hyperlink>501</hyperlink>
+			<label>2</label>
+			<onleft>902</onleft>
+			<onright>20</onright>
+			<onup>901</onup>
+			<ondown>903</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_music.png</texture>
+		</control>
+		<control>
+			<description>Divider</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>340</posY>
+			<width>320</width>
+			<height>20</height>
+			<texture>menu_divider.png</texture>
+		</control>
+		<control>
+			<description>Now playing</description>
+			<type>button</type>
+			<id>903</id>
+			<posX>40</posX>
+			<posY>360</posY>
+			<label>4540</label>
+			<hyperlink>510</hyperlink>
+			<onleft>903</onleft>
+			<onright>20</onright>
+			<onup>902</onup>
+			<ondown>904</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>360</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_playing.png</texture>
+		</control>
+		<control>
+			<description>Current Playlist</description>
+			<type>button</type>
+			<id>904</id>
+			<posX>40</posX>
+			<posY>400</posY>
+			<label>4555</label>
+			<hyperlink>500</hyperlink>
+			<onleft>904</onleft>
+			<onright>20</onright>
+			<onup>903</onup>
+			<ondown>50</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>400</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_playlist.png</texture>
+		</control>
+		<control>
+			<description>Divider</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>440</posY>
+			<width>320</width>
+			<height>20</height>
+			<texture>menu_divider.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>Tag/Pick</description>
+			<type>button</type>
+			<id>50</id>
+			<posX>40</posX>
+			<posY>460</posY>
+			<label>Tag line</label>
+			<onleft>50</onleft>
+			<onright>50</onright>
+			<onup>904</onup>
+			<ondown>99</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>460</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_check.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		
+		<control>
+			<description>LrcPick status</description>
+			<type>label</type>
+			<id>1011</id>
+			<posX>1520</posX>
+			<posY>170</posY>
+			<width>480</width>
+			<font>font16</font>
+			<textcolor>ffffffff</textcolor>
+			<label></label>
+		</control>    
+		<control>
+			<description>Screen title</description>
+			<type>label</type>
+			<id>2</id>
+			<posX>1520</posX>
+			<posY>170</posY>
+			<width>480</width>
+			<font>font16</font>
+			<textcolor>ffffffff</textcolor>
+			<label>Title</label>
+			<visible>!Control.HasText(1011)</visible>
+		</control>
+
+		<control>
+			<type>label</type>
+			<description>Status</description>
+			<id>11</id>
+			<posX>420</posX>
+			<posY>260</posY>
+			<width>1200</width>
+			<font>font14</font>
+			<label>No media playing</label>
+		</control>
+		<control>
+			<type>fadelabel</type>
+			<description>track label</description>
+			<id>30</id>
+			<posX>320</posX>
+			<posY>155</posY>
+			<width>1200</width>
+			<font>font18</font>
+			<label>#Play.Current.Artist - #Play.Current.Title</label>
+		</control>
+		
+		<control>
+			<type>textbox</type>
+			<description>The Lyric area</description>
+			<id>20</id>
+			<posX>400</posX>
+			<posY>260</posY>
+			<width>960</width>
+			<height>640</height>
+			<spinPosX>400</spinPosX>
+			<label>-</label>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>901</onup>
+			<ondown>901</ondown>
+		</control>
+		<control>
+			<type>textbox</type>
+			<description>The Lyric area wide</description>
+			<id>21</id>
+			<posX>400</posX>
+			<posY>260</posY>
+			<width>1480</width>
+			<height>640</height>
+			<label>-</label>
+			<spinPosX>400</spinPosX>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>901</onup>
+			<ondown>901</ondown>
+		</control>
+		
+		<control>
+			<type>textboxscrollup</type>
+			<description>The Lyric area</description>
+			<id>1020</id>
+			<posX>400</posX>
+			<posY>260</posY>
+			<width>960</width>
+			<height>600</height>
+			<spinPosX>400</spinPosX>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>901</onup>
+			<ondown>901</ondown>
+		</control>
+		<control>
+			<type>textboxscrollup</type>
+			<description>The Lyric area wide</description>
+			<id>1021</id>
+			<posX>400</posX>
+			<posY>260</posY>
+			<width>1480</width>
+			<height>600</height>
+			<spinPosX>400</spinPosX>
+			<onleft>901</onleft>
+			<onright>901</onright>
+			<onup>901</onup>
+			<ondown>901</ondown>
+		</control>
+		
+		<control>
+			<type>image</type>
+			<description>album art image</description>
+			<id>112</id>
+			<posX>1380</posX>
+			<posY>260</posY>
+			<width>500</width>
+			<height>500</height>
+			<texture>-</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<visible>Player.HasMedia</visible>
+			<!--<visible>!Control.IsVisible(50)</visible>-->
+		</control>
+		<control>
+			<type>image</type>
+			<id>117</id>
+			<posX>1460</posX>
+			<posY>765</posY>
+			<width>340</width>
+			<height>25</height>
+			<texture>progress_background_dialog.png</texture>
+			<visible>Player.HasMedia</visible>
+		</control>
+		<control>
+			<type>progress</type>
+			<description>track progress</description>
+			<id>118</id>
+			<posX>1448</posX>
+			<posY>765</posY>
+			<width>364</width>
+			<height>25</height>
+			<label>#percentage</label>
+			<texturebg>-</texturebg>
+			<lefttexture>progress_blank25.png</lefttexture>
+			<midtexture>progress_mid_black25.png</midtexture>
+			<righttexture>progress_blank25.png</righttexture>
+			<visible>Player.HasMedia</visible>
+		</control>
+		<control>
+			<type>label</type>
+			<description>track progress label</description>
+			<id>24</id>
+			<posX>1380</posX>
+			<posY>760</posY>
+			<width>100</width>
+			<font>font13</font>
+			<label>#currentplaytime</label>
+			<visible>Player.HasMedia</visible>
+		</control>
+		<control>
+			<type>label</type>
+			<description>track duration label</description>
+			<id>25</id>
+			<posX>1880</posX>
+			<posY>760</posY>
+			<width>100</width>
+			<font>font13</font>
+			<label>#duration</label>
+			<align>right</align>
+			<visible>Player.HasMedia</visible>
+		</control>
+		<control>
+			<type>label</type>
+			<description>up next label</description>
+			<id>22</id>
+			<posX>1880</posX>
+			<posY>800</posY>
+			<width>480</width>
+			<font>font11</font>
+			<label>4541</label>
+			<textcolor>ff909090</textcolor>
+			<align>right</align>
+			<visible>Player.HasMedia</visible>
+		</control>
+		<control>
+			<type>label</type>
+			<description>next track label</description>
+			<id>121</id>
+			<posX>1880</posX>
+			<posY>830</posY>
+			<width>500</width>
+			<font>font13</font>
+			<label>#Play.Next.Artist - #Play.Next.Title</label>
+			<align>right</align>
+			<visible>Player.HasMedia</visible>
+		</control>
+
+		<control>
+			<type>label</type>
+			<description>line 0</description>
+			<id>400</id>
+			<posX>400</posX>
+			<posY>260</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 0</description>
+			<id>500</id>
+			<posX>400</posX>
+			<posY>260</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 1</description>
+			<id>401</id>
+			<posX>400</posX>
+			<posY>300</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 1</description>
+			<id>501</id>
+			<posX>400</posX>
+			<posY>300</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 2</description>
+			<id>402</id>
+			<posX>400</posX>
+			<posY>340</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 2</description>
+			<id>502</id>
+			<posX>400</posX>
+			<posY>340</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 3</description>
+			<id>403</id>
+			<posX>400</posX>
+			<posY>380</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 3</description>
+			<id>503</id>
+			<posX>400</posX>
+			<posY>380</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 4</description>
+			<id>404</id>
+			<posX>400</posX>
+			<posY>420</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 4</description>
+			<id>504</id>
+			<posX>400</posX>
+			<posY>420</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 5</description>
+			<id>405</id>
+			<posX>400</posX>
+			<posY>460</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 5</description>
+			<id>505</id>
+			<posX>400</posX>
+			<posY>460</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 6</description>
+			<id>406</id>
+			<posX>400</posX>
+			<posY>500</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 6</description>
+			<id>506</id>
+			<posX>400</posX>
+			<posY>500</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 7</description>
+			<id>407</id>
+			<posX>400</posX>
+			<posY>540</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 7</description>
+			<id>507</id>
+			<posX>400</posX>
+			<posY>540</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 8</description>
+			<id>408</id>
+			<posX>400</posX>
+			<posY>580</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 8</description>
+			<id>508</id>
+			<posX>400</posX>
+			<posY>580</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 9</description>
+			<id>409</id>
+			<posX>400</posX>
+			<posY>620</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 9</description>
+			<id>509</id>
+			<posX>400</posX>
+			<posY>620</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 10</description>
+			<id>410</id>
+			<posX>400</posX>
+			<posY>660</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 10</description>
+			<id>510</id>
+			<posX>400</posX>
+			<posY>660</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 11</description>
+			<id>411</id>
+			<posX>400</posX>
+			<posY>700</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 11</description>
+			<id>511</id>
+			<posX>400</posX>
+			<posY>700</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 12</description>
+			<id>412</id>
+			<posX>400</posX>
+			<posY>740</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 12</description>
+			<id>512</id>
+			<posX>400</posX>
+			<posY>740</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 0</description>
+			<id>200</id>
+			<posX>550</posX>
+			<posY>260</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 0</description>
+			<id>300</id>
+			<posX>550</posX>
+			<posY>260</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 1</description>
+			<id>201</id>
+			<posX>550</posX>
+			<posY>300</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 1</description>
+			<id>301</id>
+			<posX>550</posX>
+			<posY>300</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 2</description>
+			<id>202</id>
+			<posX>550</posX>
+			<posY>340</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 2</description>
+			<id>302</id>
+			<posX>550</posX>
+			<posY>340</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 3</description>
+			<id>203</id>
+			<posX>550</posX>
+			<posY>380</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 3</description>
+			<id>303</id>
+			<posX>550</posX>
+			<posY>380</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 4</description>
+			<id>204</id>
+			<posX>550</posX>
+			<posY>420</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 4</description>
+			<id>304</id>
+			<posX>550</posX>
+			<posY>420</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 5</description>
+			<id>205</id>
+			<posX>550</posX>
+			<posY>460</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 5</description>
+			<id>305</id>
+			<posX>550</posX>
+			<posY>460</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 6</description>
+			<id>206</id>
+			<posX>550</posX>
+			<posY>500</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 6</description>
+			<id>306</id>
+			<posX>550</posX>
+			<posY>500</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 7</description>
+			<id>207</id>
+			<posX>550</posX>
+			<posY>540</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 7</description>
+			<id>307</id>
+			<posX>550</posX>
+			<posY>540</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 8</description>
+			<id>208</id>
+			<posX>550</posX>
+			<posY>580</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 8</description>
+			<id>308</id>
+			<posX>550</posX>
+			<posY>580</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 9</description>
+			<id>209</id>
+			<posX>550</posX>
+			<posY>620</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 9</description>
+			<id>309</id>
+			<posX>550</posX>
+			<posY>620</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 10</description>
+			<id>210</id>
+			<posX>550</posX>
+			<posY>660</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 10</description>
+			<id>310</id>
+			<posX>550</posX>
+			<posY>660</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 11</description>
+			<id>211</id>
+			<posX>550</posX>
+			<posY>700</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 11</description>
+			<id>311</id>
+			<posX>550</posX>
+			<posY>700</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 12</description>
+			<id>212</id>
+			<posX>550</posX>
+			<posY>740</posY>
+			<width>960</width>
+			<label></label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>line 12</description>
+			<id>312</id>
+			<posX>550</posX>
+			<posY>740</posY>
+			<width>960</width>
+			<label></label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 0</description>
+			<id>600</id>
+			<posX>400</posX>
+			<posY>260</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 1</description>
+			<id>601</id>
+			<posX>400</posX>
+			<posY>300</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 2</description>
+			<id>602</id>
+			<posX>400</posX>
+			<posY>340</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 3</description>
+			<id>603</id>
+			<posX>400</posX>
+			<posY>380</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 4</description>
+			<id>604</id>
+			<posX>400</posX>
+			<posY>420</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 5</description>
+			<id>605</id>
+			<posX>400</posX>
+			<posY>460</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 6</description>
+			<id>606</id>
+			<posX>400</posX>
+			<posY>500</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 7</description>
+			<id>607</id>
+			<posX>400</posX>
+			<posY>540</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 8</description>
+			<id>608</id>
+			<posX>400</posX>
+			<posY>580</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 9</description>
+			<id>609</id>
+			<posX>400</posX>
+			<posY>620</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 10</description>
+			<id>610</id>
+			<posX>400</posX>
+			<posY>660</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 11</description>
+			<id>611</id>
+			<posX>400</posX>
+			<posY>700</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+		<control>
+			<type>label</type>
+			<description>time 12</description>
+			<id>612</id>
+			<posX>400</posX>
+			<posY>740</posY>
+			<label>[xx:xx:xx]</label>
+			<textcolor>ff909090</textcolor>			
+		</control>
+	</controls>
+</window>

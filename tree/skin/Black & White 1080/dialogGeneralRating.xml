@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>28380</id>
+	<defaultcontrol>10</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+		<import>common.dialog.xml</import>
+		
+		<control>
+			<description>1 Star</description>
+			<type>checkbutton</type>
+			<id>100</id>
+			<posX>620</posX>
+			<posY>440</posY>
+			<width>32</width>
+			<height>32</height>
+			<textureFocus>star_yellow.png</textureFocus>
+			<textureNoFocus>star_yellow.png</textureNoFocus>
+			<textureCheckmark>star_white.png</textureCheckmark>
+			<textureCheckmarkNoFocus>star_white.png</textureCheckmarkNoFocus>
+			<onup>101</onup>
+			<ondown>0</ondown>
+			<onleft>0</onleft>
+			<onright>101</onright>
+					<markWidth>32</markWidth>
+			<markHeight>32</markHeight>
+			<markXOff>0</markXOff>
+			<markYOff>0</markYOff>
+			<markalign>left</markalign>
+			<markvalign>top</markvalign>
+		</control>
+
+		<control>
+			<description>2 Star</description>
+			<type>checkbutton</type>
+			<id>101</id>
+			<posX>660</posX>
+			<posY>440</posY>
+			<width>32</width>
+			<height>32</height>
+			<textureFocus>star_yellow.png</textureFocus>
+			<textureNoFocus>star_yellow.png</textureNoFocus>
+			<textureCheckmark>star_white.png</textureCheckmark>
+			<textureCheckmarkNoFocus>star_white.png</textureCheckmarkNoFocus>
+			<onup>102</onup>
+			<ondown>100</ondown>
+			<onleft>100</onleft>
+			<onright>102</onright>
+					<markWidth>32</markWidth>
+			<markHeight>32</markHeight>
+			<markXOff>0</markXOff>
+			<markYOff>0</markYOff>
+			<markalign>left</markalign>
+			<markvalign>top</markvalign>
+		</control>
+		
+		<control>
+			<description>3 Star</description>
+			<type>checkbutton</type>
+			<id>102</id>
+			<posX>700</posX>
+			<posY>440</posY>
+			<width>32</width>
+			<height>32</height>
+			<textureFocus>star_yellow.png</textureFocus>
+			<textureNoFocus>star_yellow.png</textureNoFocus>
+			<textureCheckmark>star_white.png</textureCheckmark>
+			<textureCheckmarkNoFocus>star_white.png</textureCheckmarkNoFocus>
+			<onup>103</onup>
+			<ondown>101</ondown>
+			<onleft>101</onleft>
+			<onright>103</onright>
+					<markWidth>32</markWidth>
+			<markHeight>32</markHeight>
+			<markXOff>0</markXOff>
+			<markYOff>0</markYOff>
+			<markalign>left</markalign>
+			<markvalign>top</markvalign>
+		</control>
+		
+		<control>
+			<description>4 Star</description>
+			<type>checkbutton</type>
+			<id>103</id>
+			<posX>740</posX>
+			<posY>440</posY>
+			<width>32</width>
+			<height>32</height>
+			<textureFocus>star_yellow.png</textureFocus>
+			<textureNoFocus>star_yellow.png</textureNoFocus>
+			<textureCheckmark>star_white.png</textureCheckmark>
+			<textureCheckmarkNoFocus>star_white.png</textureCheckmarkNoFocus>
+			<onup>104</onup>
+			<ondown>102</ondown>
+			<onleft>102</onleft>
+			<onright>104</onright>
+					<markWidth>32</markWidth>
+			<markHeight>32</markHeight>
+			<markXOff>0</markXOff>
+			<markYOff>0</markYOff>
+			<markalign>left</markalign>
+			<markvalign>top</markvalign>
+		</control>
+		
+		<control>
+			<description>5 Star</description>
+			<type>checkbutton</type>
+			<id>104</id>
+			<posX>780</posX>
+			<posY>440</posY>
+			<width>32</width>
+			<height>32</height>
+			<textureFocus>star_yellow.png</textureFocus>
+			<textureNoFocus>star_yellow.png</textureNoFocus>
+			<textureCheckmark>star_white.png</textureCheckmark>
+			<textureCheckmarkNoFocus>star_white.png</textureCheckmarkNoFocus>
+			<onup>0</onup>
+			<ondown>103</ondown>
+			<onleft>103</onleft>
+			<onright>0</onright>
+					<markWidth>32</markWidth>
+			<markHeight>32</markHeight>
+			<markXOff>0</markXOff>
+			<markYOff>0</markYOff>
+			<markalign>left</markalign>
+			<markvalign>top</markvalign>
+		</control>
+		
+		<control>
+			<description>dialog text</description>
+			<type>label</type>
+			<id>7</id>
+			<posX>620</posX>
+			<posY>480</posY>
+			<width>680</width>
+					<markWidth>680</markWidth>
+			<markHeight>32</markHeight>
+			<markXOff>0</markXOff>
+			<markYOff>0</markYOff>
+			<markalign>left</markalign>
+			<markvalign>top</markvalign>
+		</control>
+		
+	</controls>
+</window>

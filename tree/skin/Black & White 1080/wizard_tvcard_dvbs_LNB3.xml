@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>623</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#category:1200</define>
+	<define>#itemshow:</define>
+	<controls>
+		<import>common.window.xml</import>
+		<import>common.panel0.xml</import>
+		<control>
+			<type>label</type>
+			<description></description>
+			<id>1</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<label>Please select the satellite for each LNB</label>
+		</control>
+		<control>
+			<type>button</type>
+			<id>50</id>
+			<posX>40</posX>
+			<posY>340</posY>
+			<label>LNB 1</label>
+		</control>
+		<control>
+			<type>button</type>
+			<id>51</id>
+			<posX>40</posX>
+			<posY>380</posY>
+			<label>LNB 2</label>
+		</control>
+		<control>
+			<type>button</type>
+			<id>52</id>
+			<posX>40</posX>
+			<posY>420</posY>
+			<label>LNB 3</label>
+		</control>
+		<control>
+			<type>button</type>
+			<id>53</id>
+			<posX>40</posX>
+			<posY>460</posY>
+			<label>LNB 4</label>
+		</control>
+		<control>
+			<type>label</type>
+			<id>10</id>
+			<posX>420</posX>
+			<posY>340</posY>
+			<label>LNB1:</label>
+		</control>
+		<control>
+			<type>label</type>
+			<id>11</id>
+			<posX>420</posX>
+			<posY>380</posY>
+			<label>LNB2:</label>
+		</control>
+		<control>
+			<type>label</type>
+			<id>12</id>
+			<posX>420</posX>
+			<posY>420</posY>
+			<label>LNB3:</label>
+		</control>
+		<control>
+			<type>label</type>
+			<id>13</id>
+			<posX>420</posX>
+			<posY>460</posY>
+			<label>LNB4:</label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Press Next to continue the setup</description>
+			<id>27</id>
+			<posX>40</posX>
+			<posY>760</posY>
+			<label>200006</label>
+		</control>
+		<control>
+			<type>button</type>
+			<description>Back</description>
+			<id>25</id>
+			<posX>40</posX>
+			<posY>800</posY>
+			<label>200007</label>
+		</control>
+		<control>
+			<type>button</type>
+			<description>Next</description>
+			<id>26</id>
+			<posX>400</posX>
+			<posY>800</posY>
+			<label>200009</label>
+		</control>
+	</controls>
+</window>

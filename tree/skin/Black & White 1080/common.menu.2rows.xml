@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<control>
+			<description>1 - Button</description>
+			<type>button</type>
+			<id>99201</id>
+			<posX>40</posX>
+			<posY>340</posY>
+			<width>300</width>
+			<height>180</height>
+			<textureFocus>basichome_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<hyperlink>#item1hyperlink</hyperlink>
+			<label></label>
+			<onright>99202</onright>
+			<onup>21</onup>
+			<ondown>99205</ondown>
+		</control>
+		<control>
+			<description>1 - Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>125</posX>
+			<posY>350</posY>
+			<width>130</width>
+			<height>130</height>
+			<texture>#item1icon</texture>
+		</control>
+		<control>
+			<description>1 - Text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>40</posX>
+			<posY>480</posY>
+			<width>300</width>
+			<height>40</height>
+			<label>#item1label</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>1 - Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>#item1hover</texture>
+			<animation effect="fade" time="1000">VisibleChange</animation>
+			<visible>Control.HasFocus(99201)</visible>
+		</control>
+		<control>
+			<description>2 - Button</description>
+			<type>button</type>
+			<id>99202</id>
+			<posX>340</posX>
+			<posY>340</posY>
+			<width>300</width>
+			<height>180</height>
+			<textureFocus>basichome_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<hyperlink>#item2hyperlink</hyperlink>
+			<label></label>
+			<onleft>99201</onleft>
+			<onright>99203</onright>
+			<onup>21</onup>
+			<ondown>99206</ondown>
+		</control>
+		<control>
+			<description>2 - Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>425</posX>
+			<posY>350</posY>
+			<width>130</width>
+			<height>130</height>
+			<texture>#item2icon</texture>
+		</control>
+		<control>
+			<description>2 - Text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>340</posX>
+			<posY>480</posY>
+			<width>300</width>
+			<height>40</height>
+			<label>#item2label</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>2 - Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>#item2hover</texture>
+			<animation effect="fade" time="1000">VisibleChange</animation>
+			<visible>Control.HasFocus(99202)</visible>
+		</control>
+		<control>
+			<description>3 - Button</description>
+			<type>button</type>
+			<id>99203</id>
+			<posX>640</posX>
+			<posY>340</posY>
+			<width>300</width>
+			<height>180</height>
+			<textureFocus>basichome_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<hyperlink>#item3hyperlink</hyperlink>
+			<label></label>
+			<onleft>99202</onleft>
+			<onright>99204</onright>
+			<onup>21</onup>
+			<ondown>99207</ondown>
+		</control>
+		<control>
+			<description>3 - Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>725</posX>
+			<posY>350</posY>
+			<width>130</width>
+			<height>130</height>
+			<texture>#item3icon</texture>
+		</control>
+		<control>
+			<description>3 - Text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>640</posX>
+			<posY>480</posY>
+			<width>300</width>
+			<height>40</height>
+			<label>#item3label</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>3 - Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>#item3hover</texture>
+			<animation effect="fade" time="1000">VisibleChange</animation>
+			<visible>Control.HasFocus(99203)</visible>
+		</control>
+		<control>
+			<description>4 - Button</description>
+			<type>button</type>
+			<id>99204</id>
+			<posX>940</posX>
+			<posY>340</posY>
+			<width>300</width>
+			<height>180</height>
+			<textureFocus>basichome_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<hyperlink>#item4hyperlink</hyperlink>
+			<label></label>
+			<onleft>99203</onleft>
+			<onup>21</onup>
+			<ondown>99208</ondown>
+		</control>
+		<control>
+			<description>4 - Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1025</posX>
+			<posY>350</posY>
+			<width>130</width>
+			<height>130</height>
+			<texture>#item4icon</texture>
+		</control>
+		<control>
+			<description>4 - Text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>940</posX>
+			<posY>480</posY>
+			<width>300</width>
+			<height>40</height>
+			<label>#item4label</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>4 - Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>#item4hover</texture>
+			<animation effect="fade" time="1000">VisibleChange</animation>
+			<visible>Control.HasFocus(99204)</visible>
+		</control>
+		<control>
+			<description>5 - Button</description>
+			<type>button</type>
+			<id>99205</id>
+			<posX>40</posX>
+			<posY>580</posY>
+			<width>300</width>
+			<height>180</height>
+			<textureFocus>basichome_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<hyperlink>#item5hyperlink</hyperlink>
+			<label></label>
+			<onright>99206</onright>
+			<onup>99201</onup>
+			<ondown>99</ondown>
+		</control>
+		<control>
+			<description>5 - Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>125</posX>
+			<posY>590</posY>
+			<width>130</width>
+			<height>130</height>
+			<texture>#item5icon</texture>
+		</control>
+		<control>
+			<description>5 - Text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>40</posX>
+			<posY>720</posY>
+			<width>300</width>
+			<height>40</height>
+			<label>#item5label</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>5 - Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>#item5hover</texture>
+			<animation effect="fade" time="1000">VisibleChange</animation>
+			<visible>Control.HasFocus(99205)</visible>
+		</control>
+		<control>
+			<description>6 - Button</description>
+			<type>button</type>
+			<id>99206</id>
+			<posX>340</posX>
+			<posY>580</posY>
+			<width>300</width>
+			<height>180</height>
+			<textureFocus>basichome_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<hyperlink>#item6hyperlink</hyperlink>
+			<label></label>
+			<onleft>99205</onleft>
+			<onright>99207</onright>
+			<onup>99202</onup>
+			<ondown>99</ondown>
+		</control>
+		<control>
+			<description>6 - Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>425</posX>
+			<posY>590</posY>
+			<width>130</width>
+			<height>130</height>
+			<texture>#item6icon</texture>
+		</control>
+		<control>
+			<description>6 - Text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>340</posX>
+			<posY>720</posY>
+			<width>300</width>
+			<height>40</height>
+			<label>#item6label</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>6 - Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>#item6hover</texture>
+			<animation effect="fade" time="1000">VisibleChange</animation>
+			<visible>Control.HasFocus(99206)</visible>
+		</control>
+		<control>
+			<description>7 - Button</description>
+			<type>button</type>
+			<id>99207</id>
+			<posX>640</posX>
+			<posY>580</posY>
+			<width>300</width>
+			<height>180</height>
+			<textureFocus>basichome_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<hyperlink>#item7hyperlink</hyperlink>
+			<label></label>
+			<onleft>99206</onleft>
+			<onright>99208</onright>
+			<onup>99203</onup>
+			<ondown>99</ondown>
+		</control>
+		<control>
+			<description>7 - Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>725</posX>
+			<posY>590</posY>
+			<width>130</width>
+			<height>130</height>
+			<texture>#item7icon</texture>
+		</control>
+		<control>
+			<description>7 - Text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>640</posX>
+			<posY>720</posY>
+			<width>300</width>
+			<height>40</height>
+			<label>#item7label</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>7 - Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>#item7hover</texture>
+			<animation effect="fade" time="1000">VisibleChange</animation>
+			<visible>Control.HasFocus(99207)</visible>
+		</control>
+		<control>
+			<description>8 - Button</description>
+			<type>button</type>
+			<id>99208</id>
+			<posX>940</posX>
+			<posY>580</posY>
+			<width>300</width>
+			<height>180</height>
+			<textureFocus>basichome_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<hyperlink>#item8hyperlink</hyperlink>
+			<label></label>
+			<onleft>99207</onleft>
+			<onup>99204</onup>
+			<ondown>99</ondown>
+		</control>
+		<control>
+			<description>8 - Icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1025</posX>
+			<posY>590</posY>
+			<width>130</width>
+			<height>130</height>
+			<texture>#item8icon</texture>
+		</control>
+		<control>
+			<description>8 - Text</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>940</posX>
+			<posY>720</posY>
+			<width>300</width>
+			<height>40</height>
+			<label>#item8label</label>
+			<align>center</align>
+		</control>
+		<control>
+			<description>8 - Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>#item8hover</texture>
+			<animation effect="fade" time="1000">VisibleChange</animation>
+			<visible>Control.HasFocus(99208)</visible>
+		</control>
+	</controls>
+</window>

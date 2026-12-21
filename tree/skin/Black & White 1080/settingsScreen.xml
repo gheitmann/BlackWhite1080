@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>9</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#category:5</define>
+	<define>#subcategory:6023</define>
+	<define>#itemshow:</define>
+	<controls>
+		<import>common.window.xml</import>
+		<import>common.panel600.xml</import>
+		
+		<!-- *********************** Menu *********************** -->
+		
+		<control>
+			<description>Home</description>
+			<type>button</type>
+			<id>901</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<hyperlink>35</hyperlink>
+			<label>2143</label>
+			<onright>2</onright>
+			<onup>21</onup>
+			<ondown>902</ondown>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_home.png</texture>
+		</control>
+		<control>
+			<description>Settings</description>
+			<type>button</type>
+			<id>902</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<hyperlink>4</hyperlink>
+			<label>5</label>
+			<onright>2</onright>
+			<onup>901</onup>
+		</control>
+		<control>
+			<type>image</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>300</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>menu_settings.png</texture>
+		</control>
+		
+		<!-- *********************** Options *********************** -->
+		
+		<control>
+			<description>UI Calibration button</description>
+			<type>button</type>
+			<id>2</id>
+			<label>213</label>
+			<hyperlink>10</hyperlink>
+			<posX>400</posX>
+			<posY>260</posY>
+			<width>720</width>
+			<height>40</height>
+			<textXOff>20</textXOff>
+			<textYOff>0</textYOff>
+			<textureFocus>list_short_focus.png</textureFocus>
+			<textureNoFocus>blank.png</textureNoFocus>
+			<onup>21</onup>
+			<ondown>3</ondown>
+			<onleft>901</onleft>
+		</control>
+		<control>
+			<description>Screen Calibration button</description>
+			<type>button</type>
+			<id>3</id>
+			<label>214</label>
+			<hyperlink>11</hyperlink>
+			<posX>400</posX>
+			<posY>300</posY>
+			<width>720</width>
+			<height>40</height>
+			<textXOff>20</textXOff>
+			<textYOff>0</textYOff>
+			<textureFocus>list_short_focus.png</textureFocus>
+			<textureNoFocus>blank.png</textureNoFocus>
+			<onup>2</onup>
+			<ondown>4</ondown>
+			<onleft>901</onleft>
+		</control>
+		<control>
+			<description>Scroll speed button</description>
+			<type>button</type>
+			<id>4</id>
+			<label>673</label>
+			<hyperlink>31</hyperlink>
+			<posX>400</posX>
+			<posY>340</posY>
+			<width>720</width>
+			<height>40</height>
+			<textXOff>20</textXOff>
+			<textYOff>0</textYOff>
+			<textureFocus>list_short_focus.png</textureFocus>
+			<textureNoFocus>blank.png</textureNoFocus>
+			<onup>3</onup>
+			<ondown>99</ondown>
+			<onleft>901</onleft>
+		</control>
+		
+	</controls>
+</window>

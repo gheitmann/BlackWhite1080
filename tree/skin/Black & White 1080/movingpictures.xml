@@ -1,0 +1,880 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<id>96742</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#largeicons.available:true</define>
+	<define>#largeicons.backdrop.used:true</define>
+	<define>#smallicons.available:true</define>
+	<define>#smallicons.backdrop.used:true</define>
+	<define>#list.available:true</define>
+	<define>#list.backdrop.used:true</define>
+	<define>#filmstrip.available:true</define>
+	<define>#filmstrip.backdrop.used:true</define>
+	<define>#categories.backdrop.used:false</define>
+	<define>#details.backdrop.used:true</define> 
+	<controls>
+		
+		<!-- *********************************** Dummy labels *********************************** -->
+		
+		<control>
+			<description>Visibile when filtering by watched flag. Only unwatched movies are listed.</description>
+			<type>label</type>
+			<id>8</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visibile when the currently selected movie has been watched</description>
+			<type>label</type>
+			<id>9</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visibile when filtering by remote control searching.</description>
+			<type>label</type>
+			<id>10</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		<control>
+			<description>Visibile when movies are filtered.</description>
+			<type>image</type>
+			<id>17</id>
+			<posX>-50</posX>
+			<posY>-50</posY>
+			<width>0</width>
+		</control>
+		
+		<!-- *********************************** Backgrounds *********************************** -->
+		
+		<control>
+			<description>Backdrop</description>
+			<type>multiimage</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<imagepath>backdrops_movies</imagepath>
+			<timeperimage>120000</timeperimage>
+			<fadetime>1000</fadetime>
+			<loop>yes</loop>
+			<randomize>true</randomize>
+		</control>
+		<control>
+			<description>Movie Backdrop (Fan Art) - Plug-in sets to invisible, if no art.</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>#MovingPictures.Backdrop</texture>
+			<animation effect="fade" start="0" end="100" time="3000">WindowOpen</animation>
+			<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+		</control>
+		<control>
+			<description>Alternate Movie Backdrop - Toggles Load with Component 1 for animations on visibiltiy</description>
+			<type>image</type>
+			<id>11</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>#MovingPictures.Backdrop2</texture>
+			<animation effect="fade" start="0" end="100" time="200">Visible</animation>
+			<animation effect="fade" start="100" end="0" time="200" delay="200">Hidden</animation>
+		</control>
+		
+		<!-- *********************************** Panel *********************************** -->
+		
+		<control>
+			<description>Panel</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>140</posY>
+			<width>1920</width>
+			<height>780</height>
+			<texture>panel_900.png</texture>
+			<visible>Control.IsVisible(50)|Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Panel</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>140</posY>
+			<width>1920</width>
+			<height>780</height>
+			<texture>panel_1200.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>20</posX>
+			<posY>165</posY>
+			<width>260</width>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<label>#MovingPictures.Settings.HomeScreenName</label>
+		</control>
+		<control>
+			<description>Label 2 - Current Category</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>320</posX>
+			<posY>155</posY>
+			<width>860</width>
+			<height>40</height>
+			<font>font18</font>
+			<textcolor>ff000000</textcolor>
+			<label>#MovingPictures.CurrentNode.name</label>
+			<visible>[Control.IsVisible(50)|Control.IsVisible(51)]+!Control.IsVisible(17)</visible>
+		</control>
+		<control>
+			<description>Label 2 - Current Category / Filter</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>320</posX>
+			<posY>155</posY>
+			<width>860</width>
+			<height>40</height>
+			<font>font18</font>
+			<textcolor>ff000000</textcolor>
+			<label>#MovingPictures.CurrentNode.name / #MovingPictures.Filter.Name</label>
+			<visible>[Control.IsVisible(50)|Control.IsVisible(51)]+Control.IsVisible(17)</visible>
+		</control>
+		<control>
+			<description>Label 2 - Movie title</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>320</posX>
+			<posY>155</posY>
+			<width>1160</width>
+			<height>40</height>
+			<font>font18</font>
+			<textcolor>ff000000</textcolor>
+			<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Number of objects</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>880</posY>
+			<font>font14</font>
+			<label>#MovingPictures.general.filteredmoviecount #MovingPictures.Translation.Movies.Label</label>
+			<textcolor>ffffffff</textcolor>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1880</posX>
+			<posY>880</posY>
+			<label>#date | #time</label>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+		
+		<control>
+			<description>Change View</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>1180</posX>
+			<posY>185</posY>
+			<width>290</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label>#MovingPictures.Translation.ChangeView.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>Filter By</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>1380</posX>
+			<posY>185</posY>
+			<width>290</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label>#MovingPictures.Translation.FilterBy.Label</label>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>Sort Direction</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1580</posX>
+			<posY>180</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>movingpictures_Sort#MovingPictures.Sort.Direction.png</texture>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>Sort By</description>
+			<type>button</type>
+			<id>14</id>
+			<posX>1580</posX>
+			<posY>185</posY>
+			<width>290</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label>#MovingPictures.Translation.SortBy.Label: #MovingPictures.Sort.Field</label>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>Parental Controls Lock Indicator - Off</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1870</posX>
+			<posY>170</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>lock_off.png</texture>
+		</control>
+		<control>
+			<description>Parental Controls Lock Indicator - Of</description>
+			<type>image</type>
+			<id>16</id>
+			<posX>1870</posX>
+			<posY>170</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>lock_on.png</texture>
+		</control>
+		<control>
+			<description>Parental Controls</description>
+			<type>button</type>
+			<id>15</id>
+			<posX>1870</posX>
+			<posY>170</posY>
+			<width>40</width>
+			<height>40</height>
+			<textureFocus>lock_focus.png</textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label></label>
+		</control>
+		
+		<!-- *********************************** Working *********************************** -->
+		
+		<control>
+			<description>Import Animation</description>
+			<type>animation</type>
+			<id>13</id>
+			<posX>840</posX>
+			<posY>880</posY>
+			<width>440</width>
+			<height>40</height>
+			<textures>tvseries_waiting_1.png;tvseries_waiting_2.png;tvseries_waiting_3.png;tvseries_waiting_4.png;tvseries_waiting_5.png;tvseries_waiting_6.png;tvseries_waiting_7.png;tvseries_waiting_8.png;tvseries_waiting_9.png;tvseries_waiting_10.png;tvseries_waiting_11.png;tvseries_waiting_12.png;tvseries_waiting_13.png;tvseries_waiting_14.png;tvseries_waiting_15.png;tvseries_waiting_16.png;tvseries_waiting_17.png;tvseries_waiting_18.png;tvseries_waiting_19.png;tvseries_waiting_20.png</textures>
+			<Duration>00:00:02</Duration>
+			<keepaspectratio>yes</keepaspectratio>
+		</control>
+		
+		<!-- *********************************** Facadeview *********************************** -->
+		
+		<control>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<id>51</id>
+			<control>
+				<description>Categories List</description>
+				<type>listcontrol</type>
+				<id>51</id>
+				<posX>40</posX>
+				<posY>250</posY>
+				<width>720</width>
+				<height>650</height>
+				<spinPosX>660</spinPosX>
+				<spinAlign>right</spinAlign>
+				<textXOff2>700</textXOff2>
+				<textureFocus>list_short_focus.png</textureFocus>
+				<textureNoFocus></textureNoFocus>
+				<onright>2</onright>
+			</control>
+		</control>
+		<control>
+			<description>composite control consisting of a list control and a thumbnail panel</description>
+			<type>facadeview</type>
+			<id>50</id>
+			<control>
+				<description>Movie List</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<posX>40</posX>
+				<posY>250</posY>
+				<width>720</width>
+				<height>650</height>
+				<spinPosX>660</spinPosX>
+				<spinAlign>right</spinAlign>
+				<textXOff2>700</textXOff2>
+				<textureFocus>list_short_focus.png</textureFocus>
+				<textureNoFocus></textureNoFocus>
+				<remoteColor>ff990000</remoteColor>
+				<onright>2</onright>
+			</control>
+			<control>
+				<description>Thumbnail Panel</description>
+				<type>thumbnailpanel</type>
+				<id>50</id>
+				<posX>40</posX>
+				<posY>260</posY>
+				<width>1200</width>
+				<height>600</height>
+				<font>font14</font>
+				<spinAlign>right</spinAlign>
+				<spinPosX>1140</spinPosX>
+				<itemWidth>117</itemWidth>
+				<itemHeight>145</itemHeight>
+				<textureWidth>108</textureWidth>
+				<textureHeight>145</textureHeight>
+				<thumbWidth>88</thumbWidth>
+				<thumbHeight>125</thumbHeight>
+				<thumbPosX>10</thumbPosX>
+				<thumbPosY>10</thumbPosY>
+				<textXOff>0</textXOff>
+				<textYOff>1200</textYOff>
+				<itemWidthBig>234</itemWidthBig>
+				<itemHeightBig>290</itemHeightBig>
+				<textureWidthBig>217</textureWidthBig>
+				<textureHeightBig>290</textureHeightBig>
+				<thumbWidthBig>177</thumbWidthBig>
+				<thumbHeightBig>250</thumbHeightBig>
+				<thumbPosXBig>20</thumbPosXBig>
+				<thumbPosYBig>20</thumbPosYBig>
+				<keepaspectratio>no</keepaspectratio>
+			</control>
+			<control>
+				<description>Filmstrip view</description>
+				<type>filmstrip</type>
+				<id>50</id>
+				<posX>40</posX>
+				<posY>260</posY>
+				<width>1200</width>
+				<height>600</height>
+				<font>font14</font>
+				<spinAlign>right</spinAlign>
+				<spinPosX>1140</spinPosX>
+				<itemWidth>390</itemWidth>
+				<itemHeight>580</itemHeight>
+				<textureWidth>380</textureWidth>
+				<textureHeight>537</textureHeight>
+				<thumbWidth>380</thumbWidth>
+				<thumbHeight>537</thumbHeight>
+				<thumbPosX>0</thumbPosX>
+				<thumbPosY>0</thumbPosY>
+				<itemWidthBig>390</itemWidthBig>
+				<itemHeightBig>580</itemHeightBig>
+				<textureWidthBig>380</textureWidthBig>
+				<textureHeightBig>537</textureHeightBig>
+				<thumbWidthBig>380</thumbWidthBig>
+				<thumbHeightBig>537</thumbHeightBig>
+				<thumbPosXBig>0</thumbPosXBig>
+				<thumbPosYBig>0</thumbPosYBig>
+				<textXOff>0</textXOff>
+				<textYOff>25</textYOff>
+				<keepaspectratio>no</keepaspectratio>
+			</control>
+		</control>
+		
+		<!-- *********************************** Categories *********************************** -->
+		
+		<control>
+			<description>Selected Category Image</description>
+			<type>image</type>
+			<id>100</id>
+			<posX>1300</posX>
+			<posY>260</posY>
+			<width>580</width>
+			<height>580</height>
+			<texture>MovingPictures\Categories\#MovingPictures.SelectedNode.name.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">Visible</animation>
+			<animation effect="fade" time="250" delay="250">Hidden</animation>
+			<visible>Control.IsVisible(51)+!Control.IsVisible(50)</visible>
+		</control>
+		
+		<!-- *********************************** Facade list *********************************** -->
+		
+		<control>
+			<description>Cover background</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>790</posX>
+			<posY>250</posY>
+			<width>430</width>
+			<height>600</height>
+			<texture>dvdcover.png</texture>
+			<visible>facadeview.list+Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>Cover</description>
+			<type>image</type>
+			<id>60</id>
+			<posX>800</posX>
+			<posY>270</posY>
+			<width>400</width>
+			<height>560</height>
+			<texture>#MovingPictures.SelectedMovie.coverfullpath</texture>
+			<visible>facadeview.list+Control.IsVisible(50)</visible>
+			<keepaspectratio>no</keepaspectratio>
+		</control>
+		<control>
+			<description>Cover overlay</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>800</posX>
+			<posY>270</posY>
+			<width>400</width>
+			<height>560</height>
+			<texture>dvdcover_overlay.png</texture>
+			<visible>facadeview.list+Control.IsVisible(50)</visible>
+		</control>
+		
+		<!-- *********************************** Facade *********************************** -->
+		
+		<control>
+			<description>Selected Title</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1250</posX>
+			<posY>260</posY>
+			<width>630</width>
+			<font>font18</font>
+			<label>#MovingPictures.SelectedMovie.title</label>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>Genre value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1250</posX>
+			<posY>300</posY>
+			<width>630</width>
+			<label>#MovingPictures.SelectedMovie.genres</label>
+			<font>font11</font>
+			<textcolor>ff666666</textcolor>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<type>imagelist</type>
+			<id>0</id>
+			<posX>1250</posX>
+			<posY>340</posY>
+			<width>320</width>
+			<height>32</height>
+			<textureWidth>32</textureWidth>
+			<textureHeight>32</textureHeight>
+			<subitems>
+				<subitem>star_grey.png</subitem>
+				<subitem>star_yellow.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#MovingPictures.SelectedMovie.score.major</percentage>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		<control>
+			<description>plot</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>1250</posX>
+			<posY>400</posY>
+			<width>630</width>
+			<height>450</height>
+			<label>#MovingPictures.SelectedMovie.summary</label>
+			<visible>Control.IsVisible(50)</visible>
+		</control>
+		
+		<!-- *********************************** Details *********************************** -->
+		
+		<control>
+			<description>Cover Art</description>
+			<type>image</type>
+			<id>60</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<width>410</width>
+			<height>580</height>
+			<texture>#MovingPictures.SelectedMovie.coverfullpath</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+			<keepaspectratio>no</keepaspectratio>
+		</control>
+		<control>
+			<description>plot</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>490</posX>
+			<posY>260</posY>
+			<width>670</width>
+			<height>540</height>
+			<label>#MovingPictures.SelectedMovie.summary</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Video Codec</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>490</posX>
+			<posY>800</posY>
+			<width>120</width>
+			<height>60</height>
+			<texture>MovingPictures\Logos\#MovingPictures.LocalMedia.videocodec.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Video Resolution</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>610</posX>
+			<posY>800</posY>
+			<width>120</width>
+			<height>60</height>
+			<texture>MovingPictures\Logos\#MovingPictures.LocalMedia.videoresolution.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Video Aspect Ratio</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>730</posX>
+			<posY>800</posY>
+			<width>120</width>
+			<height>60</height>
+			<texture>MovingPictures\Logos\#MovingPictures.LocalMedia.videoaspectratio.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Audio Codec</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>850</posX>
+			<posY>800</posY>
+			<width>120</width>
+			<height>60</height>
+			<texture>MovingPictures\Logos\#MovingPictures.LocalMedia.audiocodec.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Audio Channels</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>970</posX>
+			<posY>800</posY>
+			<width>120</width>
+			<height>60</height>
+			<texture>MovingPictures\Logos\#MovingPictures.LocalMedia.audiochannels.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Subtitles</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>1090</posX>
+			<posY>800</posY>
+			<width>60</width>
+			<height>60</height>
+			<texture>MovingPictures\Logos\#MovingPictures.LocalMedia.Subtitles.png</texture>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		
+		<control>
+			<type>imagelist</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>260</posY>
+			<width>320</width>
+			<height>32</height>
+			<textureWidth>32</textureWidth>
+			<textureHeight>32</textureHeight>
+			<subitems>
+				<subitem>star_grey.png</subitem>
+				<subitem>star_yellow.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#MovingPictures.SelectedMovie.score.major</percentage>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Genre txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>300</posY>
+			<width>180</width>
+			<label>174</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Genre value</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>300</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.genres</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Year txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>340</posY>
+			<width>180</width>
+			<label>201</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Year value</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>340</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.year</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Director txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>380</posY>
+			<width>180</width>
+			<label>199</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Director value</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>380</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.directors</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Writer txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>420</posY>
+			<width>180</width>
+			<label>200</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Writer value</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>420</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.writers</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>actors txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>460</posY>
+			<width>180</width>
+			<label>Actors:</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>actors value</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>460</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.actors</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Runtime txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>500</posY>
+			<width>180</width>
+			<label>299</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Runtime value</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>500</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.extra.runtime.short</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>popularity txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>540</posY>
+			<width>180</width>
+			<label>Popularity:</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>popularity value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>540</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.popularity</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>score txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>580</posY>
+			<width>180</width>
+			<label>Score:</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>score value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>580</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.score.localized</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>user_score txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>620</posY>
+			<width>180</width>
+			<label>User score:</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>user_score value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>620</posY>
+			<width>480</width>
+			<label>#MovingPictures.UserMovieSettings.user_rating</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>certification txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>660</posY>
+			<width>180</width>
+			<label>Certification:</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>certification value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>660</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.certification</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>language txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>700</posY>
+			<width>180</width>
+			<label>Language:</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>language value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>700</posY>
+			<width>480</width>
+			<label>#MovingPictures.SelectedMovie.language</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>watched txt</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1200</posX>
+			<posY>740</posY>
+			<width>180</width>
+			<label>Watched:</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>watched value</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1400</posX>
+			<posY>740</posY>
+			<width>480</width>
+			<label>#MovingPictures.UserMovieSettings.watched</label>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+		<control>
+			<description>Play</description>
+			<type>button</type>
+			<id>6</id>
+			<posX>1200</posX>
+			<posY>800</posY>
+			<width>240</width>
+			<height>60</height>
+			<label>208</label>
+			<textureFocus>dialog_focus.png</textureFocus>
+			<textureNoFocus>dialog_nofocus.png</textureNoFocus>
+			<textXOff>40</textXOff>
+			<textYOff>10</textYOff>
+			<visible>!Control.IsVisible(50)+!Control.IsVisible(51)</visible>
+		</control>
+	</controls>
+</window>

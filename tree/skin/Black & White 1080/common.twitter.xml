@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<control>
+			<description>Twitter background bottom</description>
+			<type>image</type>
+			<id>11152</id>
+			<posX>0</posX>
+			<posY>920</posY>
+			<width>1920</width>
+			<height>80</height>
+			<texture>fade.png</texture>
+			<visible>Plugin.IsEnabled(InfoService)+String.Contains(#infoservice.twitter.enabled,rue)+!Player.HasMedia</visible>
+		</control>
+		<control>
+			<description>Twitter default bottom image</description>
+			<type>image</type>
+			<id>11154</id>
+			<posX>0</posX>
+			<posY>920</posY>
+			<width>120</width>
+			<height>80</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>InfoService\defaultTwitter.png</texture>
+			<visible>Plugin.IsEnabled(InfoService)+String.Contains(#infoservice.twitter.enabled,rue)+!Player.HasMedia</visible>
+		</control>
+		<control>
+			<description>Twitter bottom data</description>
+			<type>fadelabel</type>
+			<id>11156</id>
+			<posX>120</posX>
+			<posY>935</posY>
+			<width>1860</width>
+			<font>font18</font>
+			<label>#infoservice.twitter.messages</label>
+			<wrapString>  |  </wrapString>
+			<textcolor>ffffffff</textcolor>
+			<visible>Plugin.IsEnabled(InfoService)+String.Contains(#infoservice.twitter.enabled,rue)+!Player.HasMedia</visible>
+		</control>
+	</controls>
+</window>

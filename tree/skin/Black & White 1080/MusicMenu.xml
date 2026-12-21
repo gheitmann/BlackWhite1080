@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>8888</id>
+	<defaultcontrol>99201</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<disabletopbar>no</disabletopbar>
+	<rememberLastFocusedControl>no</rememberLastFocusedControl>
+	
+	<define>#category:Music menu</define>
+	<define>#itemshow:</define>
+	
+	<!-- *********************** Variables *********************** -->
+	
+	<define>#item1hyperlink:1</define>
+	<define>#item1icon:basichome_tv.png</define>
+	<define>#item1label:605</define>
+	<define>#item1hover:hover_my tv.png</define>
+	
+	<define>#item2hyperlink:9811</define>
+	<define>#item2icon:basichome_tvseries.png</define>
+	<define>#item2label:1300</define>
+	<define>#item2hover:hover_my tv series.png</define>
+	
+	<define>#item3hyperlink:6</define>
+	<define>#item3icon:basichome_videos.png</define>
+	<define>#item3label:3</define>
+	<define>#item3hover:hover_my videos.png</define>
+	
+	<define>#item4hyperlink:96742</define>
+	<define>#item4icon:basichome_films.png</define>
+	<define>#item4label:Moving pictures</define>
+	<define>#item4hover:hover_moving pictures.png</define>
+	
+	<define>#item5hyperlink:501</define>
+	<define>#item5icon:basichome_music.png</define>
+	<define>#item5label:2</define>
+	<define>#item5hover:hover_my music.png</define>
+	
+	<define>#item6hyperlink:30</define>
+	<define>#item6icon:basichome_radio.png</define>
+	<define>#item6label:665</define>
+	<define>#item6hover:hover_my radio.png</define>
+	
+	<define>#item7hyperlink:7890</define>
+	<define>#item7icon:basichome_lastfm.png</define>
+	<define>#item7label:34000</define>
+	<define>#item7hover:hover_LastFmRadio.png</define>
+	
+	<define>#item8hyperlink:35</define>
+	<define>#item8icon:-</define>
+	<define>#item8label:-</define>
+	<define>#item8hover:-</define>
+	
+	<define>#item9hyperlink:2600</define>
+	<define>#item9icon:basichome_weather.png</define>
+	<define>#item9label:8</define>
+	<define>#item9hover:hover_my weather.png</define>
+	
+	<define>#item10hyperlink:2</define>
+	<define>#item10icon:basichome_pictures.png</define>
+	<define>#item10label:1</define>
+	<define>#item10hover:hover_my pictures.png</define>
+	
+	<define>#item11hyperlink:5000</define>
+	<define>#item11icon:basichome_alarm.png</define>
+	<define>#item11label:850</define>
+	<define>#item11hover:hover_my alarm.png</define>
+	
+	<define>#item12hyperlink:34</define>
+	<define>#item12icon:basichome_plugins.png</define>
+	<define>#item12label:913</define>
+	<define>#item12hover:hover_my plugins.png</define>
+	
+	<!-- *********************** Skin *********************** -->
+	
+	<controls>
+		<import>common.window.other.xml</import>
+		<import>common.rss.xml</import>
+		<import>common.twitter.xml</import>
+		<import>common.weather.xml</import>
+		<import>common.panel0.xml</import>
+		<import>common.menu.3rows.xml</import>
+		<!-- <import>common.menu.2rows.xml</import> -->
+		
+		<!-- *********************** Shutdown/Close buttons *********************** -->
+		
+		<!--<control>
+			<description>Shutdown</description>
+			<type>button</type>
+			<id>99301</id>
+			<posX>1780</posX>
+			<posY>165</posY>
+			<width>50</width>
+			<height>50</height>
+			<textureFocus>icon_shutdown_focus.png</textureFocus>
+			<textureNoFocus>icon_shutdown_nofocus.png</textureNoFocus>
+			<action>99</action>
+			<label></label>
+		</control>-->
+		<!--<control>
+			<description>Close</description>
+			<type>button</type>
+			<id>99401</id>
+			<posX>1850</posX>
+			<posY>165</posY>
+			<width>50</width>
+			<height>50</height>
+			<textureFocus>icon_close_focus.png</textureFocus>
+			<textureNoFocus>icon_close_nofocus.png</textureNoFocus>
+			<action>97</action>
+			<label></label>
+		</control>-->
+		
+	</controls>
+</window>

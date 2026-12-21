@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>3002</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+		<control> 
+			<description>rec logo</description>
+			<type>image</type>
+			<id>4</id>
+			<posX>1880</posX>
+			<posY>180</posY>
+			<width>25</width>
+			<height>25</height>
+			<texture>rec.png</texture>
+		</control>
+	</controls>
+</window>

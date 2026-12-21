@@ -1,0 +1,365 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>602</id>
+	<defaultcontrol>13</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<disabletopbar>true</disabletopbar>
+	<define>#percentage:#TV.View.Percentage</define>
+	<define>#currentplaytime:#TV.View.start</define>
+	<define>#currentremaining:#TV.View.stop</define>
+	<define>#duration:#TV.View.stop</define>
+	<controls>
+		
+		<!-- *********************** Progressbar *********************** -->
+		
+		<import>common.progressbar.xml</import>
+		
+		<control>
+			<description>TV Progress Bar</description>
+			<type>tvprogress</type>
+			<id>100</id>
+			<posX>260</posX>
+			<posY>20</posY>
+			<width>1400</width>
+			<height>40</height>
+			<toptexture>progress_indicator.png</toptexture>
+			<TextureOffsetY>41</TextureOffsetY>
+			<bottomtexture>-</bottomtexture>
+			<texturetick>-</texturetick>
+			<lefttexture>-</lefttexture>
+			<midtexture>-</midtexture>
+			<righttexture>-</righttexture>
+			<logotexture>-</logotexture>
+			<fillbackgroundtexture>progress_background_topbar.png</fillbackgroundtexture>
+			<fillbgxoff>0</fillbgxoff>
+			<fillbgyoff>0</fillbgyoff>
+			<filltexture1>progress_mid_red.png</filltexture1>
+			<filltexture2>progress_mid_green.png</filltexture2>
+			<filltexture3>progress_mid_orange.png</filltexture3>
+			<fillheight>40</fillheight>
+			<label>#TV.Record.percent1</label>
+			<label1>#TV.Record.percent2</label1>
+			<label2>#TV.Record.percent3</label2>
+			<startlabel />
+			<endlabel />
+			<toplabel />
+			<font>font14</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+		
+		<!-- *********************** Text *********************** -->
+		
+		<control>
+			<description>row 1</description>
+			<type>label</type>
+			<id>10</id>
+			<posX>40</posX>
+			<posY>100</posY>
+			<label></label>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>no</visible>
+		</control>
+		<control>
+			<description>row 2</description>
+			<type>label</type>
+			<id>11</id>
+			<posX>40</posX>
+			<posY>140</posY>
+			<label></label>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>no</visible>
+		</control>
+		<control>
+			<description>row 3</description>
+			<type>label</type>
+			<id>12</id>
+			<posX>40</posX>
+			<posY>180</posY>
+			<label></label>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>no</visible>
+		</control>
+		
+		<!-- *********************** State icons *********************** -->
+		
+		<control>
+			<description>pause image</description>
+			<type>image</type>
+			<id>16</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_pause.png</texture>
+			<visible>player.paused</visible>
+		</control>
+		<control>
+			<description>2x image</description>
+			<type>image</type>
+			<id>17</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_forward_2.png</texture>
+			<visible>player.forwarding2x</visible>
+		</control>
+		<control>
+			<description>4x image</description>
+			<type>image</type>
+			<id>18</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_forward_4.png</texture>
+			<visible>player.forwarding4x</visible>
+		</control>
+		<control>
+			<description>8x image</description>
+			<type>image</type>
+			<id>19</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_forward_8.png</texture>
+			<visible>player.forwarding8x</visible>
+		</control>
+		<control>
+			<description>16x image</description>
+			<type>image</type>
+			<id>20</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_forward_16.png</texture>
+			<visible>player.forwarding16x</visible>
+		</control>
+		<control>
+			<description>32x image</description>
+			<type>image</type>
+			<id>21</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_forward_32.png</texture>
+			<visible>player.forwarding32x</visible>
+		</control>
+		<control>
+			<description>- 2x image</description>
+			<type>image</type>
+			<id>23</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_rewind_2.png</texture>
+			<visible>player.rewinding2x</visible>
+		</control>
+		<control>
+			<description>- 4x image</description>
+			<type>image</type>
+			<id>24</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_rewind_4.png</texture>
+			<visible>player.rewinding4x</visible>
+		</control>
+		<control>
+			<description>- 8x image</description>
+			<type>image</type>
+			<id>25</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_rewind_8.png</texture>
+			<visible>player.rewinding8x</visible>
+		</control>
+		<control>
+			<description>- 16x image</description>
+			<type>image</type>
+			<id>26</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_rewind_16.png</texture>
+			<visible>player.rewinding16x</visible>
+		</control>
+		<control>
+			<description>- 32x image</description>
+			<type>image</type>
+			<id>27</id>
+			<posX>1720</posX>
+			<posY>80</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_rewind_32.png</texture>
+			<visible>player.rewinding32x</visible>
+		</control>
+		
+		<!-- *********************** Volume *********************** -->
+		
+		<control>
+			<type>image</type>
+			<id>500</id>
+			<posX>1720</posX>
+			<posY>200</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_mute.png</texture>
+			<visible>no</visible>
+		</control>
+		<control>
+			<type>volumebar</type>
+			<id>501</id>
+			<posX>1880</posX>
+			<posY>150</posY>
+			<align>right</align>
+			<height>40</height>
+			<imageHeight>3</imageHeight>
+			<texture>overlay_volume.png</texture>
+			<visible>no</visible>
+		</control>
+		
+		<!-- *********************** Forbidden action *********************** -->
+		
+		<control>
+			<description>Forbidden</description>
+			<type>image</type>
+			<id>502</id>
+			<posX>1720</posX>
+			<posY>260</posY>
+			<width>160</width>
+			<height>60</height>
+			<texture>overlay_no.png</texture>
+			<visible>no</visible>
+		</control>
+		
+		<!-- *********************** Rec logo *********************** -->
+		
+		<control>
+			<description>rec logo</description>
+			<type>image</type>
+			<id>39</id>
+			<posX>1880</posX>
+			<posY>25</posY>
+			<width>25</width>
+			<height>25</height>
+			<texture>rec.png</texture>
+			<visible>no</visible>
+		</control>
+		
+		<!-- *********************** MSGBox ???? *********************** -->
+		
+		<control>
+			<description>MSGBox</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>0</posX>
+			<posY>493</posY>
+			<width>1366</width>
+			<height>240</height>
+			<label>-</label>
+			<textureFocus>blank.png</textureFocus>
+			<textureNoFocus>blank.png</textureNoFocus>
+		</control>
+		<control>
+			<description>MSGBox label 1</description>
+			<type>label</type>
+			<id>3</id>
+			<posX>94</posX>
+			<posY>506</posY>
+			<width>866</width>
+			<label>-</label>
+		</control>
+		<control>
+			<description>MSGBox label 2</description>
+			<type>label</type>
+			<id>4</id>
+			<posX>94</posX>
+			<posY>560</posY>
+			<width>866</width>
+			<label>-</label>
+		</control>
+		<control>
+			<description>MSGBox label 3</description>
+			<type>label</type>
+			<id>5</id>
+			<posX>94</posX>
+			<posY>613</posY>
+			<width>866</width>
+			<label>-</label>
+		</control>
+		<control>
+			<description>MSGBox label 2</description>
+			<type>label</type>
+			<id>6</id>
+			<posX>94</posX>
+			<posY>666</posY>
+			<width>866</width>
+			<label>-</label>
+		</control>
+		
+		<!-- *********************** Pause OSD *********************** -->
+		
+		<control>
+			<description>background</description>
+			<type>image</type>
+			<id>901</id>
+			<posX>0</posX>
+			<posY>980</posY>
+			<width>1920</width>
+			<height>380</height>
+			<texture>osd_background.png</texture>
+			<visible>[player.rewinding|Control.IsVisible(10)|player.forwarding|player.paused]+!window.isosdvisible</visible>
+		</control>
+		<control>
+			<description>TV Logo</description>
+			<type>image</type>
+			<id>902</id>
+			<posX>20</posX>
+			<posY>960</posY>
+			<width>320</width>
+			<height>320</height>
+			<texture flipY="true" diffuse="diffusemirrorwide.png">#TV.View.thumb</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+			<visible>[player.rewinding|Control.IsVisible(10)|player.forwarding|player.paused]+!window.isosdvisible</visible>
+		</control>
+		<control>
+			<description>Now</description>
+			<type>fadelabel</type>
+			<id>903</id>
+			<posX>380</posX>
+			<posY>1015</posY>
+			<width>1000</width>
+			<label>#TV.View.start - #TV.View.stop : #TV.View.title</label>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>[player.rewinding|Control.IsVisible(10)|player.forwarding|player.paused]+!window.isosdvisible</visible>
+		</control>
+		<control>
+			<description>Current Time Info</description>
+			<type>label</type>
+			<id>906</id>
+			<posX>1900</posX>
+			<posY>1020</posY>
+			<label>#time</label>
+			<align>right</align>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>[player.rewinding|Control.IsVisible(10)|player.forwarding|player.paused]+!window.isosdvisible</visible>
+		</control>
+		
+	</controls>
+</window>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<defaultcontrol>4</defaultcontrol>
+	<id>3008</id>
+	<controls>
+		<control>
+			<description>Pause logo</description>
+			<type>image</type>
+			<id>4</id>
+			<posX>30</posX>
+			<posY>940</posY>
+			<width>50</width>
+			<height>50</height>
+			<texture>icon_pause_nofocus.png</texture>
+			<visible>player.paused</visible>
+		</control>
+		<control>
+			<description>ff logo</description>
+			<type>image</type>
+			<id>5</id>
+			<posX>30</posX>
+			<posY>940</posY>
+			<width>50</width>
+			<height>50</height>
+			<texture>icon_forward_nofocus.png</texture>
+			<visible>player.forwarding</visible>
+		</control>
+		<control>
+			<description>RW logo</description>
+			<type>image</type>
+			<id>6</id>
+			<posX>30</posX>
+			<posY>940</posY>
+			<width>50</width>
+			<height>50</height>
+			<texture>icon_rewind_nofocus.png</texture>
+			<visible>player.rewinding</visible>
+		</control>
+	</controls>
+</window>

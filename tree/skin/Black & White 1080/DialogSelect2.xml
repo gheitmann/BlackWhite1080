@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>2009</id>
+	<defaultcontrol>3</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+		<control>
+			<description>Fade</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>fade.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Background</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>570</posX>
+			<posY>280</posY>
+			<width>780</width>
+			<height>520</height>
+			<texture>dialog_background.png</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>Heading text label</description>
+			<type>label</type>
+			<id>4</id>
+			<posX>620</posX>
+			<posY>320</posY>
+			<width>680</width>
+			<label>181</label>
+			<font>font18</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>options listcontrol</description>
+			<type>listcontrol</type>
+			<id>3</id>
+			<posX>620</posX>
+			<posY>380</posY>
+			<width>680</width>
+			<height>420</height>
+			<spinPosX>600</spinPosX>
+			<spinPosY>740</spinPosY>
+			<spinColor>ff000000</spinColor>
+			<textureUp>icon_arrow_black_up_nofocus.png</textureUp>
+			<textureDown>icon_arrow_black_down_nofocus.png</textureDown>
+			<textureUpFocus>icon_arrow_black_up_focus.png</textureUpFocus>
+			<textureDownFocus>icon_arrow_black_down_focus.png</textureDownFocus>
+			<textureFocus>list_short_focus.png</textureFocus>
+			<textXOff>10</textXOff>
+			<IconXOff>0</IconXOff>
+			<IconYOff>0</IconYOff>
+			<itemWidth>0</itemWidth>
+			<itemHeight>0</itemHeight>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	</controls>
+</window>

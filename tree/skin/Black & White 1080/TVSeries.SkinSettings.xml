@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+	<version>1.2.0.0</version>
+	<defines>		
+	<property key="blah">false</property>	
+	</defines>	
+	<layouts>
+		<group List="true" SmallIcons="true" />
+		<series ListPosters="false" ListBanners="true" Filmstrip="true" WideBanners="true" />
+		<season List="true" Filmstrip="true" />
+		<episode List="true" />
+	</layouts>
+	<views import="true" AppendlmageToList="false">
+		<group layout="List"></group>
+		<series layout="ListBanners">
+			<item1><![CDATA[SeriesWatchedAndUnWatched]]></item1>
+			<item2><![CDATA[<Series.Pretty_Name>]]></item2>
+			<item3><![CDATA[SMALLSPACE]]></item3>
+		</series>
+		<season layout="List">
+			<item1><![CDATA[SeasonWatchedAndUnWatched]]></item1>
+			<item2><![CDATA[Season <Season.SeasonIndex>]]></item2>
+			<item3><![CDATA[SMALLSPACE]]></item3>
+		</season>
+		<episode>
+			<item1><![CDATA[<Episode.FirstAired>]]></item1>
+			<item2><![CDATA[<Episode.EpisodeIndex>: <Episode.LocalEpisodeName>]]></item2>
+			<item3><![CDATA[SMALLSPACE]]></item3>
+		</episode>
+	</views>
+	<formatting import="true">
+		<![CDATA[<Enabled>1<Format><Episode.InfoPanelLine1Key><FormatAs>Aired
+<Enabled>1<Format><Episode.InfoPanelLine1Value><FormatAs><Episode.FirstAired>
+<Enabled>1<Format><Episode.InfoPanelLine2Key><FormatAs>Rating
+<Enabled>1<Format><Episode.InfoPanelLine2Value><FormatAs>Eval(Round(<Episode.Rating>*10)/10) / 10 (Rated: <Episode.myRating>)
+<Enabled>1<Format><Episode.InfoPanelLine3Key><FormatAs>Runtime
+<Enabled>1<Format><Episode.InfoPanelLine3Value><FormatAs><Episode.PrettyLocalPlaytime> min
+<Enabled>1<Format><Episode.InfoPanelLine4Key><FormatAs>Director
+<Enabled>1<Format><Episode.InfoPanelLine4Value><FormatAs><Episode.Director>
+<Enabled>1<Format><Episode.InfoPanelLine5Key><FormatAs>Writer
+<Enabled>1<Format><Episode.InfoPanelLine5Value><FormatAs><Episode.Writer>
+<Enabled>1<Format><Episode.InfoPanelLine6Key><FormatAs>Video
+<Enabled>1<Format><Episode.InfoPanelLine6Value><FormatAs><Episode.VideoCodec> <Episode.videoWidth>x<Episode.videoHeight> Eval(Round(<Episode.VideoAspectRatio>*100)/100)ar
+<Enabled>1<Format><Episode.InfoPanelLine7Key><FormatAs> 
+<Enabled>1<Format><Episode.InfoPanelLine7Value><FormatAs>Eval(Round(<Episode.VideoFrameRate>*1000)/1000)fps Eval(Round(PrettyBytes1000(<Episode.VideoBitrate>)*10)/10-> |Kbps|Mbps|Gbps)
+<Enabled>1<Format><Episode.InfoPanelLine8Key><FormatAs>Audio
+<Enabled>1<Format><Episode.InfoPanelLine8Value><FormatAs><Episode.AudioCodec> <Episode.AudioChannels>ch Eval(Round(PrettyBytes1000(<Episode.AudioBitrate>)*10)/10-> |Kbps|Mbps|Gbps)
+<Enabled>1<Format><Episode.InfoPanelLine9Key><FormatAs>File size
+<Enabled>1<Format><Episode.InfoPanelLine9Value><FormatAs><Episode.FileSize>
+<Enabled>1<Format><Series.InfoPanelLine1Key><FormatAs>Genre
+<Enabled>1<Format><Series.InfoPanelLine1Value><FormatAs><Series.Genre>
+<Enabled>1<Format><Series.InfoPanelLine2Key><FormatAs>First aired
+<Enabled>1<Format><Series.InfoPanelLine2Value><FormatAs><Series.FirstAired> (<Series.Status>)
+<Enabled>1<Format><Series.InfoPanelLine3Key><FormatAs>Rating
+<Enabled>1<Format><Series.InfoPanelLine3Value><FormatAs>Eval(Round(<Series.Rating>*10)/10) / 10 (Rated: <Series.myRating>)
+<Enabled>1<Format><Series.InfoPanelLine4Key><FormatAs>Runtime
+<Enabled>1<Format><Series.InfoPanelLine4Value><FormatAs><Series.Runtime> min
+<Enabled>1<Format><Series.InfoPanelLine5Key><FormatAs>Network
+<Enabled>1<Format><Series.InfoPanelLine5Value><FormatAs><Series.Network>
+<Enabled>1<Format><Series.InfoPanelLine6Key><FormatAs>Actors
+<Enabled>1<Format><Series.InfoPanelLine6Value><FormatAs><Series.Actors>
+<Enabled>1<Format> / 10 (Rated: )<FormatAs> / 10
+<Enabled>1<Format>0 bytes<FormatAs>N/A
+<Enabled>1<Format>2ch<FormatAs>2.0ch
+<Enabled>1<Format>6ch<FormatAs>5.1ch
+<Enabled>1<Format><Episode.SeasonLabel><FormatAs>Season <Episode.SeasonIndex>
+<Enabled>1<Format><Season.SeasonLabel><FormatAs>Season <Season.SeasonIndex>
+<Enabled>1<Format><Episode.SeriesName><FormatAs><Series.Pretty_Name>
+<Enabled>1<Format>V_MPEG4/ISO/AVC<FormatAs>H264
+<Enabled>1<Format>MPA1L3<FormatAs>MP3
+<Enabled>1<Format>MPA2L3<FormatAs>MP3
+<Enabled>1<Format>V_MPEG2<FormatAs>MPEG2
+<Enabled>1<Format>MPEG-2V<FormatAs>MPEG2
+<Enabled>1<Format>DIV3<FormatAs>DivX
+<Enabled>1<Format>DX50<FormatAs>DivX
+<Enabled>1<Format>XVID<FormatAs>XviD
+<Enabled>1<Format>A_FLAC<FormatAs>FLAC
+<Enabled>1<Format>A_AAC/MPEG4/LC/SBR<FormatAs>AAC
+<Enabled>1<Format>A_AAC<FormatAs>AAC
+<Enabled>1<Format>A_AC3<FormatAs>AC3
+<Enabled>1<Format><Series.RatingPath><FormatAs>TVSeries\starEval(10*Round(<Series.Rating>*2)/2).PNG
+<Enabled>1<Format><Episode.RatingPath><FormatAs>TVSeries\starEval(10*Round(<Episode.Rating>*2)/2).PNG
+<Enabled>1<Format>SeriesUnWatched<FormatAs><Series.EpisodesUnWatched>
+<Enabled>1<Format>SeriesWatchedAndUnWatched<FormatAs>Eval(PrettyNumber100(<Series.EpisodesUnWatched>))      Eval(PrettyNumber100(<Series.EpisodeCount>-<Series.EpisodesUnWatched>))
+<Enabled>1<Format>SeriesTotalEpisodes_1<FormatAs><Series.EpisodeCount> episodes
+<Enabled>1<Format>SeriesTotalEpisodes_2<FormatAs>                    <Series.EpisodeCount> episodes
+<Enabled>1<Format>SeasonUnWatched<FormatAs>Eval(PrettyNumber10(<Season.EpisodesUnWatched>))
+<Enabled>1<Format>SeasonWatchedAndUnWatched<FormatAs>Eval(PrettyNumber10(<Season.EpisodesUnWatched>))        Eval(PrettyNumber10(<Season.EpisodeCount>-<Season.EpisodesUnWatched>))
+<Enabled>1<Format>SeasonTotalEpisodes_1<FormatAs><Season.EpisodeCount> episodes
+<Enabled>1<Format>SeasonTotalEpisodes_2<FormatAs>                    <Season.EpisodeCount> episodes
+<Enabled>1<Format>SMALLSPACE<FormatAs> 
+<Enabled>1<Format>LARGESPACE<FormatAs>                                        
+<Enabled>1<Format>SeriesAirsDay_1<FormatAs><Series.AirsDay>
+<Enabled>1<Format>SeriesAirsDay_2<FormatAs>                        <Series.AirsDay>]]>
+	</formatting>
+	<graphicsquality import="true">
+		<seriesbanners>60</seriesbanners>
+		<seriesposters>35</seriesposters>
+		<seasonbanners>75</seasonbanners>
+		<episodethumbs>90</episodethumbs>
+	</graphicsquality>
+	<logos import="true">
+		<![CDATA[skin\Black & White 1080\Media\TVSeries\Logos\<Series.Network>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Group>
+skin\Black & White 1080\Media\TVSeries\Logos\<Series.Genre>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Group>
+skin\Black & White 1080\Media\TVSeries\Logos\ViewTags\<Series.ViewTags>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Group>
+skin\Black & White 1080\Media\TVSeries\Logos\<Series.ContentRating>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Group>
+skin\Black & White 1080\Media\TVSeries\Logos\<Series.Network>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Series>
+skin\Black & White 1080\Media\TVSeries\Logos\<Series.Genre>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Series>
+skin\Black & White 1080\Media\TVSeries\Logos\ViewTags\<Series.ViewTags>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Series>
+skin\Black & White 1080\Media\TVSeries\Logos\<Series.ContentRating>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Series>
+skin\Black & White 1080\Media\TVSeries\Logos\<Series.Network>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Season>
+skin\Black & White 1080\Media\TVSeries\Logos\<Series.Genre>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Season>
+skin\Black & White 1080\Media\TVSeries\Logos\ViewTags\<Series.ViewTags>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Season>
+skin\Black & White 1080\Media\TVSeries\Logos\<Series.ContentRating>.PNG;-;;-;=;-;;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Season>
+skin\Black & White 1080\Media\TVSeries\Logos\43 FULLFRAME.PNG;-;<Episode.VideoAspectRatio>;-;>;-;0;-;AND;-;<Episode.VideoAspectRatio>;-;<;-;1.7;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\169 WIDESCREEN.PNG;-;<Episode.VideoAspectRatio>;-;>;-;1.7;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\SD.PNG;-;<Episode.videoHeight>;-;<;-;720;-;AND;-;<Episode.videoHeight>;-;>;-;0;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\HD.PNG;-;<Episode.videoHeight>;-;>;-;720;-;AND;-;<Episode.videoHeight>;-;<;-;1080;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\HD 720P.PNG;-;<Episode.videoHeight>;-;=;-;720;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\HD 1080P.PNG;-;<Episode.videoHeight>;-;=;-;1080;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\SDTV.PNG;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;SDTV;-;OR;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;DSR;-;OR;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;PDTV;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\HDTV.PNG;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;HDTV;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\DVD.PNG;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;DVD;-;AND;-;<Episode.EpisodeFilenameWithoutPath>;-;!contains;-;HDDVD;-;AND;-;<Episode.EpisodeFilenameWithoutPath>;-;!contains;-;HD-DVD;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\HD DVD.PNG;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;HDDVD;-;OR;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;HD-DVD;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\BLU RAY.PNG;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;BLURAY;-;OR;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;BLU-RAY;-;OR;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;BLU.RAY;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\SVCD.PNG;-;<Episode.EpisodeFilenameWithoutPath>;-;contains;-;SVCD;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\H264.PNG;-;<Episode.VideoCodec>;-;contains;-;AVC;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\MPEG.PNG;-;<Episode.VideoCodec>;-;contains;-;MPEG;-;AND;-;<Episode.VideoCodec>;-;!contains;-;AVC;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\DIVX.PNG;-;<Episode.VideoCodec>;-;contains;-;DIVX;-;OR;-;<Episode.VideoCodec>;-;contains;-;DX50;-;OR;-;<Episode.VideoCodec>;-;contains;-;DIV3;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\XVID.PNG;-;<Episode.VideoCodec>;-;contains;-;XVID;-;OR;-;<Episode.VideoCodec>;-;contains;-;MPG4;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\WMV.PNG;-;<Episode.VideoCodec>;-;contains;-;WMV;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\REALVIDEO.PNG;-;<Episode.VideoCodec>;-;contains;-;REAL;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\VC-1.PNG;-;<Episode.VideoCodec>;-;contains;-;VC-1;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\AAC.PNG;-;<Episode.AudioCodec>;-;contains;-;AAC;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\AC3.PNG;-;<Episode.AudioCodec>;-;=;-;AC3;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\AC3+.PNG;-;<Episode.AudioCodec>;-;=;-;AC3+;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\TRUEHD.PNG;-;<Episode.AudioCodec>;-;=;-;TrueHD;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\DTS HD.PNG;-;<Episode.AudioCodec>;-;=;-;DTS-HD;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\DTS.PNG;-;<Episode.AudioCodec>;-;=;-;DTS;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\FLAC.PNG;-;<Episode.AudioCodec>;-;contains;-;FLAC;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\MP3.PNG;-;<Episode.AudioCodec>;-;contains;-;MPA1L3;-;OR;-;<Episode.AudioCodec>;-;contains;-;MPA2L3;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\MP2A.PNG;-;<Episode.AudioCodec>;-;contains;-;MPA1L2;-;OR;-;<Episode.AudioCodec>;-;contains;-;MPA2L2;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\WMA.PNG;-;<Episode.AudioCodec>;-;contains;-;WMA;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\REALAUDIO.PNG;-;<Episode.AudioCodec>;-;contains;-;REAL;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\MONO.PNG;-;<Episode.AudioChannels>;-;=;-;1;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\STEREO.PNG;-;<Episode.AudioChannels>;-;=;-;2;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\5.1.PNG;-;<Episode.AudioChannels>;-;=;-;6;-;OR;-;<Episode.AudioChannels>;-;=;-;5;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\7.1.PNG;-;<Episode.AudioChannels>;-;=;-;8;-;OR;-;<Episode.AudioChannels>;-;=;-;8 / 6;-;AND;-;;-;=;-;;-;<Restrict:Episode>
+skin\Black & White 1080\Media\TVSeries\Logos\SUBTITLES.PNG;-;<Episode.AvailableSubtitles>;-;=;-;1;-;AND;-;;-;=;-;;-;AND;-;;-;=;-;;-;<Restrict:Episode>]]>
+	</logos>
+</settings>

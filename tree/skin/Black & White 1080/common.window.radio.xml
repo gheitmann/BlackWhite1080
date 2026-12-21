@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<control>
+			<description>Backdrop</description>
+			<type>multiimage</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<imagepath>backdrops_radio</imagepath>
+			<timeperimage>120000</timeperimage>
+			<fadetime>1000</fadetime>
+			<loop>yes</loop>
+			<randomize>true</randomize>
+		</control>
+	</controls>
+</window>

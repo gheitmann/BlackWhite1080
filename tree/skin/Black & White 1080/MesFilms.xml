@@ -1,0 +1,415 @@
+<window>
+	<id>7986</id>
+	<defaultcontrol>1026</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+		<import>MesFilms_Visible.xml</import>
+		
+		<!-- *********************** Fanart *********************** -->
+		
+		<import>common.window.video.fanart.xml</import>
+		<control>
+			<description>fanart</description>
+			<type>image</type>
+			<id>1000</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>#Fanart</texture>
+			<animation effect="fade" time="250">visible</animation>
+			<animation effect="fade" time="250">hidden</animation>
+			<animation effect="fade" time="250">windowopen</animation>
+			<animation effect="fade" time="250">windowclose</animation>
+		</control>
+		
+		<!-- *********************** Panel *********************** -->
+		
+		<control>
+			<description>Panel</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>140</posY>
+			<width>1920</width>
+			<height>780</height>
+			<texture>panel_0.png</texture>
+		</control>
+		<control>
+			<description>Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>165</posY>
+			<width>1840</width>
+			<height>40</height>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<label>Films</label>
+		</control>
+		<control>
+			<description>Number of objects</description>
+			<type>label</type>
+			<id>2073</id>
+			<posX>40</posX>
+			<posY>880</posY>
+			<font>font14</font>
+			<label>#nbobjects</label>
+			<textcolor>ffffffff</textcolor>
+		</control>
+		<control>
+			<description>Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1880</posX>
+			<posY>880</posY>
+			<label>#date | #time</label>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+		
+		<!-- *********************** Buttons *********************** -->
+		
+		<control>
+			<type>button</type>
+			<description>Layout</description>
+			<id>6</id>
+			<posX>700</posX>
+			<posY>185</posY>
+			<width>400</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label>101</label>
+			<onright>2</onright>
+			<onup>21</onup>
+			<ondown>1026</ondown>
+		 </control>
+		<control>
+			<type>sortbutton</type>
+			<id>2</id>
+			<posX>1000</posX>
+			<posY>185</posY>
+			<width>400</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<textureAscending>sortbutton_ascending_nofocus.png</textureAscending>
+			<textureAscendingFocused>sortbutton_ascending_focus.png</textureAscendingFocused>
+			<textureDescending>sortbutton_descending_nofocus.png</textureDescending>
+			<textureDescendingFocused>sortbutton_descending_focus.png</textureDescendingFocused>
+			<offsetSortButtonX>10</offsetSortButtonX>
+			<offsetSortButtonY>-5</offsetSortButtonY>
+			<label>103</label>
+			<onleft>6</onleft>
+			<onright>3</onright>
+			<onup>21</onup>
+			<ondown>1026</ondown>
+		</control>
+		<control>
+			<type>button</type>
+			<description>Switch view</description>
+			<id>3</id>
+			<posX>1300</posX>
+			<posY>185</posY>
+			<width>400</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label>457</label>
+			<onleft>2</onleft>
+			<onright>4</onright>
+			<onup>21</onup>
+			<ondown>1026</ondown>
+		</control>
+		<control>
+			<type>button</type>
+			<description>Search</description>
+			<id>4</id>
+			<posX>1600</posX>
+			<posY>185</posY>
+			<width>400</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label>137</label>
+			<onleft>3</onleft>
+			<onright>5</onright>
+			<onup>21</onup>
+			<ondown>1026</ondown>
+		</control>
+		
+		<!-- *********************** Logos *********************** -->
+		
+		<control>
+			<type>image</type>
+			<description>thumb Logos ID 2001</description>
+			<id>2001</id>
+			<posX>0</posX>
+			<posY>1200</posY>
+			<width>250</width>
+			<height>40</height>
+			<texture>#Logos_ID2001</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<spaceBetweenItems>2</spaceBetweenItems>
+			<visible>no</visible>
+		</control>
+		<control>
+			<type>image</type>
+			<description>thumb Logos ID 2002</description>
+			<id>2002</id>
+			<posX>0</posX>
+			<posY>1200</posY>
+			<width>250</width>
+			<height>40</height>
+			<texture>#Logos_ID2002</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<spaceBetweenItems>2</spaceBetweenItems>
+			<visible>no</visible>
+		</control>
+		
+		<!-- *********************** Facade *********************** -->
+		
+		<control>
+			<description>group element</description>
+			<type>group</type>
+				<control>
+				<description>composite control consisting of a list control and a thumbnail panel</description>
+				<type>facadeview</type>
+				<id>1026</id>
+				<control>
+					<description>listcontrol</description>
+					<type>listcontrol</type>
+					<id>1026</id>
+					<posX>40</posX>
+					<spinAlign>right</spinAlign>
+					<spinPosX>660</spinPosX>
+					<width>720</width>
+					<textureFocus>list_short_focus.png</textureFocus>
+					<textureNoFocus></textureNoFocus>
+					<textXOff2>700</textXOff2>
+				</control>
+				<control>
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<id>1026</id>
+					<posX>40</posX>
+					<spinAlign>right</spinAlign>
+					<spinPosX>1160</spinPosX>
+					<width>1210</width>
+					<onleft>6</onleft>
+					<onright>6</onright>
+				</control>
+				<control>
+					<description>Filmstrip view</description>
+					<type>filmstrip</type>
+					<id>1026</id>
+					<posX>40</posX>
+					<width>1210</width>
+					<spinAlign>right</spinAlign>
+					<spinPosX>1160</spinPosX>
+					<itemWidth>400</itemWidth>
+					<textureWidth>380</textureWidth>
+					<textureHeight>500</textureHeight>
+					<thumbWidth>380</thumbWidth>
+					<thumbHeight>500</thumbHeight>
+					<onleft>6</onleft>
+					<onright>6</onright>
+					<onup>6</onup>
+					<ondown>6</ondown>
+				</control>
+			</control>
+		</control>
+		
+		<!-- *********************** Cover *********************** -->
+		
+		<control>
+			<description>Cover background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>790</posX>
+			<posY>250</posY>
+			<width>430</width>
+			<height>600</height>
+			<texture>dvdcover.png</texture>
+			<visible>facadeview.list</visible>
+		</control>
+		<control>
+			<description>Cover</description>
+			<type>image</type>
+			<id>1020</id>
+			<posX>800</posX>
+			<posY>270</posY>
+			<width>400</width>
+			<height>560</height>
+			<texture>#picture</texture>
+			<visible>facadeview.list</visible>
+			<keepaspectratio>no</keepaspectratio>
+		</control>
+		<control>
+			<description>Cover overlay</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>800</posX>
+			<posY>270</posY>
+			<width>400</width>
+			<height>560</height>
+			<texture>dvdcover_overlay.png</texture>
+			<visible>facadeview.list</visible>
+		</control>
+		
+		<!-- *********************** Info *********************** -->
+		
+		<control>
+			<type>fadelabel</type>
+			<description>Title</description>
+			<id>1027</id>
+			<posX>1280</posX>
+			<posY>260</posY>
+			<width>600</width>
+			<label>#selecteditem</label>
+			<font>font18</font>
+		</control>
+		<control>
+			<type>imagelist</type>
+			<id>1</id>
+			<posX>1280</posX>
+			<posY>310</posY>
+			<width>320</width>
+			<height>32</height>
+			<textureWidth>32</textureWidth>
+			<textureHeight>32</textureHeight>
+			<subitems>
+				<subitem>star_grey.png</subitem>
+				<subitem>star_yellow.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#rating</percentage>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Year lable</description>
+			<id>0</id>
+			<posX>1280</posX>
+			<posY>340</posY>
+			<width>200</width>
+			<font>font11</font>
+			<label>201</label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Year value</description>
+			<id>1022</id>
+			<posX>1480</posX>
+			<posY>340</posY>
+			<width>400</width>
+			<font>font11</font>
+			<label>#year</label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Genre lable</description>
+			<id>0</id>
+			<posX>1280</posX>
+			<posY>365</posY>
+			<width>200</width>
+			<font>font11</font>
+			<label>174</label>
+		</control>
+		<control>
+			<type>fadelabel</type>
+			<description>Genre value</description>
+			<id>1024</id>
+			<posX>1480</posX>
+			<posY>365</posY>
+			<width>400</width>
+			<font>font11</font>
+			<label>#category</label>
+		</control>
+		<control>
+			<type>label</type>
+			<description>Optional 1 label</description>
+			<id>1030</id>
+			<posX>1280</posX>
+			<posY>390</posY>
+			<width>200</width>
+			<font>font11</font>
+			<label>-</label>
+		</control>
+		<control>
+			<type>fadelabel</type>
+			<description>Optional 1 value</description>
+			<id>1031</id>
+			<posX>1480</posX>
+			<posY>390</posY>
+			<width>400</width>
+			<font>font11</font>
+			<label>-</label>
+		</control>
+		<control>
+			<type>fadelabel</type>
+			<description>Optional Item3</description>
+			<id>1034</id>
+			<posX>1280</posX>
+			<posY>415</posY>
+			<width>600</width>
+			<font>font11</font>
+			<label>-</label>
+		</control>
+		<control>
+			<type>textboxscrollup</type>
+			<description>Biography value</description>
+			<id>1025</id>
+			<posX>1280</posX>
+			<posY>460</posY>
+			<width>600</width>
+			<height>380</height>
+			<label>#description</label>
+			<font>font11</font>
+		</control>
+		
+		<!-- *********************** Hidden *********************** -->
+		
+		<control>
+			<type>image</type>
+			<id>1019</id>
+			<posX>0</posX>
+			<posY>1200</posY>
+			<width>20</width>
+			<height>20</height>
+			<texture>blank.png</texture>
+			<visible>no</visible>
+		</control>
+  		<control>
+	 		<type>image</type>
+			<description>Thumb displayed when no player.playing</description>
+	 		<id>1021</id>
+			<posX>0</posX>
+			<posY>1200</posY>
+			<width>20</width>
+			<height>20</height>
+			<texture>blank.png</texture>
+			<visible>no</visible>
+  		</control>
+		<control>
+			<type>fadelabel</type>
+			<id>12</id>
+			<posX>0</posX>
+			<posY>1200</posY>
+			<label>label</label>
+			<visible>no</visible>
+		</control>
+		
+	</controls>
+</window>

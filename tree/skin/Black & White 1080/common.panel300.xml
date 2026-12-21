@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<control>
+			<description>Panel</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>140</posY>
+			<width>1920</width>
+			<height>780</height>
+			<texture>panel_300.png</texture>
+		</control>
+		<control>
+			<description>Label</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>20</posX>
+			<posY>165</posY>
+			<width>260</width>
+			<height>40</height>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<label>#category</label>
+		</control>
+		<control>
+			<description>Label 2</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>320</posX>
+			<posY>155</posY>
+			<width>260</width>
+			<height>40</height>
+			<font>font18</font>
+			<textcolor>ff000000</textcolor>
+			<label>#subcategory</label>
+		</control>
+		<control>
+			<description>Number of objects</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>40</posX>
+			<posY>880</posY>
+			<font>font14</font>
+			<label>#itemshow</label>
+			<textcolor>ffffffff</textcolor>
+			<visible>string.equals(#itemcount)</visible>
+		</control>
+		<control>
+			<description>Time</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>1880</posX>
+			<posY>880</posY>
+			<label>#date | #time</label>
+			<align>right</align>
+			<font>font14</font>
+			<textcolor>ffffffff</textcolor>
+		</control>
+	</controls>
+</window>

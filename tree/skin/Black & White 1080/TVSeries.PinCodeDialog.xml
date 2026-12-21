@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>9815</id>
+	<defaultcontrol>10</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+		<import>common.dialog.xml</import>
+
+		<!-- *********************** Lock icon *********************** -->
+		<control>
+			<description>Lock icon</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1260</posX>
+			<posY>310</posY>
+			<width>60</width>
+			<height>60</height>
+			<texture>icon_lock.png</texture>
+		</control>
+
+		<!-- *********************** Stars *********************** -->
+		<control>
+			<description>PinCode 1 BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>884</posX>
+			<posY>500</posY>
+			<width>32</width>
+			<height>32</height>
+			<texture>star_white.png</texture>
+		</control>
+		<control>
+			<description>PinCode 1</description>
+			<type>image</type>
+			<id>100</id>
+			<posX>884</posX>
+			<posY>500</posY>
+			<width>32</width>
+			<height>32</height>
+			<texture>star_grey.png</texture>
+		</control>
+		<control>
+			<description>PinCode 2 BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>924</posX>
+			<posY>500</posY>
+			<width>32</width>
+			<height>32</height>
+			<texture>star_white.png</texture>
+		</control>
+		<control>
+			<description>PinCode 2</description>
+			<type>image</type>
+			<id>101</id>
+			<posX>924</posX>
+			<posY>500</posY>
+			<width>32</width>
+			<height>32</height>
+			<texture>star_grey.png</texture>
+		</control>
+		<control>
+			<description>PinCode 3 BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>964</posX>
+			<posY>500</posY>
+			<width>32</width>
+			<height>32</height>
+			<texture>star_white.png</texture>
+		</control>
+		<control>
+			<description>PinCode 3</description>
+			<type>image</type>
+			<id>102</id>
+			<posX>964</posX>
+			<posY>500</posY>
+			<width>32</width>
+			<height>32</height>
+			<texture>star_grey.png</texture>
+		</control>
+		<control>
+			<description>PinCode 4 BG</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>1004</posX>
+			<posY>500</posY>
+			<width>32</width>
+			<height>32</height>
+			<texture>star_white.png</texture>
+		</control>
+		<control>
+			<description>PinCode 4</description>
+			<type>image</type>
+			<id>103</id>
+			<posX>1004</posX>
+			<posY>500</posY>
+			<width>32</width>
+			<height>32</height>
+			<texture>star_grey.png</texture>
+		</control>
+		<control>
+			<description>Feedback</description>
+			<type>label</type>
+			<id>6</id>
+			<posX>620</posX>
+			<posY>560</posY>
+			<width>680</width>
+			<align>center</align>
+			<textcolor>ff990000</textcolor>
+		</control>
+	</controls>
+</window>

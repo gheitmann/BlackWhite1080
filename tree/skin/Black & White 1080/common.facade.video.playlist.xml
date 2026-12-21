@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<control>
+				<description>composite control consisting of a list control and a thumbnail panel</description>
+				<type>facadeview</type>
+				<id>50</id>
+				<control>
+					<description>playlist listcontrol</description>
+					<type>playlistcontrol</type>
+					<id>50</id>
+					<!--<posX>40</posX>-->
+					<spinPosX>600</spinPosX>
+					<width>1200</width>
+					<onleft>0</onleft>
+				</control>
+				<control>
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+					<!--<posX>400</posX>-->
+					<posY>260</posY>
+					<width>1200</width>
+					<height>600</height>
+					<font>font14</font>
+					<spinAlign>right</spinAlign>
+					<spinPosX>1140</spinPosX>
+					<itemWidth>117</itemWidth>
+					<itemHeight>145</itemHeight>
+					<textureWidth>108</textureWidth>
+					<textureHeight>145</textureHeight>
+					<thumbWidth>88</thumbWidth>
+					<thumbHeight>125</thumbHeight>
+					<thumbPosX>10</thumbPosX>
+					<thumbPosY>10</thumbPosY>
+					<textXOff>0</textXOff>
+					<textYOff>1200</textYOff>
+					<itemWidthBig>234</itemWidthBig>
+					<itemHeightBig>290</itemHeightBig>
+					<textureWidthBig>217</textureWidthBig>
+					<textureHeightBig>290</textureHeightBig>
+					<thumbWidthBig>177</thumbWidthBig>
+					<thumbHeightBig>250</thumbHeightBig>
+					<thumbPosXBig>20</thumbPosXBig>
+					<thumbPosYBig>20</thumbPosYBig>
+					<keepaspectratio>no</keepaspectratio>
+					<onleft>0</onleft>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

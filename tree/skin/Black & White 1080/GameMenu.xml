@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>888811</id>
+	<defaultcontrol>99201</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<disabletopbar>no</disabletopbar>
+	<rememberLastFocusedControl>no</rememberLastFocusedControl>
+	
+	<define>#category:Game menu</define>
+	<define>#itemshow:</define>
+	
+	<!-- *********************** Variables *********************** -->
+	
+	<define>#item1hyperlink:5555</define>
+	<define>#item1icon:basichome_clickmania.png</define>
+	<define>#item1label:Click Mania</define>
+	<define>#item1hover:hover_my clickmania.png</define>
+	
+	<define>#item2hyperlink:22031969</define>
+	<define>#item2icon:basichome_connect4.png</define>
+	<define>#item2label:Connect 4</define>
+	<define>#item2hover:hover_my connect4.png</define>
+	
+	<define>#item3hyperlink:32647501</define>
+	<define>#item3icon:basichome_frustration.png</define>
+	<define>#item3label:Frustration</define>
+	<define>#item3hover:hover_my frustration.png</define>
+	
+	<define>#item4hyperlink:1234711</define>
+	<define>#item4icon:basichome_hexxagon.png</define>
+	<define>#item4label:Hexxagon</define>
+	<define>#item4hover:hover_my hexxagon.png</define>
+	
+	<define>#item5hyperlink:567834</define>
+	<define>#item5icon:basichome_mastermind.png</define>
+	<define>#item5label:Mastermind</define>
+	<define>#item5hover:hover_my mastermind.png</define>
+	
+	<define>#item6hyperlink:32327501</define>
+	<define>#item6icon:basichome_minesweeper.png</define>
+	<define>#item6label:Minesweeper</define>
+	<define>#item6hover:hover_my minesweeper.png</define>
+	
+	<define>#item7hyperlink:6622</define>
+	<define>#item7icon:basichome_musictrivia.png</define>
+	<define>#item7label:Music Trivia</define>
+	<define>#item7hover:hover_musictrivia.png</define>
+	
+	<define>#item8hyperlink:04071975</define>
+	<define>#item8icon:basichome_simonsay.png</define>
+	<define>#item8label:Simon Say</define>
+	<define>#item8hover:hover_my simon.png</define>
+	
+	<define>#item9hyperlink:7776</define>
+	<define>#item9icon:basichome_tetris.png</define>
+	<define>#item9label:19001</define>
+	<define>#item9hover:hover_tetris.png</define>
+	
+	<define>#item10hyperlink:22031923</define>
+	<define>#item10icon:basichome_yahtzee.png</define>
+	<define>#item10label:Yahtzee</define>
+	<define>#item10hover:hover_my yahtzee.png</define>
+	
+	<define>#item11hyperlink:888811</define>
+	<define>#item11icon:-</define>
+	<define>#item11label:-</define>
+	<define>#item11hover:-</define>
+	
+	<define>#item12hyperlink:888811</define>
+	<define>#item12icon:-</define>
+	<define>#item12label:-</define>
+	<define>#item12hover:-</define>
+	
+	<!-- *********************** Skin *********************** -->
+	
+	<controls>
+		<import>common.window.other.xml</import>
+		<import>common.rss.xml</import>
+		<import>common.twitter.xml</import>
+		<import>common.weather.xml</import>
+		<import>common.panel0.xml</import>
+		<import>common.menu.3rows.xml</import>
+		<!-- <import>common.menu.2rows.xml</import> -->
+		
+		<!-- *********************** Shutdown/Close buttons *********************** -->
+		
+		<!--<control>
+			<description>Shutdown</description>
+			<type>button</type>
+			<id>99301</id>
+			<posX>1780</posX>
+			<posY>165</posY>
+			<width>50</width>
+			<height>50</height>
+			<textureFocus>icon_shutdown_focus.png</textureFocus>
+			<textureNoFocus>icon_shutdown_nofocus.png</textureNoFocus>
+			<action>99</action>
+			<label></label>
+		</control>-->
+		<!--<control>
+			<description>Close</description>
+			<type>button</type>
+			<id>99401</id>
+			<posX>1850</posX>
+			<posY>165</posY>
+			<width>50</width>
+			<height>50</height>
+			<textureFocus>icon_close_focus.png</textureFocus>
+			<textureNoFocus>icon_close_nofocus.png</textureNoFocus>
+			<action>97</action>
+			<label></label>
+		</control>-->
+		
+	</controls>
+</window>

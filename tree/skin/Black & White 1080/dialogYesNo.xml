@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>100</id>
+	<defaultcontrol>11</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<controls>
+		<import>common.dialog.xml</import>
+		<control>
+			<description>Yes button</description>
+			<type>button</type>
+			<id>11</id>
+			<posX>620</posX>
+			<posY>700</posY>
+			<width>240</width>
+			<height>60</height>
+			<textureFocus>dialog_focus.png</textureFocus>
+			<textureNoFocus>dialog_nofocus.png</textureNoFocus>
+			<label>107</label>
+			<textXOff>40</textXOff>
+			<textYOff>10</textYOff>
+			<onright>10</onright>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<control>
+			<description>No button</description>
+			<type>button</type>
+			<id>10</id>
+			<posX>900</posX>
+			<posY>700</posY>
+			<width>240</width>
+			<height>60</height>
+			<textureFocus>dialog_focus.png</textureFocus>
+			<textureNoFocus>dialog_nofocus.png</textureNoFocus>
+			<label>106</label>
+			<textXOff>40</textXOff>
+			<textYOff>10</textYOff>
+			<onleft>11</onleft>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+	</controls>
+</window>

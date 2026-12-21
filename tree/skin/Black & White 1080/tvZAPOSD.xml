@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>3007</id>
+	<defaultcontrol>213</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<controls>
+		<control>
+			<description>Zap to channel no</description>
+			<type>label</type>
+			<id>38</id>
+			<posX>50</posX>
+			<posY>50</posY>
+			<label>-</label>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>no</visible>
+		</control>
+		<control>
+			<description>Background</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>0</posX>
+			<posY>700</posY>
+			<width>1920</width>
+			<height>380</height>
+			<texture>osd_background.png</texture>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>TV Logo</description>
+			<type>image</type>
+			<id>10</id>
+			<posX>20</posX>
+			<posY>680</posY>
+			<width>320</width>
+			<height>320</height>
+			<texture flipY="true" diffuse="diffusemirrorwide.png">#TV.View.thumb</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>Current channel</description>
+			<type>label</type>
+			<id>35</id>
+			<posX>380</posX>
+			<posY>735</posY>
+			<width>1000</width>
+			<label></label>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>On tv NOW</description>
+			<id>36</id>
+			<type>textbox</type>
+			<posX>380</posX>
+			<posY>800</posY>
+			<width>1280</width>
+			<height>40</height>
+			<textcolor>ffffffff</textcolor>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>Timeline</description>
+			<type>image</type>
+			<id>0</id>
+			<posX>380</posX>
+			<posY>860</posY>
+			<width>680</width>
+			<height>40</height>
+			<texture>progress_background_zap.png</texture>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>Progress Bar</description>
+			<type>progress</type>
+			<id>1</id>
+			<posX>369</posX>
+			<posY>860</posY>
+			<width>702</width>
+			<height>40</height>
+			<texturebg>-</texturebg>
+			<midtexture>progress_mid_white.png</midtexture>
+			<label>#TV.View.Percentage</label>
+			<visible>yes</visible>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>Start Time Info</description>
+			<type>label</type>
+			<id>101</id>
+			<posX>380</posX>
+			<posY>900</posY>
+			<label>#TV.View.start</label>
+			<textcolor>ffffffff</textcolor>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>End Time Info</description>
+			<type>label</type>
+			<id>102</id>
+			<posX>1040</posX>
+			<posY>900</posY>
+			<label>#TV.View.stop</label>
+			<align>right</align>
+			<textcolor>ffffffff</textcolor>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>Next:</description>
+			<type>label</type>
+			<id>0</id>
+			<posX>380</posX>
+			<posY>1020</posY>
+			<width>100</width>
+			<label>Next:</label>
+			<textcolor>ffcccccc</textcolor>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>On tv NEXT</description>
+			<id>37</id>
+			<type>textbox</type>
+			<posX>480</posX>
+			<posY>1020</posY>
+			<width>1400</width>
+			<height>40</height>
+			<textcolor>ffcccccc</textcolor>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>Current Time Info</description>
+			<type>label</type>
+			<id>110</id>
+			<posX>1900</posX>
+			<posY>745</posY>
+			<label>#time</label>
+			<align>right</align>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+		<control>
+			<description>rec logo</description>
+			<type>image</type>
+			<id>39</id>
+			<posX>0</posX>
+			<posY>1200</posY>
+			<width>25</width>
+			<height>25</height>
+			<texture>rec.png</texture>
+			<visible>no</visible>
+			<animation effect="slide" time="250" start="0,380" end="0,0">visible</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">hidden</animation>
+			<animation effect="slide" time="250" start="0,380" end="0,0">windowopen</animation>
+			<animation effect="slide" time="250" start="0,0" end="0,380">windowclose</animation>
+		</control>
+	</controls>
+</window>

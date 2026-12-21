@@ -1,0 +1,247 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>6</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#category:3</define>
+	<define>#subcategory:134</define>
+	<define>#itemshow:#itemcount #itemtype</define>
+	<controls>
+		<import>common.window.video.fanart.xml</import>
+		<import>common.panel300.xml</import>
+		<import>common.facade.video.xml</import>
+		
+		<!-- *********************** Buttons *********************** -->
+		
+		<control>
+			<description>Sort by</description>
+			<type>sortbutton</type>
+			<id>3</id>
+			<posX>700</posX>
+			<posY>180</posY>
+			<width>390</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus>blank.png</textureFocus>
+			<textureNoFocus>blank.png</textureNoFocus>
+			<textureAscending>sortbutton_ascending_nofocus.png</textureAscending>
+			<textureAscendingFocused>sortbutton_ascending_focus.png</textureAscendingFocused>
+			<textureDescending>sortbutton_descending_nofocus.png</textureDescending>
+			<textureDescendingFocused>sortbutton_descending_focus.png</textureDescendingFocused>
+			<offsetSortButtonX>0</offsetSortButtonX>
+			<offsetSortButtonY>-5</offsetSortButtonY>
+			<onup>21</onup>
+			<ondown>50</ondown>
+			<onright>5</onright>
+		</control>
+		<control>
+			<description>Switch View</description>
+			<type>button</type>
+			<id>5</id>
+			<posX>1000</posX>
+			<posY>180</posY>
+			<width>390</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label>457</label>
+			<onup>21</onup>
+			<ondown>50</ondown>
+			<onleft>3</onleft>
+			<onright>2</onright>
+		</control>
+		<control>
+			<description>Layout</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>1300</posX>
+			<posY>180</posY>
+			<width>390</width>
+			<font>font11</font>
+			<textcolor>ffffcc00</textcolor>
+			<textcolorNoFocus>ffffffff</textcolorNoFocus>
+			<textureFocus></textureFocus>
+			<textureNoFocus></textureNoFocus>
+			<label>100</label>
+			<onup>21</onup>
+			<ondown>50</ondown>
+			<onleft>5</onleft>
+		</control>
+		
+		<!-- *********************** Cover *********************** -->
+		
+		<control>
+			<description>Cover background</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>790</posX>
+			<posY>250</posY>
+			<width>430</width>
+			<height>600</height>
+			<texture>dvdcover.png</texture>
+			<visible>facadeview.list</visible>
+		</control>
+		<control>
+			<description>Cover</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>800</posX>
+			<posY>270</posY>
+			<width>400</width>
+			<height>560</height>
+			<texture>#selectedthumb</texture>
+			<visible>facadeview.list</visible>
+			<keepaspectratio>no</keepaspectratio>
+		</control>
+		<control>
+			<description>Cover overlay</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>800</posX>
+			<posY>270</posY>
+			<width>400</width>
+			<height>560</height>
+			<texture>dvdcover_overlay.png</texture>
+			<visible>facadeview.list</visible>
+		</control>
+		
+		<!-- *********************** Info *********************** -->
+		
+		<control>
+			<description>Selected Title</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1250</posX>
+			<posY>260</posY>
+			<width>630</width>
+			<font>font18</font>
+			<label>#selecteditem</label>
+		</control>
+		<control>
+			<type>imagelist</type>
+			<id>1</id>
+			<posX>1250</posX>
+			<posY>310</posY>
+			<width>320</width>
+			<height>32</height>
+			<textureWidth>32</textureWidth>
+			<textureHeight>32</textureHeight>
+			<subitems>
+				<subitem>star_grey.png</subitem>
+				<subitem>star_yellow.png</subitem>
+			</subitems>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<imagesToDraw>10</imagesToDraw>
+			<percentage>#rating</percentage>
+		</control>
+		<control>
+			<description>Genre txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1250</posX>
+			<posY>345</posY>
+			<label>174</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Genre value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1400</posX>
+			<posY>345</posY>
+			<width>480</width>
+			<label>#genre</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Year txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1250</posX>
+			<posY>365</posY>
+			<label>201</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Year value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1400</posX>
+			<posY>365</posY>
+			<width>480</width>
+			<label>#year</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Runtime txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1250</posX>
+			<posY>385</posY>
+			<label>299</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Runtime value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1400</posX>
+			<posY>385</posY>
+			<width>480</width>
+			<label>#runtime</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Director txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1250</posX>
+			<posY>405</posY>
+			<label>199</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Director value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1400</posX>
+			<posY>405</posY>
+			<width>480</width>
+			<label>#director</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Rating txt</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1250</posX>
+			<posY>425</posY>
+			<label>173</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>Rating value</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>1400</posX>
+			<posY>425</posY>
+			<width>480</width>
+			<label>#mpaarating</label>
+			<font>font11</font>
+		</control>
+		<control>
+			<description>plot</description>
+			<type>textboxscrollup</type>
+			<id>1</id>
+			<posX>1250</posX>
+			<posY>470</posY>
+			<width>630</width>
+			<height>380</height>
+			<label>#plot</label>
+		</control>
+	</controls>
+</window>

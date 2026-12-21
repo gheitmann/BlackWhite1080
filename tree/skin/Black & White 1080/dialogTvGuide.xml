@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>761</id>
+	<defaultcontrol>2</defaultcontrol>
+	<allowoverlay>no</allowoverlay>
+	<define>#category:605</define>
+	<define>#subcategory:#TV.Guide.Group</define>
+	<controls>
+		<import>common.panel.guide.xml</import>
+		<control>
+			<description>TVGUIDE Panel</description>
+			<type>image</type>
+			<id>2</id>
+			<posX>40</posX>
+			<posY>80</posY>
+			<width>1800</width>
+			<height>780</height>
+			<texture></texture>
+		</control>
+		<control>
+			<description>Single Channel Image</description>
+			<type>image</type>
+			<id>33</id>
+			<posX>1940</posX>
+			<posY>170</posY>
+			<width>46</width>
+			<height>46</height>
+			<texture>defaultVideoBig.png</texture>
+			<visible>no</visible>
+		</control>
+		<control>
+			<description>Single Channel Label</description>
+			<type>label</type>
+			<id>32</id>
+			<posX>920</posX>
+			<posY>5</posY>
+			<font>font18</font>
+			<textcolor>ffffffff</textcolor>
+			<visible>no</visible>
+		</control>
+		<control>
+			<description>time header background image template</description>
+			<type>image</type>
+			<id>90</id>
+			<posX>400</posX>
+			<posY>80</posY>
+			<width>360</width>
+			<height>40</height>
+			<texture>tvguide_time.png</texture>
+		</control>
+		<control>
+			<description>time header label template</description>
+			<type>label</type>
+			<id>40</id>
+			<posX>400</posX>
+			<posY>80</posY>
+		</control>
+		<control>
+			<description>day spin control</description>
+			<type>spincontrol</type>
+			<id>6</id>
+			<width>24</width>
+			<height>24</height>
+			<posX>45</posX>
+			<posY>90</posY>
+			<showrange>no</showrange>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<textureUp>icon_arrow_black_right_nofocus.png</textureUp>
+			<textureDown>icon_arrow_black_left_nofocus.png</textureDown>
+			<textureUpFocus>icon_arrow_black_right_focus.png</textureUpFocus>
+			<textureDownFocus>icon_arrow_black_left_focus.png</textureDownFocus>
+		</control>
+		<control>
+			<description>time interval spin control</description>
+			<type>spincontrol</type>
+			<id>8</id>
+			<width>24</width>
+			<height>24</height>
+			<posX>1780</posX>
+			<posY>90</posY>
+			<showrange>no</showrange>
+			<orientation>horizontal</orientation>
+			<align>left</align>
+			<textureUp>icon_arrow_black_right_nofocus.png</textureUp>
+			<textureDown>icon_arrow_black_left_nofocus.png</textureDown>
+			<textureUpFocus>icon_arrow_black_right_focus.png</textureUpFocus>
+			<textureDownFocus>icon_arrow_black_left_focus.png</textureDownFocus>
+		</control>
+		<control>
+			<description>Channel template</description>
+			<type>image</type>
+			<id>20</id>
+			<posX>40</posX>
+			<posY>120</posY>
+			<width>320</width>
+			<height>50</height>
+			<texture></texture>
+		</control>
+		<control>
+			<description>Channel logo</description>
+			<type>image</type>
+			<id>7</id>
+			<posX>5</posX>
+			<posY>5</posY>
+			<width>40</width>
+			<height>40</height>
+			<texture>defaultVideoBig.png</texture>
+			<keepaspectratio>yes</keepaspectratio>
+			<centered>yes</centered>
+		</control>
+		<control>
+			<description>Channel name</description>
+			<type>label</type>
+			<id>18</id>
+			<posX>60</posX>
+			<posY>5</posY>
+			<width>260</width>
+		</control>
+		<control>
+			<description>template for program title light area</description>
+			<type>label</type>
+			<id>24</id>
+			<label></label>
+			<visible>no</visible>
+		</control>
+		<control>
+			<description>template for program title darkarea </description>
+			<type>label</type>
+			<id>26</id>
+			<label></label>
+			<visible>no</visible>
+		</control>
+		<control>
+			<description>vertical timeline</description>
+			<type>image</type>
+			<id>25</id>
+			<posX>55</posX>
+			<posY>120</posY>
+			<height>700</height>
+			<texture>tvguide_slider.png</texture>
+		</control>
+		<control>
+			<description>Horizontal scrollbar</description>
+			<type>hscrollbar</type>
+			<id>28</id>
+			<posX>400</posX>
+			<posY>825</posY>
+			<width>1430</width>
+		</control>
+		<control>
+			<description>Vertical scrollbar</description>
+			<type>vscrollbar</type>
+			<id>29</id>
+			<posX>1840</posX>
+			<posY>120</posY>
+			<height>700</height>
+		</control>
+		<control>
+			<description>Guide title</description>
+			<type>label</type>
+			<id>1</id>
+			<posX>400</posX>
+			<posY>880</posY>
+			<width>1500</width>
+			<font>font18</font>
+			<label>#TV.Guide.Time #TV.Guide.Title</label>
+		</control>
+		<control>
+			<description>Description</description>
+			<type>textboxscrollup</type>
+			<id>15</id>
+			<posX>400</posX>
+			<posY>930</posY>
+			<width>1500</width>
+			<height>140</height>
+			<label>#TV.Guide.Description</label>
+		</control>
+		<control>
+			<description>record pin</description>
+			<type>image</type>
+			<id>31</id>
+			<posX>0</posX>
+			<posY>1200</posY>
+			<width>25</width>
+			<height>25</height>
+			<texture>rec.png</texture>
+			<visible>no</visible>
+		</control>
+	</controls>
+</window>

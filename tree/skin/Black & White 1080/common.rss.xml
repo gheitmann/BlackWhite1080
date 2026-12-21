@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		
+		<!-- *********************** MP-RSSTicker *********************** -->
+		
+		<control>
+			<description>RSS background</description>
+			<type>image</type>
+			<id>11111</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>80</height>
+			<texture>fade.png</texture>
+			<visible>Plugin.IsEnabled(MP-RSSTicker)</visible>
+		</control>
+		<control>
+			<description>RSS default image</description>
+			<type>image</type>
+			<id>11112</id>
+			<posX>30</posX>
+			<posY>10</posY>
+			<width>120</width>
+			<height>80</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>InfoService\defaultFeedRSS.png</texture>
+			<visible>Plugin.IsEnabled(MP-RSSTicker)+!Control.HasThumb(11113)</visible>
+		</control>
+		<control>
+			<description>RSS image - MP-RSSTicker</description>
+			<type>image</type>
+			<id>11113</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>120</width>
+			<height>80</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#rssimg</texture>
+			<visible>Plugin.IsEnabled(MP-RSSTicker)</visible>
+		</control>
+		<control>
+			<description>RSS items</description>
+			<type>fadelabel</type>
+			<id>11115</id>
+			<posX>120</posX>
+			<posY>15</posY>
+			<width>1860</width>
+			<font>font18</font>
+			<label>#rssfeed</label>
+			<textcolor>ffffffff</textcolor>
+			<wrapString>  |  </wrapString>
+			<visible>Plugin.IsEnabled(MP-RSSTicker)</visible>
+		</control>
+		
+		<!-- *********************** InfoService *********************** -->
+		
+		<control>
+			<description>RSS background</description>
+			<type>image</type>
+			<id>11116</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>1920</width>
+			<height>80</height>
+			<texture>fade.png</texture>
+			<visible>Plugin.IsEnabled(InfoService)+String.Contains(#infoservice.feed.enabled,rue)</visible>
+		</control>
+		<control>
+			<description>RSS image - InfoService</description>
+			<type>image</type>
+			<id>11118</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>120</width>
+			<height>80</height>
+			<keepaspectratio>yes</keepaspectratio>
+			<texture>#infoservice.feed.img</texture>
+			<visible>Plugin.IsEnabled(InfoService)+String.Contains(#infoservice.feed.enabled,rue)</visible>
+		</control>
+		<control>
+			<description>RSS items</description>
+			<type>fadelabel</type>
+			<id>11119</id>
+			<posX>120</posX>
+			<posY>15</posY>
+			<width>1860</width>
+			<font>font18</font>
+			<label>#infoservice.feed.titles</label>
+			<textcolor>ffffffff</textcolor>
+			<wrapString>  |  </wrapString>
+			<visible>Plugin.IsEnabled(InfoService)+String.Contains(#infoservice.feed.enabled,rue)</visible>
+		</control>
+	</controls>
+</window>

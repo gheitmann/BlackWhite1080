@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>0</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<autohidetopbar>yes</autohidetopbar>
+	<disabletopbar>no</disabletopbar>
+	<define>#category:2143</define>
+	<define>#itemshow:</define>
+	<controls>
+		
+		<import>common.window.other.xml</import>
+		<import>common.rss.xml</import>
+		<import>common.twitter.xml</import>
+		<import>common.weather.xml</import>
+		<import>common.panel0.xml</import>
+		
+		<!-- *********************** Menu *********************** -->
+		
+		<control>
+			<description>Menu</description>
+			<type>menu</type>
+			<id>50</id>
+			<posX>40</posX>
+			<posY>260</posY>
+			<width>720</width>
+			<height>580</height>
+			<textcolor>ff000000</textcolor>
+			<textColorNoFocus>ff000000</textColorNoFocus>
+			<dimColor>80ffffff</dimColor>
+			<buttonTextXOff>40</buttonTextXOff>
+			<buttonTextYOff>0</buttonTextYOff>
+			<buttonOffset>0</buttonOffset>
+			<buttonFont>font14</buttonFont>
+			<buttonHeight>40</buttonHeight>
+			<spaceBetweenButtons>18</spaceBetweenButtons>
+			<numberOfButtons>10</numberOfButtons>
+			<textureButtonFocus>list_short_focus.png</textureButtonFocus>
+			<textureButtonNoFocus></textureButtonNoFocus>
+			<hoverX>1300</hoverX>
+			<hoverY>260</hoverY>
+			<hoverWidth>580</hoverWidth>
+			<hoverHeight>580</hoverHeight>
+			<hoverKeepAspectratio>yes</hoverKeepAspectratio>
+			<scrollTime>120</scrollTime>
+			<scrollTimeMin>60</scrollTimeMin>
+			<textureBackground></textureBackground>
+		</control>
+		
+		<!-- *********************** Shutdown/Close buttons *********************** -->
+		
+		<!--<control>
+			<description>Shutdown</description>
+			<type>button</type>
+			<id>99301</id>
+			<posX>1780</posX>
+			<posY>165</posY>
+			<width>50</width>
+			<height>50</height>
+			<textureFocus>icon_shutdown_focus.png</textureFocus>
+			<textureNoFocus>icon_shutdown_nofocus.png</textureNoFocus>
+			<action>99</action>
+			<label></label>
+		</control>-->
+		<!--<control>
+			<description>Close</description>
+			<type>button</type>
+			<id>99401</id>
+			<posX>1850</posX>
+			<posY>165</posY>
+			<width>50</width>
+			<height>50</height>
+			<textureFocus>icon_close_focus.png</textureFocus>
+			<textureNoFocus>icon_close_nofocus.png</textureNoFocus>
+			<action>97</action>
+			<label></label>
+		</control>-->
+		
+	</controls>
+</window>
