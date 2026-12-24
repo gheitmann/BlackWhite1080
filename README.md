@@ -7,12 +7,12 @@ MediaPortal 1.39, x86 and x64.
 
 | Item | Value |
 |---|---|
-| Version | 1.6.0.999 (port) |
-| Package | `BlackWhite1080-1.6.0.999-MP139.mpe1`, 43,838,568 bytes, 1,319 files |
+| Version | 1.6.1.0 (port) |
+| Package | `BlackWhite1080-1.6.1.0-MP139.mpe1`, 59,432,619 bytes, 1,929 files |
 | Resolution | 1920x1080 original layout |
-| Static audit | 198 XML files, 0 parse errors, 0 missing includes |
-| Client test | x64 and x86: `Main: Skin is Black & White 1080 using theme Skin default`; Basic Home renders the three-row menu, decorative monitor, date/time and alarm |
-| Package probe | MPE1 install/uninstall probe: all 1,319 files installed and removed, no leftover files |
+| Static audit | 198 original XML files plus 214 plugin layout XML files |
+| Client test | x64 and x86: `Main: Skin is Black & White 1080 using theme Skin default`; Basic Home renders the three-row menu, decorative monitor, date/time and alarm; 56/56 plugin windows open with the skin package alone |
+| Package probe | 1,929 payload entries + manifest in ZIP, 1,929 unique list entries, no duplicate destinations |
 | Extension GUID | `3a9b20e4-6f2d-5c7b-9d61-0b58a3d5a2f1` (port package) |
 
 ## Changes
@@ -27,12 +27,25 @@ MediaPortal 1.39, x86 and x64.
   standard keyboard dialog; fonts mapped to the skin's font set.
 - Complete original skin content is retained; the original archive's media
   files (including `Media/MovingPictures/Categories/Template.rar`) are kept.
+- 1.6.1.0: the skin owns the plugin layouts. 610 plugin layout/media files that
+  plugin packages used to install into the Black & White 1080 folder were added
+  from 38 plugin packages (including the WorldPlaces layouts); 3 existing
+  layouts (`movingpictures.xml`, `TVSeries.xml`, `videoOSD.xml`) adopted the
+  plugins' invisible compatibility stub controls; 15 divergent existing layouts
+  were kept as shipped.
 
 ## Known limits
 
 - Runtime tests cover Basic Home; plugin windows whose plugins are not
   installed in the test client are retained as shipped. Legacy toggle controls
   were converted for compatibility, not redesigned.
+- Two imported plugin layouts (`myPipes.xml`, `TvWishListMP.xml`) import
+  `common.time.xml`, which Black & White 1080 does not carry; MediaPortal logs
+  `SKIN: Missing common.time.xml` when these windows open. The layouts are kept
+  as shipped by their plugins and no clock include was invented.
+- `MySports.EventDetails.Multi.xml` as shipped by the MySports package contains
+  a malformed XML comment (`</control-->`); MediaPortal opens the window without
+  a skin error, the file was left as shipped.
 - Source is the 1920x1080 upstream package; scaling is handled by MediaPortal
   1.39.
 
@@ -46,5 +59,5 @@ Licence and attribution: see `NOTICE.md`.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`BlackWhite1080-1.6.0.999-MP139.mpe1`, then select Black & White 1080 in the
+`BlackWhite1080-1.6.1.0-MP139.mpe1`, then select Black & White 1080 in the
 skin settings.
