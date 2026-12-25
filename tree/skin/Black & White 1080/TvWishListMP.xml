@@ -15,7 +15,6 @@
       <texture>blue.png</texture>
     </control>
     <import>common.window.xml</import>
-    <import>common.time.xml</import>
     <control>
       <description>action menu</description>
       <type>actiongroup</type>
