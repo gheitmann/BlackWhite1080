@@ -61,3 +61,9 @@ Licence and attribution: see `NOTICE.md`.
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
 `BlackWhite1080-1.6.1.0-MP139.mpe1`, then select Black & White 1080 in the
 skin settings.
+
+## MyFilms layout (1.6.2.0)
+
+The skin carries the controls the MyFilms plugin binds (MyFilmsGUI.MyFilms [SkinControl] ids): `tree/skin/Black & White 1080/MyFilms.xml` now has compat stub 2080 typed animation (GUIAnimation) instead of image, which MediaPortal logs as a type conversion error on window load (the skin is not selectable in the portable client; static check only). The stubs are 1x1 at -10,-10, visible no; no design changes. MyFilms 6.1.5.1 no longer ships skin files.
+
+Package 1.6.2.0 rebuilt with the replaced layout member(s) (tree/skin/Black & White 1080/MyFilms.xml); bytes otherwise identical to the previous package. P4 sweep after standalone install into both portable clients: MyFilms window 7986 opens on x64 and x86, 0 missing controls, 0 skin errors; no MyFilms layout or control type errors in MediaPortal.log (logs/sweep-myfilms-final-x64.log, logs/sweep-myfilms-final-x86.log).
