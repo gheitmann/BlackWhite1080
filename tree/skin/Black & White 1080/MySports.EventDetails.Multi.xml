@@ -231,6 +231,7 @@
     <keepaspectratio>yes</keepaspectratio>
     <visible>!string.equals(#MySports.EventDetails.Map,'')</visible>
   </control>
+  </controls>
   <import>common.window.xml</import>
 </window>
 <!--Checksum:5e07f09b7dd8095e1d56dd227d3fd170-->
