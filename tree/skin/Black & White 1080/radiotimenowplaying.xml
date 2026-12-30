@@ -45,7 +45,7 @@
             <posY>270</posY>
             <width>507</width>
             <height>375</height>            
-            <texture mask="Picturethumbmask.png">Picturethumbframe.png</texture>            
+            <texture >Picturethumbframe.png</texture>            
             <animation effect="fade" time="70" reversible="false">visible</animation>
         </control>
         <control>
