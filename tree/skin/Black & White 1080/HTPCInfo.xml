@@ -60,7 +60,7 @@
       <posY>76</posY>
       <width>1760</width>
       <height>30</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#HTPCInfo.Status</label>
@@ -74,7 +74,7 @@
       <posY>128</posY>
       <width>820</width>
       <height>30</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>Rechner: #HTPCInfo.MachineName</label>
@@ -87,7 +87,7 @@
       <posY>160</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Modell: #HTPCInfo.Model</label>
@@ -100,7 +100,7 @@
       <posY>184</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>System: #HTPCInfo.SystemType</label>
@@ -113,7 +113,7 @@
       <posY>208</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>BIOS: #HTPCInfo.BIOSManufacturer #HTPCInfo.BIOSDescription</label>
@@ -126,7 +126,7 @@
       <posY>232</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Mainboard: #HTPCInfo.MotherboardManufacturer</label>
@@ -140,7 +140,7 @@
       <posY>272</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>OS: #HTPCInfo.OSDescription (#HTPCInfo.OSVersionName)</label>
@@ -153,7 +153,7 @@
       <posY>296</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Version: #HTPCInfo.OSVersion   #HTPCInfo.OSArchitecture</label>
@@ -166,7 +166,7 @@
       <posY>320</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Laufzeit: #HTPCInfo.Uptime</label>
@@ -180,7 +180,7 @@
       <posY>366</posY>
       <width>820</width>
       <height>30</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>CPU: #HTPCInfo.ProcessorName</label>
@@ -193,7 +193,7 @@
       <posY>400</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Kerne: #HTPCInfo.ProcessorCoresx   Auslastung: #HTPCInfo.ProcessorUsage%</label>
@@ -206,7 +206,7 @@
       <posY>424</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>RAM: #HTPCInfo.MemoryPhysical   frei: #HTPCInfo.MemoryAvailable   belegt: #HTPCInfo.MemoryPercentUsed%</label>
@@ -219,7 +219,7 @@
       <posY>448</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Auslagerung: #HTPCInfo.PagefileUsed%</label>
@@ -233,7 +233,7 @@
       <posY>492</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Netzwerk: #HTPCInfo.NetworkIPv4Address1   extern: #HTPCInfo.NetworkExternalIPAddress</label>
@@ -246,7 +246,7 @@
       <posY>516</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Gesendet: #HTPCInfo.NetworkTotalSent   Empfangen: #HTPCInfo.NetworkTotalReceived</label>
@@ -259,7 +259,7 @@
       <posY>540</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Arbeitsgruppe: #HTPCInfo.NetworkWorkgroup   IPv6: #HTPCInfo.NetworkIPv6Enabled   Server: #HTPCInfo.NetworkServerModeIsEnabled</label>
@@ -272,7 +272,7 @@
       <posY>576</posY>
       <width>820</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Disk: Lesen #HTPCInfo.DiskRead   Schreiben #HTPCInfo.DiskWrite</label>
@@ -286,7 +286,7 @@
       <posY>128</posY>
       <width>900</width>
       <height>30</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>Laufwerke</label>
@@ -299,7 +299,7 @@
       <posY>160</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.Drive1Name: #HTPCInfo.Drive1Size - #HTPCInfo.Drive1FreeSpace frei (#HTPCInfo.Drive1PercentUsedSpace% belegt)</label>
@@ -312,7 +312,7 @@
       <posY>184</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.Drive2Name: #HTPCInfo.Drive2Size - #HTPCInfo.Drive2FreeSpace frei (#HTPCInfo.Drive2PercentUsedSpace% belegt)</label>
@@ -325,7 +325,7 @@
       <posY>208</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.Drive3Name: #HTPCInfo.Drive3Size - #HTPCInfo.Drive3FreeSpace frei (#HTPCInfo.Drive3PercentUsedSpace% belegt)</label>
@@ -338,7 +338,7 @@
       <posY>232</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.Drive4Name: #HTPCInfo.Drive4Size - #HTPCInfo.Drive4FreeSpace frei (#HTPCInfo.Drive4PercentUsedSpace% belegt)</label>
@@ -352,7 +352,7 @@
       <posY>278</posY>
       <width>900</width>
       <height>30</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>Sensoren</label>
@@ -365,7 +365,7 @@
       <posY>310</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>CPU: #HTPCInfo.SensorTemperatureCPUPackage   GPU: #HTPCInfo.SensorTemperatureGPU   System: #HTPCInfo.SensorTemperatureSystem   HDD: #HTPCInfo.SensorTemperatureHD0</label>
@@ -378,7 +378,7 @@
       <posY>334</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Lüfter: CPU #HTPCInfo.SensorFanCPU   Case #HTPCInfo.SensorFanCase   GPU #HTPCInfo.SensorFanGPUFan</label>
@@ -391,7 +391,7 @@
       <posY>358</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Spannung: VCC3 #HTPCInfo.SensorVoltageVCC3V   VSB3 #HTPCInfo.SensorVoltageVSB3V   Battery #HTPCInfo.SensorVoltageBattery</label>
@@ -405,7 +405,7 @@
       <posY>404</posY>
       <width>900</width>
       <height>30</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>TV-Server: #HTPCInfo.TVServerConnectionState   #HTPCInfo.TVServerDescription   #HTPCInfo.TVServerIPAddress</label>
@@ -418,7 +418,7 @@
       <posY>436</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>TV-Karten: #HTPCInfo.TVDeviceCount</label>
@@ -431,7 +431,7 @@
       <posY>460</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.TVDevice1Name (#HTPCInfo.TVDevice1Type)   Signal: #HTPCInfo.TVDevice1SignalLevel/#HTPCInfo.TVDevice1SignalQuality   #HTPCInfo.TVDevice1Channel</label>
@@ -445,7 +445,7 @@
       <posY>482</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.TVDevice2Name (#HTPCInfo.TVDevice2Type)   Signal: #HTPCInfo.TVDevice2SignalLevel/#HTPCInfo.TVDevice2SignalQuality   #HTPCInfo.TVDevice2Channel</label>
@@ -459,7 +459,7 @@
       <posY>504</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.TVDevice3Name (#HTPCInfo.TVDevice3Type)   Signal: #HTPCInfo.TVDevice3SignalLevel/#HTPCInfo.TVDevice3SignalQuality   #HTPCInfo.TVDevice3Channel</label>
@@ -473,7 +473,7 @@
       <posY>526</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.TVDevice4Name (#HTPCInfo.TVDevice4Type)   Signal: #HTPCInfo.TVDevice4SignalLevel/#HTPCInfo.TVDevice4SignalQuality   #HTPCInfo.TVDevice4Channel</label>
@@ -487,7 +487,7 @@
       <posY>550</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>TV-Clients: #HTPCInfo.TVClientConnectionState (#HTPCInfo.TVActiveStreams)</label>
@@ -500,7 +500,7 @@
       <posY>574</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.TVClient1Name (#HTPCInfo.TVClient1IPAddress) #HTPCInfo.TVClient1Stream</label>
@@ -514,7 +514,7 @@
       <posY>598</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.TVClient2Name (#HTPCInfo.TVClient2IPAddress) #HTPCInfo.TVClient2Stream</label>
@@ -528,7 +528,7 @@
       <posY>622</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.TVClient3Name (#HTPCInfo.TVClient3IPAddress) #HTPCInfo.TVClient3Stream</label>
@@ -543,7 +543,7 @@
       <posY>664</posY>
       <width>900</width>
       <height>30</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>Geräte</label>
@@ -556,7 +556,7 @@
       <posY>696</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Grafikkarte: #HTPCInfo.DisplayDevice1Description (#HTPCInfo.DisplayDevice1DriverVersion)</label>
@@ -569,7 +569,7 @@
       <posY>720</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Sound: #HTPCInfo.SoundDevice1Name</label>
@@ -582,7 +582,7 @@
       <posY>744</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Tastatur: #HTPCInfo.KeyboardDevice1Name   Zeigegerät: #HTPCInfo.PointingDevice1Name</label>
@@ -595,7 +595,7 @@
       <posY>768</posY>
       <width>900</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Optisch: #HTPCInfo.OpticalDrive1Description #HTPCInfo.OpticalDrive1Type</label>
@@ -609,7 +609,7 @@
       <posY>820</posY>
       <width>1760</width>
       <height>170</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>90ffffff</textcolor>
       <align>left</align>
       <scrollStartDelaySec>3600</scrollStartDelaySec>
@@ -624,7 +624,7 @@
       <posY>1010</posY>
       <width>1760</width>
       <height>40</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#HTPCInfo.FooterText</label>

@@ -34,7 +34,7 @@
       <posY>32</posY>
       <width>440</width>
       <height>30</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>ffd8963c</textcolor>
       <align>right</align>
       <label>#MediaTip.Action</label>
@@ -47,7 +47,7 @@
       <posY>78</posY>
       <width>1760</width>
       <height>28</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#MediaTip.RefreshAction</label>
@@ -87,7 +87,7 @@
       <posY>192</posY>
       <width>1760</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>Verzeichnis: #MediaTip.MusicDirectory0Name   #MediaTip.MusicDirectorySize   #MediaTip.MusicDirectoryFileCount Dateien</label>
@@ -127,7 +127,7 @@
       <posY>316</posY>
       <width>1760</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>Verzeichnis: #MediaTip.VideoDirectory0Name   #MediaTip.VideoDirectorySize   #MediaTip.VideoDirectoryFileCount Dateien</label>
@@ -154,7 +154,7 @@
       <posY>410</posY>
       <width>1760</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>Verzeichnis: #MediaTip.PictureDirectory0Name   #MediaTip.PictureDirectorySize   #MediaTip.PictureDirectoryFileCount Dateien</label>
@@ -195,7 +195,7 @@
       <posY>580</posY>
       <width>1760</width>
       <height>340</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>90ffffff</textcolor>
       <align>left</align>
       <scrollStartDelaySec>3600</scrollStartDelaySec>
@@ -213,7 +213,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Aktualisieren</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>3</onright>
@@ -229,7 +229,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Musik reorganisieren</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onleft>2</onleft>
@@ -243,7 +243,7 @@
       <posY>1010</posY>
       <width>1760</width>
       <height>40</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#MediaTip.FooterText</label>

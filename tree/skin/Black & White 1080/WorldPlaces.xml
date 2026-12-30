@@ -34,7 +34,7 @@
       <posY>78</posY>
       <width>1760</width>
       <height>28</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#WorldPlaces.Status</label>
@@ -52,7 +52,7 @@
         <posY>120</posY>
         <width>400</width>
         <height>700</height>
-        <font>font12</font>
+        <font>font11</font>
         <font2>font10</font2>
         <font3>font10</font3>
         <textcolor>ffffffff</textcolor>
@@ -80,7 +80,7 @@
         <thumbPosX>5</thumbPosX>
         <thumbPosY>4</thumbPosY>
         <keepaspectratio>yes</keepaspectratio>
-        <font>font12</font>
+        <font>font11</font>
         <font2>font10</font2>
         <font3>font10</font3>
         <textXOff>5</textXOff>
@@ -118,7 +118,7 @@
         <thumbPosY>4</thumbPosY>
         <keepaspectratio>yes</keepaspectratio>
         <thumbVAlign>middle</thumbVAlign>
-        <font>font12</font>
+        <font>font11</font>
         <font2>font10</font2>
         <font3>font10</font3>
         <showFrame>no</showFrame>
@@ -231,7 +231,7 @@
       <posY>758</posY>
       <width>1320</width>
       <height>28</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#WorldPlaces.TranslationDate/#WorldPlaces.TranslationTime: #WorldPlaces.LocationItemDate #WorldPlaces.LocationItemTime (#WorldPlaces.LocationItemTimezone)</label>
@@ -245,7 +245,7 @@
       <posY>786</posY>
       <width>1320</width>
       <height>28</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#WorldPlaces.TranslationRating: #WorldPlaces.LocationItemRating, #WorldPlaces.TranslationViews: #WorldPlaces.LocationItemViews</label>
@@ -263,7 +263,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Ort...</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>3</onright>
@@ -280,7 +280,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Karte an/aus</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>4</onright>
@@ -297,7 +297,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Ansicht...</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>9</onright>
@@ -314,7 +314,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Aktualisieren</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>5</onright>
@@ -331,7 +331,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>#WorldPlaces.TranslationZoomMap</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>2</onright>
@@ -346,7 +346,7 @@
       <posY>1010</posY>
       <width>1760</width>
       <height>40</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#WorldPlaces.FooterText</label>

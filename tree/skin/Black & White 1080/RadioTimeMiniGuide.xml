@@ -16,7 +16,7 @@
       <description>background image</description>
       <type>image</type>
       <id>0</id>
-      <texture>context_background.png</texture>
+      texturecontext_background.pngcontext_background.png
       <width>1599</width>
       <height>836</height>
       <posX>159</posX>
@@ -68,7 +68,7 @@
       <spaceBetweenItems>5</spaceBetweenItems>
       <textureHeight>90</textureHeight>
       <keepaspectratio>yes</keepaspectratio>
-      <font>font10</font>
+      <font>font9</font>
       <font2>font10</font2>
       <font3>font12</font3>
       <textcolor>FFB2D4F5</textcolor>
@@ -108,7 +108,7 @@
       <spaceBetweenItems>3</spaceBetweenItems>
       <textureHeight>82</textureHeight>
       <keepaspectratio>yes</keepaspectratio>
-      <font>font12</font>
+      <font>font11</font>
       <font2>font12</font2>
       <font3>font14</font3>
       <textcolor>FFB2D4F5</textcolor>

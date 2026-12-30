@@ -22,7 +22,7 @@
       <posY>60</posY>
       <width>1728</width>
       <height>60</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>Power Control</label>
@@ -35,7 +35,7 @@
       <posY>150</posY>
       <width>1000</width>
       <height>520</height>
-      <font>font12</font>
+      <font>font11</font>
       <itemHeight>56</itemHeight>
       <textXOff>16</textXOff>
       <textureFocus>PowerControl_focus.png</textureFocus>
@@ -51,7 +51,7 @@
       <posY>700</posY>
       <width>1728</width>
       <height>60</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffcccccc</textcolor>
       <align>left</align>
       <label>-</label>

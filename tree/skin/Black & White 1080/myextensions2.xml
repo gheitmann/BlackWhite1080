@@ -28,7 +28,7 @@
       <posY>145</posY>
       <width>1903</width>
       <height>897</height>
-      <texture>panel_tv.png</texture>
+      
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -80,7 +80,7 @@
       <width>540</width>
       <height>425</height>
       <textcolor>ffcccccc</textcolor>
-      <font>TitanLight12</font>
+      <font>font11</font>
       <label>#MPE.Selected.Description</label>
       <visible>Control.HasFocus(50)</visible>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -126,22 +126,22 @@
       <buttonheight>1080</buttonheight>
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <width>1920</width>
         <height>1080</height>
-        <texture>semi_trans_back_hidden_menu.png</texture>
+        texturesemi_trans_back_hidden_menu.pngsemi_trans_back_hidden_menu.png
         <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
         <animation effect="fade" time="450">visible</animation>
         <animation effect="fade" time="400">hidden</animation>
       </control>
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posX>0</posX>
         <posY>0</posY>
         <width>612</width>
         <height>1074</height>
-        <texture>menu_bg.png</texture>
+        texturemenu_bg.pngmenu_bg.png
         <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
         <animation effect="fade" time="0">WindowClose</animation>
         <animation effect="slide" start="-150,0" time="100">visible</animation>
@@ -151,11 +151,11 @@
       <control>
         <description>Menu label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>116</posX>
         <posY>100</posY>
         <label>#header.label</label>
-        <font>fontB16</font>
+        <font>font16</font>
         <textcolor>393939</textcolor>
         <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
         <animation effect="fade" time="0">WindowClose</animation>

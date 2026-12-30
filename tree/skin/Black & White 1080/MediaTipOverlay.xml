@@ -46,7 +46,7 @@
       <posY>132</posY>
       <width>1280</width>
       <height>28</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#MediaTip.FileName (#MediaTip.FileSize), #MediaTip.Date</label>
@@ -60,7 +60,7 @@
       <posY>176</posY>
       <width>1280</width>
       <height>32</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>#MediaTip.DescriptionTrack #MediaTip.Track - #MediaTip.DescriptionTitle: #MediaTip.Title, #MediaTip.DescriptionAlbum: #MediaTip.Album</label>
@@ -99,7 +99,7 @@
       <posY>286</posY>
       <width>1280</width>
       <height>28</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Audio: #MediaTip.AudioCodec, #MediaTip.AudioType, #MediaTip.AudioBitRate, #MediaTip.AudioSamplingRate</label>
@@ -112,7 +112,7 @@
       <posY>318</posY>
       <width>1280</width>
       <height>28</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>Video: #MediaTip.VideoCodec, #MediaTip.VideoBitRate, #MediaTip.Dimension, #MediaTip.AspectRatio, #MediaTip.FrameRate</label>
@@ -125,7 +125,7 @@
       <posY>350</posY>
       <width>1280</width>
       <height>28</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#MediaTip.DescriptionCameraModel: #MediaTip.CameraModel, #MediaTip.DescriptionDimension: #MediaTip.Dimension, #MediaTip.DescriptionOrientation: #MediaTip.Orientation</label>
@@ -151,7 +151,7 @@
       <posY>1010</posY>
       <width>1760</width>
       <height>40</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>BACK: zurück</label>

@@ -113,7 +113,7 @@
       <type>button</type>
       <id>202</id>
       <label>#frust_Player</label>
-      <font>font12</font>
+      <font>font11</font>
       <align>Left</align>
       <textcolor>ffffffff</textcolor>
       <enabled>false</enabled>
@@ -125,7 +125,7 @@
       <type>button</type>
       <id>203</id>
       <label>#frust_Try</label>
-      <font>font12</font>
+      <font>font11</font>
       <align>Left</align>
       <textcolor>ffffffff</textcolor>
       <enabled>false</enabled>

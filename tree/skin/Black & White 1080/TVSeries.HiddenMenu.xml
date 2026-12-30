@@ -21,7 +21,7 @@
 				<posY>74</posY>
 				<width>550</width>
 				<height>886</height>
-				<texture>Backslide.png</texture>
+				textureBackslide.pngBackslide.png
 				<colorDiffuse>fffffffff</colorDiffuse>
 				<visible>!Control.HasFocus(50)</visible>
 				<animation effect="slide" time="450" start="-300,0" reversible="false">visible</animation>
@@ -155,7 +155,7 @@
 					<description>Last Online Update Label</description>
 					<label>#TVSeries.Translation.LastOnlineUpdate.Label:</label>
 					<type>label</type>
-					<font>font12</font>
+					<font>font11</font>
 					<posX>106</posX>
 					<posY>862</posY>
 					<textcolor>ffffffff</textcolor>					

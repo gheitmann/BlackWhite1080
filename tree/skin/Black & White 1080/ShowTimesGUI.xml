@@ -46,7 +46,7 @@
       <posY>26</posY>
       <width>1760</width>
       <height>50</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>ShowTimes</label>
@@ -59,7 +59,7 @@
       <posY>78</posY>
       <width>1100</width>
       <height>30</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#st_status</label>
@@ -72,7 +72,7 @@
       <posY>26</posY>
       <width>640</width>
       <height>30</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>ffd8963c</textcolor>
       <align>right</align>
       <label>#st_provider</label>
@@ -85,7 +85,7 @@
       <posY>78</posY>
       <width>640</width>
       <height>30</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>ffd8963c</textcolor>
       <align>right</align>
       <label>#st_api_usage</label>
@@ -98,7 +98,7 @@
       <posY>130</posY>
       <width>860</width>
       <height>760</height>
-      <font>font12</font>
+      <font>font11</font>
       <font2>font12</font2>
       <enableScrollLabel>no</enableScrollLabel>
       <textXOff>8</textXOff>
@@ -138,7 +138,7 @@
       <posY>130</posY>
       <width>540</width>
       <height>760</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>e0ffffff</textcolor>
       <align>left</align>
       <scrollStartDelaySec>3600</scrollStartDelaySec>
@@ -152,7 +152,7 @@
       <width>220</width>
       <height>46</height>
       <label>#ShowTimes.Refresh</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>ffcccccc</textcolorNoFocus>
       <onright>4</onright>
@@ -166,7 +166,7 @@
       <width>260</width>
       <height>46</height>
       <label>#ShowTimes.PreviousCinema</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>ffcccccc</textcolorNoFocus>
       <onleft>2</onleft>
@@ -181,7 +181,7 @@
       <width>260</width>
       <height>46</height>
       <label>#ShowTimes.NextCinema</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>ffcccccc</textcolorNoFocus>
       <onleft>3</onleft>
@@ -194,7 +194,7 @@
       <posY>920</posY>
       <width>620</width>
       <height>30</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>80ffffff</textcolor>
       <align>right</align>
       <label>#ShowTimes.NextUpdateLabel: #showtimes_nextupdate</label>

@@ -422,7 +422,7 @@
 		<control>
 			<description>Cover background</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>790</posX>
 			<posY>250</posY>
 			<width>430</width>
@@ -445,7 +445,7 @@
 		<control>
 			<description>Cover overlay</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>800</posX>
 			<posY>270</posY>
 			<width>400</width>
@@ -515,7 +515,7 @@
 		<control>
 			<description>Cover Art</description>
 			<type>image</type>
-			<id>60</id>
+			<id>0</id>
 			<posX>40</posX>
 			<posY>260</posY>
 			<width>410</width>

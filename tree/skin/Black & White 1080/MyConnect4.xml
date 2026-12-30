@@ -79,7 +79,7 @@
         <type>button</type>
         <id>202</id>
         <label>#Round</label>
-        <font>font12</font>
+        <font>font11</font>
         <enabled>false</enabled>
         <textureFocus>-</textureFocus>
         <textureNoFocus>-</textureNoFocus>
@@ -89,7 +89,7 @@
         <type>button</type>
         <id>203</id>
         <label>#Player</label>
-        <font>font12</font>
+        <font>font11</font>
         <enabled>false</enabled>
         <textureFocus>-</textureFocus>
         <textureNoFocus>-</textureNoFocus>

@@ -122,7 +122,7 @@
 
             <height>60</height>
 
-            <texture>icon_axiscameras.png</texture>
+            
 
             <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -164,7 +164,7 @@
 
             <type>image</type>
 
-            <id>1</id>
+            <id>0</id>
 
             <posX>195</posX>
 
@@ -174,7 +174,7 @@
 
             <height>459</height>
 
-            <texture>list_poster_shadow.png</texture>
+            texturelist_poster_shadow.pnglist_poster_shadow.png
 
             <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -200,7 +200,7 @@
 
             <height>423</height>
 
-            <texture>DefaultSnapshot_AxisCameras.png</texture>
+            
 
             <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -362,7 +362,7 @@
 
             <type>image</type>
 
-            <id>1</id>
+            <id>0</id>
 
             <posX>1222</posX>
 

@@ -85,7 +85,7 @@
         <type>button</type>
         <id>202</id>
         <label>#Round</label>
-        <font>font12</font>
+        <font>font11</font>
         <enabled>false</enabled>
         <textureFocus>-</textureFocus>
         <textureNoFocus>-</textureNoFocus>
@@ -95,7 +95,7 @@
         <type>button</type>
         <id>203</id>
         <label>#Player</label>
-        <font>font12</font>
+        <font>font11</font>
         <enabled>false</enabled>
         <textureFocus>-</textureFocus>
         <textureNoFocus>-</textureNoFocus>
@@ -117,7 +117,7 @@
       <posX>618</posX>
       <posY>788</posY>
       <label>#Ply1.Count</label>
-      <font>font12</font>
+      <font>font11</font>
       <align>Left</align>
       <textcolor>ffff0000</textcolor>
       <animation effect="fade" time="150">WindowOpen</animation>
@@ -130,7 +130,7 @@
       <posX>618</posX>
       <posY>830</posY>
       <label>#Ply2.Count</label>
-      <font>font12</font>
+      <font>font11</font>
       <align>Left</align>
       <textcolor>ffffff00</textcolor>
       <animation effect="fade" time="150">WindowOpen</animation>
@@ -167,7 +167,7 @@
       <posX>618</posX>
       <posY>745</posY>
       <label>#Time</label>
-      <font>font12</font>
+      <font>font11</font>
       <align>Left</align>
       <textcolor>ffffffff</textcolor>
       <animation effect="fade" time="150">WindowOpen</animation>

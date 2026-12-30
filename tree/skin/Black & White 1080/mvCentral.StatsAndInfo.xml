@@ -64,7 +64,7 @@
 
       <height>56</height>
 
-      <texture>icon_music.png</texture>
+      
 
       <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -86,7 +86,7 @@
 
       <align>center</align>
 
-      <font>fontB12</font>
+      <font>font11</font>
 
       <textcolor>black</textcolor>
 
@@ -110,7 +110,7 @@
 
       <posY>900</posY>
 
-      <font>TitanLight12</font>
+      <font>font11</font>
 
       <textcolor>black</textcolor>
 
@@ -154,7 +154,7 @@
 
       <description>mvCentral Hierarchy</description>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>144</posX>
 
@@ -162,7 +162,7 @@
 
       <width>855</width>
 
-      <font>fontB20</font>
+      <font>font18</font>
 
       <textcolor>ffffff</textcolor>
 
@@ -180,7 +180,7 @@
 
       <type>image</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>600</posX>
 
@@ -190,7 +190,7 @@
 
       <height>2</height>
 
-      <texture>hiddenmenu_separator.png</texture>
+      texturehiddenmenu_separator.pnghiddenmenu_separator.png
 
       <animation effect="fade" time="50">visible</animation>
 
@@ -202,7 +202,7 @@
 
       <type>image</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>600</posX>
 
@@ -212,7 +212,7 @@
 
       <height>2</height>
 
-      <texture>hiddenmenu_separator.png</texture>
+      texturehiddenmenu_separator.pnghiddenmenu_separator.png
 
       <animation effect="fade" time="50">visible</animation>
 
@@ -332,7 +332,7 @@
 
     <control>
 
-      <id>1</id>
+      <id>0</id>
 
       <description>Favorite Artist Static</description>
 
@@ -356,7 +356,7 @@
 
     <control>
 
-      <id>1</id>
+      <id>0</id>
 
       <description>Favorite Artist Static</description>
 
@@ -398,7 +398,7 @@
 
       <align>left</align>
 
-      <font>fontB16</font>
+      <font>font16</font>
 
       <textcolor>ff006698</textcolor>
 
@@ -424,7 +424,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -448,7 +448,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -472,7 +472,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -496,7 +496,7 @@
 
       <posY>390</posY>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -520,7 +520,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -544,7 +544,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -568,7 +568,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -592,7 +592,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -616,7 +616,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -640,7 +640,7 @@
 
       <width>800</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -690,7 +690,7 @@
 
       <width>800</width>
 
-      <font>font10</font>
+      <font>font9</font>
 
       <align>right</align>
 
@@ -712,7 +712,7 @@
 
       <posX>1560</posX>
 
-8      <posY>800</posY><width>800</width><font>font10</font><label>#mvCentral.Artwork.Update.Progress</label><animation effect="fade" time="300" delay="300">WindowOpen</animation><animation effect="fade" time="300" delay="0">WindowClose</animation></control>
+8      <posY>800</posY><width>800</width><font>font9</font><label>#mvCentral.Artwork.Update.Progress</label><animation effect="fade" time="300" delay="300">WindowOpen</animation><animation effect="fade" time="300" delay="0">WindowClose</animation></control>
 
     <control>
 
@@ -770,7 +770,7 @@
 
       <width>800</width>
 
-      <font>font10</font>
+      <font>font9</font>
 
       <label>Background Metadata Refresh: </label>
 
@@ -796,7 +796,7 @@
 
       <width>800</width>
 
-      <font>font10</font>
+      <font>font9</font>
 
       <label>#mvCentral.Metadata.Update.Progress</label>
 

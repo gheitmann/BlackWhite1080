@@ -16,7 +16,7 @@
     <control>
       <type>label</type>
       <description>Header Label</description>
-      <id>1</id>
+      <id>0</id>
       <posX>90</posX>
       <posY>40</posY>
       <label>Radio Time</label>
@@ -44,7 +44,7 @@
         <posY>117</posY>
         <width>550</width>
         <height>886</height>
-        <texture>Backslide.png</texture>
+        textureBackslide.pngBackslide.png
         <colorDiffuse>fffffffff</colorDiffuse>
         <visible>!Control.HasFocus(50)</visible>
         <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
@@ -175,7 +175,7 @@
     </control>
     <control>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>117</posX>
       <posY>240</posY>
       <width>322</width>
@@ -199,7 +199,7 @@
     <control>
       <description>Meta label</description>
       <type>fadelabel</type>
-      <id>47</id>
+      <id>0</id>
       <posX>117</posX>
       <posY>663</posY>
       <width>532</width>
@@ -211,12 +211,12 @@
     <control>
       <description>Meta label</description>
       <type>fadelabel</type>
-      <id>47</id>
+      <id>0</id>
       <posX>117</posX>
       <posY>712</posY>
       <width>532</width>
       <label>#RadioTime.Selected.Format</label>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffa9d0f7</textcolor>
       <visible>facadeview.list</visible>
       <animation effect="fade" time="70" reversible="false">visible</animation>

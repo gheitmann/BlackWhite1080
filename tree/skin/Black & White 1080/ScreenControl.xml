@@ -22,7 +22,7 @@
       <posY>60</posY>
       <width>1728</width>
       <height>60</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>Screen Control</label>
@@ -35,7 +35,7 @@
       <posY>150</posY>
       <width>1200</width>
       <height>760</height>
-      <font>font12</font>
+      <font>font11</font>
       <itemHeight>52</itemHeight>
       <textXOff>16</textXOff>
       <textalign2>right</textalign2>
@@ -52,7 +52,7 @@
       <posY>940</posY>
       <width>1728</width>
       <height>60</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffcccccc</textcolor>
       <align>left</align>
       <label>-</label>

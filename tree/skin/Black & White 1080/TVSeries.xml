@@ -407,7 +407,7 @@
 		<control>
 			<description>Logos</description>
 			<type>image</type>
-			<id>66</id>
+			<id>0</id>
 			<posX>40</posX>
 			<posY>260</posY>
 			<width>758</width>
@@ -420,7 +420,7 @@
 		<control>
 			<description>Title</description>
 			<type>label</type>
-			<id>9902</id>
+			<id>0</id>
 			<posX>840</posX>
 			<posY>260</posY>
 			<width>1040</width>
@@ -694,7 +694,7 @@
 		<control>
 			<description>Title</description>
 			<type>label</type>
-			<id>9902</id>
+			<id>0</id>
 			<posX>840</posX>
 			<posY>260</posY>
 			<width>1040</width>
@@ -852,7 +852,7 @@
 		<control>
 			<description>Banner</description>
 			<type>image</type>
-			<id>9901</id>
+			<id>0</id>
 			<posX>40</posX>
 			<posY>260</posY>
 			<width>758</width>
@@ -919,7 +919,7 @@
 		<control>
 			<description>Title</description>
 			<type>label</type>
-			<id>9902</id>
+			<id>0</id>
 			<posX>840</posX>
 			<posY>260</posY>
 			<width>600</width>
@@ -1063,7 +1063,7 @@
 		<control>
 			<description>Title</description>
 			<type>label</type>
-			<id>9902</id>
+			<id>0</id>
 			<posX>40</posX>
 			<posY>605</posY>
 			<width>1040</width>
@@ -1100,7 +1100,7 @@
 		<control>
 			<description>Banner</description>
 			<type>image</type>
-			<id>9901</id>
+			<id>0</id>
 			<posX>40</posX>
 			<posY>260</posY>
 			<width>758</width>
@@ -1167,7 +1167,7 @@
 		<control>
 			<description>Title</description>
 			<type>label</type>
-			<id>9902</id>
+			<id>0</id>
 			<posX>840</posX>
 			<posY>260</posY>
 			<width>1040</width>
@@ -1260,7 +1260,7 @@
 		<control>
 			<description>Value 2 NA</description>
 			<type>label</type>
-			<id>9933</id>
+			<id>0</id>
 			<posX>1600</posX>
 			<posY>610</posY>
 			<width>300</width>

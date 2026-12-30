@@ -22,7 +22,7 @@
       <posY>80</posY>
       <width>1728</width>
       <height>60</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <label>Volume</label>
@@ -35,7 +35,7 @@
       <posY>260</posY>
       <width>1728</width>
       <height>120</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>-</label>
@@ -48,7 +48,7 @@
       <posY>410</posY>
       <width>1728</width>
       <height>60</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ff7FB1E5</textcolor>
       <align>center</align>
       <label>-</label>
@@ -61,7 +61,7 @@
       <posY>900</posY>
       <width>1728</width>
       <height>60</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffcccccc</textcolor>
       <align>left</align>
       <label>-</label>

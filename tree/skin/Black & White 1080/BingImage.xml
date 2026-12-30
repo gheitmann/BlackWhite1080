@@ -44,7 +44,7 @@
       <posY>770</posY>
       <width>1770</width>
       <height>70</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>left</align>
       <visible>no</visible>
@@ -57,7 +57,7 @@
       <posY>845</posY>
       <width>1770</width>
       <height>180</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffdddddd</textcolor>
       <align>left</align>
       <scrollStartDelaySec>10</scrollStartDelaySec>
@@ -71,7 +71,7 @@
       <posY>700</posY>
       <width>1770</width>
       <height>36</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffcccccc</textcolor>
       <align>left</align>
       <label>-</label>
@@ -84,7 +84,7 @@
       <posY>1030</posY>
       <width>1770</width>
       <height>34</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>90ffffff</textcolor>
       <align>left</align>
       <label>INFO: title/copyright   REC: archive   MENU: region   LEFT/RIGHT: day</label>

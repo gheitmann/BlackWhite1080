@@ -96,7 +96,7 @@
       <posY>770</posY>
       <width>560</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>90ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.TranslationWeek #WorldClock.MainClockWeekNumber</label>
@@ -110,7 +110,7 @@
       <posY>798</posY>
       <width>560</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.MainClockCoordinatesDegree</label>
@@ -124,7 +124,7 @@
       <posY>826</posY>
       <width>560</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.TranslationSunrise: #WorldClock.MainClockSunriseTime</label>
@@ -138,7 +138,7 @@
       <posY>850</posY>
       <width>560</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.TranslationSunset: #WorldClock.MainClockSunsetTime</label>
@@ -152,7 +152,7 @@
       <posY>874</posY>
       <width>560</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.TranslationMoonPhase: #WorldClock.MainClockMoonPhase (#WorldClock.MainClockMoonIllumination)</label>
@@ -166,7 +166,7 @@
       <posY>902</posY>
       <width>560</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>DST: #WorldClock.MainClockDaylightStartDateTime - #WorldClock.MainClockDaylightEndDateTime</label>
@@ -191,7 +191,7 @@
       <posY>466</posY>
       <width>360</width>
       <height>32</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock1Location</label>
@@ -205,7 +205,7 @@
       <posY>498</posY>
       <width>360</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock1Date</label>
@@ -219,7 +219,7 @@
       <posY>524</posY>
       <width>360</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock1TimezoneDescription</label>
@@ -244,7 +244,7 @@
       <posY>466</posY>
       <width>360</width>
       <height>32</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock2Location</label>
@@ -258,7 +258,7 @@
       <posY>498</posY>
       <width>360</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock2Date</label>
@@ -272,7 +272,7 @@
       <posY>524</posY>
       <width>360</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock2TimezoneDescription</label>
@@ -297,7 +297,7 @@
       <posY>466</posY>
       <width>360</width>
       <height>32</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock3Location</label>
@@ -311,7 +311,7 @@
       <posY>498</posY>
       <width>360</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock3Date</label>
@@ -325,7 +325,7 @@
       <posY>524</posY>
       <width>360</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock3TimezoneDescription</label>
@@ -350,7 +350,7 @@
       <posY>906</posY>
       <width>360</width>
       <height>32</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock4Location</label>
@@ -364,7 +364,7 @@
       <posY>938</posY>
       <width>360</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock4Date</label>
@@ -378,7 +378,7 @@
       <posY>964</posY>
       <width>360</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock4TimezoneDescription</label>
@@ -403,7 +403,7 @@
       <posY>906</posY>
       <width>360</width>
       <height>32</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock5Location</label>
@@ -417,7 +417,7 @@
       <posY>938</posY>
       <width>360</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock5Date</label>
@@ -431,7 +431,7 @@
       <posY>964</posY>
       <width>360</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock5TimezoneDescription</label>
@@ -456,7 +456,7 @@
       <posY>906</posY>
       <width>360</width>
       <height>32</height>
-      <font>font12</font>
+      <font>font11</font>
       <textcolor>ffffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock6Location</label>
@@ -470,7 +470,7 @@
       <posY>938</posY>
       <width>360</width>
       <height>26</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>b0ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock6Date</label>
@@ -484,7 +484,7 @@
       <posY>964</posY>
       <width>360</width>
       <height>24</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#WorldClock.AdditionalClock6TimezoneDescription</label>
@@ -499,7 +499,7 @@
       <posY>1024</posY>
       <width>1760</width>
       <height>36</height>
-      <font>font10</font>
+      <font>font9</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>-</label>

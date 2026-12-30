@@ -99,7 +99,7 @@
 			<posY>2</posY>
 			<label>#date / #time</label>
 			<align>right</align>
-			<font>font12</font>
+			<font>font11</font>
 			<textcolor>ffa9d0f7</textcolor>
 			<animation effect="fade" time="250">WindowClose</animation>
 		</control>

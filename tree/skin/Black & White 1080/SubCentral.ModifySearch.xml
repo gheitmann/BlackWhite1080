@@ -22,7 +22,7 @@
 			<ondown>217</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -43,7 +43,7 @@
 			<ondown>216</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -57,7 +57,7 @@
 			<posY>396</posY>
 			<width>36</width>
 			<height>36</height>
-			<texture>check-box.png</texture>
+			texturecheck-box.pngcheck-box.png
 			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
 			<animation effect="fade" time="250">WindowClose</animation>
@@ -69,7 +69,7 @@
 			<posY>471</posY>
 			<width>36</width>
 			<height>36</height>
-			<texture>check-box.png</texture>
+			texturecheck-box.pngcheck-box.png
 			<visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
 			<animation effect="fade" time="250">WindowClose</animation>
@@ -81,7 +81,7 @@
 			<posX>420</posX>
 			<posY>396</posY>
 			<label>#SubCentral.Translation.Title.Label:</label>
-			<font>font12</font>
+			<font>font11</font>
 			<textcolor>ffa9d0f7</textcolor>
 			<visible>Control.IsVisible(103)+Control.IsVisible(222)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -100,7 +100,7 @@
 			<ondown>223</ondown>
 			<textXOff>30</textXOff>
 			<textYOff>9</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>75</height>
 			<width>1155</width>
@@ -119,7 +119,7 @@
 			<posX>420</posX>
 			<posY>471</posY>
 			<label>#SubCentral.Translation.Year.Label:</label>
-			<font>font12</font>
+			<font>font11</font>
 			<textcolor>ffa9d0f7</textcolor>
 			<visible>Control.IsVisible(103)+Control.IsVisible(223)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -138,7 +138,7 @@
 			<ondown>221</ondown>
 			<textXOff>30</textXOff>
 			<textYOff>9</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>75</height>
 			<width>1155</width>
@@ -157,7 +157,7 @@
 			<posX>420</posX>
 			<posY>546</posY>
 			<label>#SubCentral.Translation.IMDbID.Label:</label>
-			<font>font12</font>
+			<font>font11</font>
 			<textcolor>ffa9d0f7</textcolor>
 			<visible>Control.IsVisible(103)+Control.IsVisible(221)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -176,7 +176,7 @@
 			<ondown>224</ondown>
 			<textXOff>30</textXOff>
 			<textYOff>9</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>75</height>
 			<width>1155</width>
@@ -195,7 +195,7 @@
 			<posX>420</posX>
 			<posY>471</posY>
 			<label>#SubCentral.Translation.Season.Label:</label>
-			<font>font12</font>
+			<font>font11</font>
 			<textcolor>ffa9d0f7</textcolor>
 			<visible>Control.IsVisible(103)+Control.IsVisible(224)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -214,7 +214,7 @@
 			<ondown>225</ondown>
 			<textXOff>30</textXOff>
 			<textYOff>9</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>75</height>
 			<width>345</width>
@@ -234,7 +234,7 @@
 			<posY>546</posY>
 			<label>#SubCentral.Translation.Episode.Label:</label>
 			<textcolor>ffa9d0f7</textcolor>
-			<font>font12</font>
+			<font>font11</font>
 			<visible>Control.IsVisible(103)+Control.IsVisible(225)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
 			<animation effect="fade" time="250">WindowClose</animation>
@@ -252,7 +252,7 @@
 			<ondown>214</ondown>
 			<textXOff>30</textXOff>
 			<textYOff>9</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>75</height>
 			<width>345</width>
@@ -270,7 +270,7 @@
 			<type>checkmark</type>
 			<id>226</id>
 			<label>#SubCentral.Translation.AbsoluteNumbering.Label</label>
-			<font>font12</font>
+			<font>font11</font>
 			<textcolor>ffffffff</textcolor>
 			<shadow>no</shadow>
 			<shadowAngle>45</shadowAngle>
@@ -295,7 +295,7 @@
 			<posX>420</posX>
 			<posY>621</posY>
 			<label>#SubCentral.Translation.MediaFiles.Label:</label>
-			<font>font12</font>
+			<font>font11</font>
 			<textcolor>ffa9d0f7</textcolor>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -317,7 +317,7 @@
 			<ondown>211</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -333,7 +333,7 @@
 			<width>1358</width>
 			<height>232</height>
 			<textcolor>90ffffff</textcolor>
-			<font>font12</font>
+			<font>font11</font>
 			<label>#SubCentral.ManualSearch.Files.AllNames</label>
 			<seperator>--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</seperator>
 			<visible>Control.IsVisible(103)</visible>
@@ -356,7 +356,7 @@
 			<ondown>211</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -378,7 +378,7 @@
 			<ondown>212</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -400,7 +400,7 @@
 			<ondown>213</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>

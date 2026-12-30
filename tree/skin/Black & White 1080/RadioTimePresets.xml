@@ -16,7 +16,7 @@
         <control>
             <type>label</type>
             <description>Header Label</description>
-            <id>1</id>
+            <id>0</id>
             <posX>90</posX>
             <posY>40</posY>
             <label>Radio Time</label>
