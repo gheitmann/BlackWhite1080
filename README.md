@@ -15,12 +15,12 @@ MediaPortal 1.39, x86 and x64.
 
 | Item | Value |
 |---|---|
-| Version | 1.6.1.0 (port) |
-| Package | `BlackWhite1080-1.6.1.0-MP139.mpe1`, 59,432,619 bytes, 1,929 files |
+| Version | 1.6.7.2 (port) |
+| Package | `BlackWhite1080-1.6.7.2-MP139.mpe1`, 59,440,000 bytes, 1,931 files |
 | Resolution | 1920x1080 original layout |
 | Static audit | 198 original XML files plus 214 plugin layout XML files |
 | Client test | x64 and x86: `Main: Skin is Black & White 1080 using theme Skin default`; Basic Home renders the three-row menu, decorative monitor, date/time and alarm; 56/56 plugin windows open with the skin package alone |
-| Package probe | 1,929 payload entries + manifest in ZIP, 1,929 unique list entries, no duplicate destinations |
+| Package probe | 1,931 payload entries + manifest in ZIP, 1,931 unique list entries, no duplicate destinations |
 | Extension GUID | `3a9b20e4-6f2d-5c7b-9d61-0b58a3d5a2f1` (port package) |
 
 ## Changes
