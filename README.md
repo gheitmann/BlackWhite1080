@@ -1,5 +1,13 @@
 # Black & White 1080 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/black-a-white-1080
+- Original author(s): aj1405
+- Licence: No licence file in the upstream distribution; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Black & White 1080** skin (upstream 1.6 by aj1405) to
 MediaPortal 1.39, x86 and x64.
 
